@@ -1,5 +1,7 @@
 # Miqdar | مِقدار
 
+[![checks](https://github.com/RAMEZ-WAEL/miqdar/actions/workflows/ci.yml/badge.svg)](https://github.com/RAMEZ-WAEL/miqdar/actions/workflows/ci.yml)
+
 Miqdar is an Odoo 20 Community add-on suite for contractors who bill measured work.
 It answers one question: the site asked for AED 220,000 this month, so why is the current
 installment 130,000?
@@ -8,17 +10,13 @@ Every difference opens the record that caused it: the pending variation, the are
 inspection, the recovered advance, the retained sum. The invoice, its two due dates and the
 receipts are ordinary Odoo documents.
 
-> **Status of this version.** It was installed and tested locally on the official Odoo 20.0-20261215 image.
+![A certificate is opened, and each step from 220,000 requested to 130,000 due now is explained and opened down to the native invoice](docs/images/walkthrough.gif)
+
+> **Status of this version.** A portfolio project. It is installed and tested on the official Odoo 20 image, on every push.
 > [docs/verification.md](docs/verification.md) lists each check, its result and what is still open. No
 > contractor uses it, and it was never tested in production.
 
 All companies, people, projects and amounts are invented. The story excludes tax on purpose.
-
-![The trace of certificate C-002, from 220,000 requested to 130,000 due now](docs/images/trace-en-desktop.png)
-
-The same page in Arabic, and the client's review page, on a phone:
-
-<img src="docs/images/trace-ar-phone.png" width="260" alt="The trace in Arabic on a phone"> <img src="docs/images/client-review-en-phone.png" width="260" alt="The client reviews each line on a phone">
 
 ## The story in numbers
 
@@ -32,6 +30,22 @@ The same page in Arabic, and the client's review page, on a phone:
 | **Invoice** | **140,000** |
 | Retained, due later | − 10,000 |
 | **Current installment** | **130,000** |
+
+## Arabic and English, desktop and phone
+
+The trace in Arabic, and the client's review page, on a phone:
+
+<img src="docs/images/trace-ar-phone.png" width="260" alt="The trace in Arabic on a phone"> <img src="docs/images/client-review-en-phone.png" width="260" alt="The client reviews each line on a phone">
+
+The issued certificate is one stored PDF for each language. A reprint returns the same bytes:
+
+| English | Arabic |
+|---|---|
+| ![Issued certificate in English](docs/images/issued-pdf-en.png) | ![Issued certificate in Arabic](docs/images/issued-pdf-ar.png) |
+
+The invoice is an ordinary Odoo invoice, with the recovered advance as a line of its own and two due dates:
+
+![Native Odoo invoice over 140,000 with the advance recovered](docs/images/invoice-en-desktop.png)
 
 ## Quick start
 
@@ -55,8 +69,8 @@ The site listens on 127.0.0.1 only. Follow [docs/walkthrough.md](docs/walkthroug
 | `make package` | A reproducible archive built from an allowlist |
 | `make rehearse` | Unpacks that archive elsewhere, installs it and checks it |
 
-To install the add-ons in an Odoo 20 of your own, copy the folders under `addons/` to your add-ons
-path and install `miqdar_portal` and `miqdar_cost`. Leave `miqdar_demo` out.
+The add-ons need nothing but Odoo 20 Community. `miqdar_portal` and `miqdar_cost` bring the other two along, and `miqdar_demo`
+holds only the story and its tests.
 
 ## What is inside
 
@@ -70,12 +84,13 @@ path and install `miqdar_portal` and `miqdar_cost`. Leave `miqdar_demo` out.
 
 Read more: [architecture](docs/architecture.md), [fit with standard Odoo](docs/odoo-fit.md),
 [access matrix](docs/access-matrix.md), [data lineage](docs/data-lineage.md),
-[migration](docs/migration.md), [recovery](docs/recovery.md), [case study](docs/case-study.md).
+[migration](docs/migration.md), [recovery](docs/recovery.md), [case study](docs/case-study.md), [changelog](CHANGELOG.md).
 
 ## Limits
 
 - One company currency per contract, no tax, no foreign currency. Other setups are refused before any
   document exists.
+- The advance has to be received, or its invoice reversed, before the first certificate.
 - The commercial terms are examples. This is not legal, tax or accounting advice, and it has no
   e-invoicing.
 - The site client queues measurements in a file. The browser interface does not work offline.

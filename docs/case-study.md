@@ -6,6 +6,8 @@ This is a portfolio project with invented data. No contractor uses it.
 lives in a spreadsheet, a chat and someone's memory. A month later the variation is approved, and nobody
 can say whether last month's figure already included it.
 
+![The trace of certificate C-002, from 220,000 requested to 130,000 due now](images/trace-en-desktop.png)
+
 **Approach.** Keep each decision next to the work it concerns, freeze it, and let Odoo keep the money.
 The site sends increments with a stable identity. The client decides on an exact revision. A certificate
 becomes one native invoice with two due dates. A new period can resubmit deferred work, and it points back
@@ -38,3 +40,14 @@ targets avoids it, and the C-002 test catches it.
 | Brackets and dates were reversed in the Arabic page | Mixed text without direction marks | Isolate each amount, date and formula |
 
 Each one has a test or a browser check now.
+
+**What a second review found.** Before publishing, the code was read again with one question: can a normal working day end in a
+dead end? All tests were green, and there were still two.
+
+| A normal day | What happened | Change |
+|---|---|---|
+| The site sends one measurement dated two days before a variation took effect | All work on that variation left the certificate. If it had been certified before, no further certificate was possible, and the message blamed a "pending" variation that was approved | Only the early part stays open. The client sees the reason and the limit, the engineer is stopped at entry |
+| The client pays the advance after the first certificate | Every later certificate was refused, because the earlier recovery would have been different | The first certificate waits until the advance invoice is settled or reversed |
+
+Both came from a rule that was correct on its own. Nobody had asked what a person can still do after it refuses. The new
+tests ask exactly that: the next certificate has to be possible.

@@ -40,9 +40,9 @@ MODULES = "miqdar_demo"
 UPGRADE = "miqdar_core,miqdar_billing,miqdar_portal,miqdar_cost,miqdar_demo"
 MARKER = "MIQDAR_RESULT "
 PUBLIC = (
-    "README.md", "VERSION", "Makefile", "compose.yaml", ".gitignore", "THIRD_PARTY.md", "addons/**/*",
+    "README.md", "CHANGELOG.md", "VERSION", "Makefile", "compose.yaml", ".gitignore", "THIRD_PARTY.md", "addons/**/*",
     "clients/*.py", "docker/*", "docs/**/*", "e2e/*", "tests/**/*", "tools/**/*", ".github/workflows/*.yml")
-SUFFIXES = {".py", ".xml", ".csv", ".json", ".js", ".mjs", ".scss", ".po", ".png", ".md", ".yml", ".yaml", ".conf",
+SUFFIXES = {".py", ".xml", ".csv", ".json", ".js", ".mjs", ".scss", ".po", ".png", ".gif", ".md", ".yml", ".yaml", ".conf",
             ".svg", ".Dockerfile", ""}
 FORBIDDEN = (
     (re.compile(rb"/(?:home|Users)/[a-z][\w.-]*/"), "a personal path"),
