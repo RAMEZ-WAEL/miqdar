@@ -33,6 +33,20 @@ msgstr "%(field)s ليس رقمًا موجبًا صحيحًا: %(value)s"
 
 #. module: miqdar_core
 #. odoo-python
+#: code:addons/miqdar_core/models/certificate.py:0
+#, python-format
+msgid "%(key)s counts from %(date)s. %(quantity)s of the request is dated earlier and cannot be accepted."
+msgstr "‏%(key)s يُحتسب من تاريخ %(date)s. جزء من الطلب، وكميته %(quantity)s، بتاريخ سابق ولا يمكن قبوله."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/measurement.py:0
+#, python-format
+msgid "%(key)s counts from %(date)s. Earlier work is not part of the approved scope."
+msgstr "‏%(key)s يُحتسب من تاريخ %(date)s. العمل السابق لهذا التاريخ ليس ضمن النطاق المعتمد."
+
+#. module: miqdar_core
+#. odoo-python
 #: code:addons/miqdar_core/models/measurement.py:0
 #, python-format
 msgid "%(key)s: %(asked)s would exceed the scope of %(scope)s."
@@ -714,11 +728,6 @@ msgstr "ممثل العميل"
 #: model:ir.model.fields,field_description:miqdar_core.field_miqdar_contract__assignment_ids
 msgid "Client representatives"
 msgstr "ممثلو العميل"
-
-#. module: miqdar_core
-#: model:ir.model.fields.selection,name:miqdar_core.selection__miqdar_contract__state__closed
-msgid "Closed"
-msgstr "مغلق"
 
 #. module: miqdar_core
 #: model:ir.model.fields,field_description:miqdar_core.field_miqdar_boq_import_row__key

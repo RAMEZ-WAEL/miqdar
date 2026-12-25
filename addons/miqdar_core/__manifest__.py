@@ -1,7 +1,7 @@
 {
     "name": "Miqdar Core",
     "summary": "Measured scope, site evidence, client review and frozen progress certificates",
-    "version": "20.0.1.0.0",
+    "version": "20.0.1.0.1",
     "category": "Services/Project",
     "author": "Ramez Wael",
     "license": "Other proprietary",

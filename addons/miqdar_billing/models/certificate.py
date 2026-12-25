@@ -55,6 +55,13 @@ class MiqdarCertificate(models.Model):
     def _current_link(self):
         return self.billing_link_ids.filtered("is_current")
 
+    # ---- certification ----
+
+    def action_certify(self, expected_revision=None):
+        self._require_role("miqdar_core.group_controller")
+        self.sudo().contract_id._check_advance_settled()
+        return super().action_certify(expected_revision)
+
     # ---- creation ----
 
     def action_create_invoice(self):
@@ -242,12 +249,16 @@ class MiqdarCertificate(models.Model):
     def _retained_maturity(self):
         return self._maturity(self.amount_retention and self.retention_due_date)
 
-    def _payment_action(self, line):
+    def _payment_action(self, line, amount=None):
+        """Open Odoo's payment window on one installment. ``amount`` proposes less than its open balance."""
         if not line or line.reconciled:
             raise UserError(self.env._("There is nothing open on this installment."))
+        proposed = {} if amount is None else {
+            "default_amount": amount, "default_custom_user_amount": amount,
+            "default_custom_user_currency_id": self.currency_id.id}
         return {"type": "ir.actions.act_window", "res_model": "account.payment.register",
                 "name": self.env._("Register a receipt"), "views": [(False, "form")], "target": "new",
-                "context": {"active_model": "account.move.line", "active_ids": line.ids}}
+                "context": {"active_model": "account.move.line", "active_ids": line.ids, **proposed}}
 
     def action_receive_current(self):
         """Open Odoo's payment window on the current installment only."""
@@ -260,9 +271,11 @@ class MiqdarCertificate(models.Model):
         self._require_role("miqdar_billing.group_accountant")
         line = self._retained_maturity()
         received = line.amount_currency - line.amount_residual_currency
-        if self.currency_id.compare_amounts(sum(self.sudo().release_ids.mapped("amount")), received) <= 0:
+        released = self.currency_id.round(sum(self.sudo().release_ids.mapped("amount")) - received)
+        if released <= 0:
             raise UserError(self.env._("The controller has not released this retention yet."))
-        return self._payment_action(line)
+        partial = self.currency_id.compare_amounts(released, line.amount_residual_currency) < 0
+        return self._payment_action(line, released if partial else None)
 
     def action_open_invoice(self):
         self.ensure_one()

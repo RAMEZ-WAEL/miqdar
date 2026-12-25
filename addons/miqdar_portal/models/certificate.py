@@ -43,8 +43,9 @@ class MiqdarCertificate(models.Model):
                 "requested": self._document_quantity(line.qty_requested), "requested_raw": compact(quantity(self.env, line.qty_requested)),
                 "evidenced": self._document_quantity(line.qty_evidenced),
                 "accepted": self._document_quantity(line.qty_accepted), "default": compact(default),
-                "limit": compact(min(quantity(self.env, line.qty_requested), quantity(self.env, line.qty_evidenced))
-                                 if self.contract_id.require_evidence else quantity(self.env, line.qty_requested)),
+                "limit": compact(line._acceptable()),
+                "early": self._document_quantity(line._too_early()) if line.status == "approved" and line._too_early() else "",
+                "effective_from": str(line.scope_line_id.effective_from or ""),
                 "step": "1" if line.scope_line_id.unit_id.indivisible else "0.001",
                 "amount_requested": shown(line.amount_requested), "amount_certified": shown(line.amount_certified),
                 "reason": line.reason or "", "reason_label": self._document_reason(line.reason_code),

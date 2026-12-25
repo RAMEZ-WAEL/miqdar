@@ -150,6 +150,10 @@ class MiqdarMeasurement(models.Model):
         if closed and self.work_date <= closed:
             raise UserError(self.env._(
                 "The period up to %s is certified. Date the new inspection in the open period.", closed))
+        if scope.status == "approved" and not scope._is_effective(self.work_date):
+            raise UserError(self.env._(
+                "%(key)s counts from %(date)s. Earlier work is not part of the approved scope.",
+                key=scope.key, date=scope.effective_from))
         if not self.origin_line_id:
             self._warn_about_deferral()
         else:

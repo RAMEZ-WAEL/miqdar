@@ -1,7 +1,7 @@
 {
     "name": "Miqdar Demonstration",
     "summary": "Synthetic story built through the normal business methods, and the integration tests",
-    "version": "20.0.1.0.0",
+    "version": "20.0.1.0.1",
     "category": "Hidden",
     "author": "Ramez Wael",
     "license": "Other proprietary",

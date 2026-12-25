@@ -1,6 +1,7 @@
 from odoo import api, fields, models
 from odoo.exceptions import UserError
 from odoo.fields import Command
+from odoo.tools import formatLang
 
 
 class MiqdarContract(models.Model):
@@ -29,6 +30,22 @@ class MiqdarContract(models.Model):
             return 0.0
         return self.currency_id.round(sum(move._miqdar_receipts().values()))
 
+    def _check_advance_settled(self):
+        """Stop a certificate while the advance is still open.
+
+        Recovery is a cumulative target of the advance received. A receipt after a certificate would change what
+        that certificate should have recovered, and every later valuation would refuse the history.
+        """
+        self.ensure_one()
+        move, currency = self.advance_move_id, self.currency_id
+        if not self.recovery_bp or move.state not in ("draft", "posted") or move.payment_state == "reversed" \
+                or currency.is_zero(move.amount_residual):
+            return
+        raise UserError(self.env._(
+            "The advance invoice still has %s open. Register its receipt, or reverse what will not be paid. "
+            "Recovery starts with the first certificate and cannot change later.",
+            formatLang(self.env, move.amount_residual, currency_obj=currency)))
+
     def _billed_moves(self):
         """Posted invoices of the contract: the advance and the current certificate invoices."""
         links = self.env["miqdar.billing.link"].search([("contract_id", "in", self.ids), ("is_current", "=", True)])
@@ -47,6 +64,10 @@ class MiqdarContract(models.Model):
             raise UserError(self.env._("The advance invoice already exists: %s", live.display_name))
         if live and this._issued():
             raise UserError(self.env._("Certificates already recovered part of the advance. Review them first."))
+        if this.recovery_bp and this._issued():
+            raise UserError(self.env._(
+                "Recovery starts with the first certificate, and it was issued without an advance. "
+                "Agree a separate contract for an advance now."))
         if method != "fixed" or not this.advance_amount \
                 or this.currency_id.compare_amounts(amount, this.advance_amount):
             raise UserError(self.env._("The advance must be one fixed amount, equal to the agreed advance."))

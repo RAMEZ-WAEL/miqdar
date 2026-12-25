@@ -178,3 +178,71 @@ class Billing(MiqdarCase):
         self.assertFalse(certificate.sudo().billing_link_ids)
         self.assertEqual(self.env["account.payment.term"].search_count([]), term_count)
         self.assertEqual(self.first.period_end, SEPTEMBER[1])
+
+    def test_partial_release_proposes_the_released_amount(self):
+        self.story.on(self.first.retention_due_date)
+        self.story.as_("controller", self.first).action_release_retention("10000")
+        action = self.story.as_("accountant", self.first).action_receive_retention()
+        window = self.story.as_("accountant", self.env["account.payment.register"]).with_context(
+            **action["context"]).create({})
+        self.assertMoney(window.amount, 10000)
+        window.action_create_payments()
+        self.assertMoney(self.first._retained_maturity().amount_residual, 20000)
+
+
+@tagged("post_install", "-at_install", "miqdar")
+class Advance(MiqdarCase):
+    """Recovery is a cumulative target, so the advance has to be settled before the first certificate."""
+
+    def setUp(self):
+        super().setUp()
+        self.story = self.contract("late")
+        self.accounting = self.story.as_("accountant", self.story.contract)
+
+    def reviewed(self):
+        self.story.on(SEPTEMBER[1])
+        self.story.measure(self.story.item("F01", "400", date(2026, 9, 28)))
+        certificate = self.story.submit(*SEPTEMBER)
+        self.story.decide(certificate)
+        return certificate
+
+    def invoice_advance(self):
+        self.accounting.action_create_advance_invoice()
+        move = self.accounting.advance_move_id
+        move.invoice_date = SEPTEMBER[0]
+        move.action_post()
+        return move
+
+    def test_an_open_advance_stops_the_first_certificate(self):
+        move, certificate = self.invoice_advance(), self.reviewed()
+        self.story.receive(move._miqdar_maturities(), 50000, SEPTEMBER[0])
+        with self.assertRaisesRegex(UserError, "still has .*40,000"):
+            self.story.certify(certificate)
+        self.assertEqual(certificate.sudo().state, "accepted")
+        self.story.receive(move._miqdar_maturities(), 40000, SEPTEMBER[1])
+        self.story.certify(certificate)
+        self.assertAmounts(certificate, certified=160000, recovery=32000)
+
+    def test_a_reversed_advance_lets_the_work_continue(self):
+        move, certificate = self.invoice_advance(), self.reviewed()
+        wizard = self.accounting.env["account.move.reversal"].with_context(
+            active_model="account.move", active_ids=move.ids).create({
+                "journal_id": move.journal_id.id, "reason": "Never paid", "date": SEPTEMBER[1]})
+        wizard.refund_moves()
+        refund = move.reversal_move_ids
+        if refund.state == "draft":
+            refund.action_post()
+        if move.payment_state != "reversed":
+            (move | refund).line_ids.filtered(
+                lambda line: line.account_id.account_type == "asset_receivable" and not line.reconciled).reconcile()
+        self.story.certify(certificate)
+        self.assertAmounts(certificate, certified=160000, recovery=0, invoice=160000)
+
+    def test_no_advance_after_the_first_certificate(self):
+        certificate = self.reviewed()
+        self.story.certify(certificate)
+        with self.assertRaisesRegex(UserError, "first certificate"):
+            self.accounting.action_create_advance_invoice()
+        self.story.on(date(2026, 10, 31))
+        self.story.measure(self.story.item("F01", "10", date(2026, 10, 20)))
+        self.assertTrue(self.story.submit(date(2026, 10, 1), date(2026, 10, 31)))

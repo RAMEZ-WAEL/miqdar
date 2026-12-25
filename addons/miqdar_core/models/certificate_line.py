@@ -73,15 +73,26 @@ class MiqdarCertificateLine(models.Model):
             approved=self.status == "approved" if approved is None else approved,
             indivisible=self.scope_line_id.unit_id.indivisible)
 
-    def _proposed(self):
-        """What the evidence supports today. A suggestion, never a decision."""
+    def _too_early(self):
+        """Requested work dated before the scope took effect. It stays on record and is never payable."""
+        self.ensure_one()
+        scope = self.scope_line_id
+        early = self.measurement_ids.filtered(lambda item: not scope._is_effective(item.work_date))
+        return quantity(self.env, round(sum(early.mapped("quantity")), 3))
+
+    def _acceptable(self):
+        """The most a reviewer can accept: effective work, and inspected if the contract asks for it."""
         self.ensure_one()
         if self.status != "approved":
             return quantity(self.env, 0.0)
-        asked = quantity(self.env, self.qty_requested)
+        payable = quantity(self.env, self.qty_requested) - self._too_early()
         if not self.contract_id.require_evidence:
-            return asked
-        return min(asked, quantity(self.env, self.qty_evidenced))
+            return payable
+        return min(payable, quantity(self.env, self.qty_evidenced))
+
+    def _proposed(self):
+        """What the evidence supports today. A suggestion, never a decision."""
+        return self._acceptable()
 
     def _open_deferral(self):
         """Requested here, not accepted, and not resubmitted yet."""

@@ -27,6 +27,11 @@ msgstr ". انسخ ملاحظاتك أولًا، ما زالت في النموذ
 
 #. module: miqdar_portal
 #: model_terms:ir.ui.view,arch_db:miqdar_portal.certificate_page
+msgid ". Part of the request is dated earlier and cannot be accepted:"
+msgstr ". جزء من الطلب بتاريخ سابق ولا يمكن قبوله:"
+
+#. module: miqdar_portal
+#: model_terms:ir.ui.view,arch_db:miqdar_portal.certificate_page
 msgid "<strong>Certified this period</strong>"
 msgstr "<strong>المعتمد هذه الفترة</strong>"
 
@@ -277,6 +282,11 @@ msgstr "طلب الموقع"
 #: model_terms:ir.ui.view,arch_db:miqdar_portal.certificate_page
 msgid "This invoice was reversed. The issued certificate is unchanged."
 msgstr "عُكست هذه الفاتورة. الشهادة الصادرة لم تتغير."
+
+#. module: miqdar_portal
+#: model_terms:ir.ui.view,arch_db:miqdar_portal.certificate_page
+msgid "This variation counts from"
+msgstr "يُحتسب أمر التغيير هذا من تاريخ"
 
 #. module: miqdar_portal
 #: model_terms:ir.ui.view,arch_db:miqdar_portal.certificate_page

@@ -43,8 +43,8 @@ class MiqdarBoqImport(models.Model):
         """Compare the stored file with live records and describe each row."""
         contract = self.contract_id
         units = {unit.code: unit for unit in self.env["miqdar.unit"].search([("company_id", "=", contract.company_id.id)])}
-        tasks = {task.name: task for task in self.env["project.task"].sudo().search(
-            [("project_id", "=", contract.project_id.id)])}
+        no_task = self.env["project.task"].sudo()
+        tasks = {task.name: task for task in no_task.search([("project_id", "=", contract.project_id.id)])}
         content = self.content.content if self.content else b""
         try:
             rows = boq_csv.parse(
@@ -61,12 +61,12 @@ class MiqdarBoqImport(models.Model):
                 action = "error"
             elif not live:
                 action = "create"
-            elif (float(row.quantity), float(row.unit_price), row.unit, tasks[row.task]) == (
+            elif (float(row.quantity), float(row.unit_price), row.unit, tasks.get(row.task, no_task)) == (
                     round(live.quantity, 3), live.price_unit, live.unit_id.code, live.task_id):
                 action = "same"
             else:
                 action = "update"
-            plan.append((row, action, before, units.get(row.unit), tasks.get(row.task)))
+            plan.append((row, action, before, units.get(row.unit), tasks.get(row.task, no_task)))
         return content, plan
 
     def _file_error(self, error):

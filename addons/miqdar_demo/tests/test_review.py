@@ -5,7 +5,7 @@ from odoo.exceptions import AccessError, UserError
 from odoo.tests import tagged
 
 from odoo.addons.miqdar_core.models.tools import StaleRevisionError
-from .common import SEPTEMBER, MiqdarCase
+from .common import OCTOBER, SEPTEMBER, MiqdarCase
 
 DAY = date(2026, 9, 20)
 
@@ -100,3 +100,76 @@ class Review(MiqdarCase):
             self.certificate.sudo().line_ids[:1].qty_accepted = 1
         with self.assertRaises(UserError):
             self.story.contract.sudo().recovery_bp = 1
+
+
+@tagged("post_install", "-at_install", "miqdar")
+class EffectiveDate(MiqdarCase):
+    """Work dated before a variation takes effect is never payable, and never in the way."""
+
+    def setUp(self):
+        super().setUp()
+        self.story = self.contract("early")
+
+    def signs(self, effective, approve=True):
+        variation = self.story.variation("V01", "Client asked for signs", effective, [
+            ("V01", "Directional signs", "each", 50, 1000)])
+        if approve:
+            self.story.approve(variation)
+        return variation
+
+    def line(self, certificate, key="V01"):
+        return certificate.sudo().line_ids.filtered(lambda line: line.key == key)
+
+    def test_early_work_does_not_hold_back_valid_work(self):
+        """Two signs measured while the price was open, ten after it took effect."""
+        self.story.first()
+        variation = self.signs(date(2026, 10, 10), approve=False)
+        self.story.on(OCTOBER[1])
+        self.story.measure(self.story.item("V01", "2", date(2026, 10, 5)))
+        self.story.approve(variation)
+        self.story.measure(self.story.item("V01", "10", date(2026, 10, 12)))
+        certificate = self.story.submit(*OCTOBER)
+        line = self.line(certificate)
+        self.assertEqual((line.status, line.qty_requested, line._proposed()), ("approved", 12, 10))
+        self.assertAmounts(certificate, requested=12000, pending=0, eligible=12000)
+        with self.assertRaisesRegex(UserError, "10 Oct|2026-10-10"):
+            self.story.decide(certificate, accepted={"V01": "11"}, reasons={"V01": ("scope", "One is fine")})
+        self.story.decide(certificate, reasons={"V01": ("scope", "Two were made before the instruction")})
+        self.story.certify(certificate)
+        self.assertAmounts(certificate, certified=10000, deferred=2000)
+        self.assertEqual(line._open_deferral(), 2)
+
+    def test_early_work_does_not_block_the_next_certificate(self):
+        """It arrives while the first certificate with this variation is with the client."""
+        self.story.first()
+        variation = self.signs(date(2026, 10, 10), approve=False)
+        self.story.on(OCTOBER[1])
+        early = self.env["miqdar.measurement"].browse(
+            self.story.measure(self.story.item("V01", "2", date(2026, 10, 5)))[0]["id"])
+        self.story.approve(variation)
+        self.story.measure(self.story.item("V01", "10", date(2026, 10, 12)))
+        early.sudo().state = "draft"  # still on the engineer's desk
+        certificate = self.story.submit(*OCTOBER)
+        early.sudo().state = "submitted"
+        self.story.decide(certificate)
+        self.story.certify(certificate)
+        self.story.on(date(2026, 11, 30))
+        self.story.measure(self.story.item("F01", "10", date(2026, 11, 12)))
+        following = self.story.submit(date(2026, 11, 1), date(2026, 11, 30))
+        line = self.line(following)
+        self.assertEqual((line.status, line.qty_prior, line.qty_requested, line._proposed()), ("approved", 10, 2, 0))
+        self.story.decide(following, reasons={"V01": ("scope", "Made before the instruction")})
+        self.story.certify(following)
+        self.assertAmounts(following, certified=4000, deferred=2000)
+
+    def test_early_work_is_never_accepted_without_evidence_rules_either(self):
+        self.story = self.contract("trust", terms={"require_evidence": False})
+        self.test_early_work_does_not_hold_back_valid_work()
+
+    def test_engineer_hears_at_once_that_work_is_too_early(self):
+        self.story.first()
+        self.signs(date(2026, 10, 10))
+        self.story.on(OCTOBER[1])
+        result, = self.story.measure(self.story.item("V01", "2", date(2026, 10, 5)))
+        self.assertEqual(result["status"], "rejected")
+        self.assertIn("2026-10-10", result["message"])

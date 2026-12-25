@@ -54,6 +54,16 @@ class Imports(MiqdarCase):
         self.assertEqual((contract.scope_line_ids, len(contract.sale_order_id.order_line)), (lines, 3))
         self.assertMoney(contract.sale_order_id.amount_untaxed, 1000000)
 
+    def test_a_row_without_a_task(self):
+        contract = self.quotation()
+        content = (DATA / "boq_creek_house.csv").read_bytes().replace(b",Level 1", b",", 1)
+        for expected in ("create", "same"):
+            batch = self.load(contract, content)
+            batch.action_preview()
+            self.assertEqual(set(batch.row_ids.mapped("action")), {expected})
+            batch.action_apply()
+        self.assertEqual(len(contract.scope_line_ids.filtered(lambda line: not line.task_id)), 1)
+
     def test_stale_preview(self):
         contract, content = self.quotation(), (DATA / "boq_creek_house.csv").read_bytes()
         batches = [self.load(contract, content), self.load(contract, content.replace(b",400.00,", b",410.00,"))]

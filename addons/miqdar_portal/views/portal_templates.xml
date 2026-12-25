@@ -65,6 +65,7 @@
                         <fieldset t-if="line['requested_raw'] != '0'" t-att-class="'o_miqdar_line' + (' o_miqdar_pending' if line['status'] == 'pending' else '')">
                             <legend><bdi dir="ltr" t-out="line['key']"/> <t t-out="line['name']"/></legend>
                             <p t-if="line['status'] == 'pending'">This variation is not approved. It is shown for information and is excluded from the amount.</p>
+                            <p t-if="line['early']">This variation counts from <bdi dir="ltr" t-out="line['effective_from']"/>. Part of the request is dated earlier and cannot be accepted: <bdi dir="ltr"><t t-out="line['early']"/> <t t-out="line['unit']"/></bdi></p>
                             <dl class="o_miqdar_facts">
                                 <div><dt>Scope</dt><dd><bdi dir="ltr"><t t-out="line['scope']"/> <t t-out="line['unit']"/></bdi></dd></div>
                                 <div><dt>Certified before</dt><dd><bdi dir="ltr" t-out="line['prior']"/></dd></div>

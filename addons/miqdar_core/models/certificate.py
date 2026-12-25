@@ -141,12 +141,15 @@ class MiqdarCertificate(models.Model):
             found = by_scope.get(scope, self.env["miqdar.measurement"])
             if scope.status == "rejected" or (scope.status == "pending" and not found):
                 continue
-            # Work dated before the effective date stays excluded, even once the scope is approved.
-            effective = scope.status == "approved" and all(scope._is_effective(item.work_date) for item in found)
+            # Work dated before the effective date is never payable. Alone it leaves the scope excluded. Next to
+            # payable work, or after an earlier certificate, only that part stays open.
+            payable = found.filtered(lambda item: scope._is_effective(item.work_date))
+            effective = scope.status == "approved" and bool(payable or not found or scope.certified_qty)
             requested = round(sum(found.mapped("quantity")), 3)
             covered = round(sum(
                 min(item.quantity, sum(item.evidence_ids.filtered(
-                    lambda file: file.state == "valid").mapped("covered_qty"))) for item in found), 3)
+                    lambda file: file.state == "valid").mapped("covered_qty")))
+                for item in (payable if effective else found)), 3)
             values.append({
                 "certificate_id": self.id, "scope_line_id": scope.id,
                 "status": "approved" if effective else "pending", "price_unit": scope.price_unit,
@@ -334,6 +337,10 @@ class MiqdarCertificate(models.Model):
                 raise UserError(env._("%s is a pending variation and cannot be valued.", line.key))
             if accepted > asked:
                 raise UserError(env._("%s: the accepted quantity exceeds the request.", line.key))
+            if line.status == "approved" and accepted > asked - line._too_early():
+                raise UserError(env._(
+                    "%(key)s counts from %(date)s. %(quantity)s of the request is dated earlier and cannot be accepted.",
+                    key=line.key, date=line.scope_line_id.effective_from, quantity=compact(line._too_early())))
             if self.contract_id.require_evidence and accepted > quantity(env, line.qty_evidenced):
                 raise UserError(env._("%(key)s: validated evidence covers %(covered)s only.", key=line.key,
                                       covered=compact(quantity(env, line.qty_evidenced))))

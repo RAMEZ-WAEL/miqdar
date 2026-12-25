@@ -41,6 +41,19 @@ class Portal(HttpCase):
     def decide(self, data):
         return self.url_open(f"{self.url}/decide", data=data, allow_redirects=False)
 
+    def test_the_client_sees_what_is_dated_too_early(self):
+        story = Contract(self.site, "early", "Early work", terms={"advance_amount": 0, "recovery_bp": 0})
+        variation = story.variation("V01", "Signs", date(2026, 9, 10), [("V01", "Signs", "each", 50, 1000)])
+        story.on(SEPTEMBER[1])
+        story.measure(story.item("V01", "2", date(2026, 9, 5)))
+        story.approve(variation)
+        story.measure(story.item("V01", "10", date(2026, 9, 12)))
+        certificate = story.submit(*SEPTEMBER)
+        self.login("client")
+        text = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", self.url_open(f"/my/certificates/{certificate.id}").text))
+        self.assertIn("This variation counts from 2026-09-10. Part of the request is dated earlier and cannot be "
+                      "accepted: 2 each", text)
+
     def test_accept_and_repeat(self):
         self.login("client")
         data = self.form(self.page())

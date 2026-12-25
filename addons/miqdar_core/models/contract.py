@@ -30,7 +30,7 @@ class MiqdarContract(models.Model):
     currency_id = fields.Many2one(related="company_id.currency_id")
     partner_id = fields.Many2one(string="Customer", related="sale_order_id.partner_id", store=True)
     state = fields.Selection(
-        [("draft", "Preparing"), ("active", "Active"), ("closed", "Closed")],
+        [("draft", "Preparing"), ("active", "Active")],
         default="draft", required=True, readonly=True, copy=False, tracking=True)
 
     recovery_bp = fields.Integer(

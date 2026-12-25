@@ -41,7 +41,7 @@ def parse(content, *, units, tasks, places=2):
     """Return the rows of a template.
 
     ``units`` maps a unit code to a boolean, true when the unit is indivisible.
-    ``tasks`` is the set of task names the project offers. Error entries are
+    ``tasks`` is the set of task names the project offers, a row may leave it empty. Error entries are
     ``(code, detail)`` pairs so that the interface can translate them.
     """
     if len(content) > MAX_BYTES:
@@ -84,7 +84,7 @@ def parse(content, *, units, tasks, places=2):
             row.errors.append(("no_description", ""))
         if row.unit not in units:
             row.errors.append(("unknown_unit", row.unit))
-        if row.task not in tasks:
+        if row.task and row.task not in tasks:
             row.errors.append(("unknown_task", row.task))
         for name, digits in (("quantity", 3), ("unit_price", places)):
             try:

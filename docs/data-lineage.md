@@ -20,7 +20,8 @@ How each amount on the page leads back to a record.
 - A certificate collects submitted measurements dated up to the end of its period, late ones included.
 - A resubmission belongs to the period in which the work was inspected again. It points to the earlier
   certificate line, and the open deferral limits its quantity.
-- A variation counts from its effective date. That date must fall after the last certificate period.
+- A variation counts from its effective date. That date must fall after the last certificate period. Once it is approved,
+  an engineer cannot send work dated earlier. Work that was sent before stays in the request and is never accepted.
 - "Today" is the date in the contract's time zone. The demonstration sets a fixed date.
 - An installment is due today on its date and overdue from the next day.
 

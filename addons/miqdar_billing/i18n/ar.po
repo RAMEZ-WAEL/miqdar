@@ -481,6 +481,12 @@ msgstr "المقبوض من المبلغ المحتجز"
 
 #. module: miqdar_billing
 #. odoo-python
+#: code:addons/miqdar_billing/models/contract.py:0
+msgid "Recovery starts with the first certificate, and it was issued without an advance. Agree a separate contract for an advance now."
+msgstr "يبدأ الاسترداد مع أول شهادة، وقد صدرت دون دفعة مقدمة. اتفق على عقد منفصل إذا لزمت دفعة مقدمة الآن."
+
+#. module: miqdar_billing
+#. odoo-python
 #: code:addons/miqdar_billing/models/certificate.py:0
 msgid "Register a receipt"
 msgstr "تسجيل مقبوضات"
@@ -583,6 +589,13 @@ msgstr "فاتورة الدفعة المقدمة موجودة من قبل: %s"
 #: code:addons/miqdar_billing/models/sale_order.py:0
 msgid "The advance invoice differs from the agreed amount, so nothing was saved."
 msgstr "تختلف فاتورة الدفعة المقدمة عن المبلغ المتفق عليه، فلم يُحفظ شيء."
+
+#. module: miqdar_billing
+#. odoo-python
+#: code:addons/miqdar_billing/models/contract.py:0
+#, python-format
+msgid "The advance invoice still has %s open. Register its receipt, or reverse what will not be paid. Recovery starts with the first certificate and cannot change later."
+msgstr "ما زال في فاتورة الدفعة المقدمة مبلغ مفتوح: %s. سجّل المقبوض، أو اعكس ما لن يُدفع. يبدأ الاسترداد مع أول شهادة ولا يتغير بعدها."
 
 #. module: miqdar_billing
 #. odoo-python

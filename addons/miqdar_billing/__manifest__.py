@@ -1,7 +1,7 @@
 {
     "name": "Miqdar Billing",
     "summary": "One certified event, one native invoice with two maturities and a traced advance",
-    "version": "20.0.1.0.0",
+    "version": "20.0.1.0.1",
     "category": "Accounting/Accounting",
     "author": "Ramez Wael",
     "license": "Other proprietary",

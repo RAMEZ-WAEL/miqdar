@@ -1,7 +1,7 @@
 {
     "name": "Miqdar Client Review",
     "summary": "Named client representatives review one exact certificate revision",
-    "version": "20.0.1.0.0",
+    "version": "20.0.1.0.1",
     "category": "Services/Project",
     "author": "Ramez Wael",
     "license": "Other proprietary",

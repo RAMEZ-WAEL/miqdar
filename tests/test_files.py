@@ -28,6 +28,10 @@ class BoqTemplate(unittest.TestCase):
         self.assertEqual(rows[1].errors, [("duplicate_key", "2")])
         self.assertEqual([code for code, _ in rows[2].errors], ["unknown_unit", "unknown_task"])
 
+    def test_task_and_arabic_text_are_optional(self):
+        row, = parse("F01,Floor,,m2,10,4,\n")
+        self.assertEqual((row.task, row.errors), ("", []))
+
     def test_numbers(self):
         self.assertEqual(self.codes("A1,x,,m2,1.0001,4,Level 1\n"), ["quantity:precision"])
         self.assertEqual(self.codes("A1,x,,m2,-1,4,Level 1\n"), ["quantity:not_a_number"])

@@ -115,7 +115,6 @@ Choose a reason,اختر سببًا
 Choose a scope line of the same contract.,اختر بندًا من نطاق العقد نفسه.
 Client representative,ممثل العميل
 Client representatives,ممثلو العميل
-Closed,مغلق
 Code,الرمز
 Collect measurements again,جمع القياسات من جديد
 Commercial controller,المراقب التجاري
@@ -262,6 +261,8 @@ Item,البند
 Justification,المبرر
 Key,الرمز
 %(key)s: %(asked)s would exceed the scope of %(scope)s.,%(key)s: الكمية %(asked)s تتجاوز النطاق %(scope)s.
+%(key)s counts from %(date)s. Earlier work is not part of the approved scope.,‏%(key)s يُحتسب من تاريخ %(date)s. العمل السابق لهذا التاريخ ليس ضمن النطاق المعتمد.
+%(key)s counts from %(date)s. %(quantity)s of the request is dated earlier and cannot be accepted.,‏%(key)s يُحتسب من تاريخ %(date)s. جزء من الطلب، وكميته %(quantity)s، بتاريخ سابق ولا يمكن قبوله.
 %(key)s: validated evidence covers %(covered)s only.,%(key)s: الأدلة المتحقق منها تغطي %(covered)s فقط.
 Less advance recovered,يُخصم المسترد من الدفعة المقدمة
 Less deferred work,يُخصم العمل المؤجل
@@ -341,6 +342,7 @@ overdue,متأخر
 Paid,مدفوعة
 Partly paid,مدفوعة جزئيًا
 Customer,العميل
+. Part of the request is dated earlier and cannot be accepted:,. جزء من الطلب بتاريخ سابق ولا يمكن قبوله:
 Payload,المحتوى
 Pending approval,بانتظار الاعتماد
 Pending variation,أمر تغيير معلّق
@@ -392,6 +394,7 @@ Record,السجل المرتبط
 Record site work,تسجيل أعمال الموقع
 Records measurements on assigned contracts only.,يسجّل القياسات على العقود المعيّن عليها فقط.
 Record today's work,سجّل عمل اليوم
+"Recovery starts with the first certificate, and it was issued without an advance. Agree a separate contract for an advance now.",يبدأ الاسترداد مع أول شهادة، وقد صدرت دون دفعة مقدمة. اتفق على عقد منفصل إذا لزمت دفعة مقدمة الآن.
 Register a receipt,تسجيل مقبوضات
 Reject,رفض
 Rejected,مرفوض
@@ -520,6 +523,7 @@ Terms,الشروط
 The accepted quantity must stay within the request and the approved scope.,يجب أن تبقى الكمية المقبولة ضمن المطلوب وضمن النطاق المعتمد.
 The advance invoice already exists: %s,فاتورة الدفعة المقدمة موجودة من قبل: %s
 "The advance invoice differs from the agreed amount, so nothing was saved.",تختلف فاتورة الدفعة المقدمة عن المبلغ المتفق عليه، فلم يُحفظ شيء.
+"The advance invoice still has %s open. Register its receipt, or reverse what will not be paid. Recovery starts with the first certificate and cannot change later.",ما زال في فاتورة الدفعة المقدمة مبلغ مفتوح: %s. سجّل المقبوض، أو اعكس ما لن يُدفع. يبدأ الاسترداد مع أول شهادة ولا يتغير بعدها.
 "The advance must be one fixed amount, equal to the agreed advance.",يجب أن تكون الدفعة المقدمة مبلغًا ثابتًا واحدًا يساوي المتفق عليه.
 The advance must sit on exactly one down payment line of the order.,يجب أن تكون الدفعة المقدمة في بند دفعة مقدمة واحد فقط في أمر البيع.
 The advance recovery line is missing.,بند استرداد الدفعة المقدمة غير موجود.
@@ -626,6 +630,7 @@ This source ID is already used for other work.,معرّف المصدر مستخ�
 This unit code already exists.,رمز الوحدة موجود من قبل.
 This unit is counted in whole items: %s,تُعد هذه الوحدة بأعداد كاملة: %s
 This variation changed since you opened it. Reload and review it again.,تغيّر أمر التغيير منذ فتحته. أعد تحميله وراجعه من جديد.
+This variation counts from,يُحتسب أمر التغيير هذا من تاريخ
 This variation is not approved. It is shown for information and is excluded from the amount.,أمر التغيير هذا غير معتمد. يظهر للعلم فقط وهو مستبعد من المبلغ.
 This variation number already exists.,رقم أمر التغيير موجود من قبل.
 Timezone,المنطقة الزمنية

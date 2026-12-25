@@ -1,7 +1,7 @@
 {
     "name": "Miqdar Purchase Exposure",
     "summary": "Internal view of purchase commitments and billed cost for one project",
-    "version": "20.0.1.0.0",
+    "version": "20.0.1.0.1",
     "category": "Services/Project",
     "author": "Ramez Wael",
     "license": "Other proprietary",
