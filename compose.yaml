@@ -1,0 +1,90 @@
+# Always start this file through tools/miqdarctl.py. It chooses the project name, a free
+# loopback port, limits that fit the host, and the secrets folder.
+name: ${MIQDAR_PROJECT:?use tools/miqdarctl.py}
+
+x-logging: &logging
+  driver: json-file
+  options: {max-size: 5m, max-file: "2"}
+
+services:
+  db:
+    image: postgres:17-alpine@sha256:84962f84a57fd2e6333de040999ad81cb6497e10bbf428579955fec06c5db325
+    environment:
+      POSTGRES_USER: odoo
+      POSTGRES_DB: postgres
+      POSTGRES_PASSWORD_FILE: /run/miqdar/db_password
+    command: [postgres, -c, shared_buffers=128MB, -c, max_connections=40]
+    volumes:
+      - db:/var/lib/postgresql/data
+      - ${MIQDAR_SECRETS:?}:/run/miqdar:ro
+    networks: [data]
+    healthcheck:
+      test: [CMD-SHELL, pg_isready -U odoo -d postgres]
+      interval: 5s
+      timeout: 3s
+      retries: 24
+    cpus: ${MIQDAR_DB_CPUS:?}
+    mem_limit: 512m
+    pids_limit: 128
+    security_opt: ["no-new-privileges:true"]
+    logging: *logging
+
+  odoo:
+    build: {context: docker, dockerfile: Dockerfile}
+    image: miqdar-odoo:20.0
+    depends_on:
+      db: {condition: service_healthy}
+    environment:
+      HOST: db
+      USER: odoo
+      PASSWORD_FILE: /run/miqdar/db_password
+    command: [odoo, --database, "${MIQDAR_DATABASE:?}", --db-filter, "^${MIQDAR_DATABASE:?}$$"]
+    # Outside names do not resolve. Service names still do.
+    dns: [127.0.0.1]
+    ports:
+      - "127.0.0.1:${MIQDAR_PORT:?}:8069"
+    volumes:
+      - filestore:/var/lib/odoo
+      - ./addons:/mnt/extra-addons:ro
+      - ./docker/odoo.conf:/etc/odoo/odoo.conf:ro
+      - ${MIQDAR_SECRETS:?}:/run/miqdar:ro
+    networks: [data, web]
+    healthcheck:
+      # A one-off job has no server to ask, and a request during its shutdown would only fill the log.
+      test: [CMD-SHELL, '[ -n "$$MIQDAR_JOB" ] || curl -fsS -o /dev/null http://127.0.0.1:8069/web/health']
+      interval: 10s
+      timeout: 5s
+      retries: 30
+    cpus: ${MIQDAR_ODOO_CPUS:?}
+    mem_limit: 2g
+    pids_limit: 256
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    logging: *logging
+
+  browser:
+    profiles: [e2e]
+    build: {context: e2e, dockerfile: ../docker/e2e.Dockerfile}
+    image: miqdar-e2e:1.66.1
+    environment:
+      BASE_URL: http://odoo:8069
+      LOGINS: /run/miqdar/logins.json
+      SCENARIO: /evidence/scenario.json
+      OUTPUT: /evidence/browser
+    volumes:
+      - ${MIQDAR_SECRETS:?}/logins.json:/run/miqdar/logins.json:ro
+      - ${MIQDAR_EVIDENCE:?}:/evidence
+    networks: [data]
+    cpus: ${MIQDAR_ODOO_CPUS:?}
+    mem_limit: 1536m
+    shm_size: 512m
+    security_opt: ["no-new-privileges:true"]
+    logging: *logging
+
+networks:
+  data: {internal: true}
+  web: {}
+
+volumes:
+  db: {}
+  filestore: {}

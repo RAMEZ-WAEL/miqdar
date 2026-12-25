@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <div t-name="miqdar_core.Trace" class="o_action o_miqdar_trace overflow-auto">
+        <div t-if="this.state.status === 'loading'" class="p-4" role="status">Loading the figures…</div>
+        <div t-elif="this.state.status === 'denied'" class="p-4" role="alert">
+            <h2>You cannot open this certificate</h2>
+            <p>Ask the commercial controller for access to the contract.</p>
+        </div>
+        <div t-elif="this.state.status === 'failed'" class="p-4" role="alert">
+            <h2>The figures did not load</h2>
+            <p t-out="this.state.error"/>
+            <button type="button" class="btn btn-primary" t-on-click="() => this.retry()">Try again</button>
+        </div>
+        <main t-else="" class="o_miqdar_page">
+            <t t-set="cert" t-value="this.state.data.certificate"/>
+            <t t-set="head" t-value="this.state.data.headline"/>
+            <header class="o_miqdar_head">
+                <div>
+                    <p class="o_miqdar_quiet mb-1"><t t-out="cert.project"/> · <t t-out="cert.customer"/></p>
+                    <h1 t-if="head.gap.value !== head.zero">Where did the <bdi dir="ltr" t-out="head.gap.text"/> go?</h1>
+                    <h1 t-else="">The whole request is due now</h1>
+                    <p class="mb-0">
+                        The site requested <bdi dir="ltr" t-out="head.requested.text"/>. The current installment is <strong><bdi dir="ltr" t-out="head.current.text"/></strong>.
+                    </p>
+                </div>
+                <nav aria-label="Certificates">
+                    <button t-foreach="cert.siblings" t-as="item" t-key="item.id" type="button" class="btn btn-sm me-1"
+                            t-att-class="item.id === cert.id ? 'btn-primary' : 'btn-secondary'"
+                            t-att-aria-current="item.id === cert.id ? 'true' : undefined"
+                            t-on-click="() => this.load(item.id)"><bdi dir="ltr" t-out="item.name"/></button>
+                </nav>
+            </header>
+            <p class="o_miqdar_meta">
+                <span class="badge text-bg-secondary" t-out="cert.state_label"/>
+                <span>Period <bdi dir="ltr"><t t-out="cert.period_start"/> – <t t-out="cert.period_end"/></bdi></span>
+                <span>Currency <bdi dir="ltr" t-out="cert.currency"/></span>
+                <span t-if="cert.issue_date">Issued <bdi dir="ltr" t-out="cert.issue_date"/></span>
+                <span t-if="cert.digest">Snapshot <bdi dir="ltr" t-out="cert.digest"/></span>
+            </p>
+            <p t-if="!cert.decided" class="alert alert-info" role="status">Not reviewed yet. These figures follow the validated evidence and are a suggestion.</p>
+            <p t-if="!this.state.data.comparison.intact" class="alert alert-danger" role="alert">The records no longer match the issued snapshot. Stop and investigate.</p>
+
+            <section aria-label="Steps from the request to the installment">
+                <ol class="o_miqdar_steps">
+                    <li t-foreach="this.state.data.steps" t-as="step" t-key="step.code" t-att-class="'o_miqdar_step o_miqdar_' + step.kind">
+                        <button type="button" class="o_miqdar_step_button" t-att-aria-expanded="this.state.open === step.code ? 'true' : 'false'"
+                                t-att-aria-controls="'miqdar_step_' + step.code" t-on-click="() => this.toggle(step.code)">
+                            <span class="o_miqdar_sign" aria-hidden="true" t-out="this.stepSign(step)"/>
+                            <span class="o_miqdar_label" t-out="step.label"/>
+                            <bdi class="o_miqdar_amount" dir="ltr" t-out="step.amount.text"/>
+                            <span class="o_miqdar_bar" aria-hidden="true"><i t-att-style="this.barStyle(step)"/></span>
+                        </button>
+                        <div t-if="this.state.open === step.code" t-att-id="'miqdar_step_' + step.code" class="o_miqdar_detail">
+                            <p t-out="step.explain"/>
+                            <article t-foreach="step.lines" t-as="line" t-key="line_index" class="o_miqdar_line">
+                                <div class="o_miqdar_line_head">
+                                    <strong><bdi t-if="line.key" class="me-1" dir="ltr" t-out="line.key"/><t t-out="line.name"/></strong>
+                                    <bdi dir="ltr" t-out="line.amount.text"/>
+                                </div>
+                                <div class="o_miqdar_quiet"><bdi t-if="line.plain" dir="ltr" t-out="line.formula"/><t t-else="" t-out="line.formula"/></div>
+                                <div t-if="line.reason">Reason: <bdi t-out="line.reason"/></div>
+                                <div t-if="line.decision" t-out="line.decision"/>
+                                <div class="o_miqdar_links">
+                                    <button t-foreach="line.records" t-as="record" t-key="record.model + record.id" type="button"
+                                            class="btn btn-link p-0 me-3" t-on-click="() => this.openRecord(record)" t-out="record.label"/>
+                                </div>
+                            </article>
+                            <p t-if="!step.lines.length" class="o_miqdar_quiet mb-0">This figure is the result of the steps above.</p>
+                        </div>
+                    </li>
+                </ol>
+            </section>
+
+            <section t-if="this.state.data.settlement" class="o_miqdar_block" aria-label="Settlement">
+                <h2>Settlement on <bdi dir="ltr" t-out="this.state.data.settlement.as_of"/></h2>
+                <p>Read from the journal items today. It changes with receipts, the certificate does not.</p>
+                <p t-if="this.state.data.settlement.problem" class="alert alert-warning" role="alert" t-out="this.state.data.settlement.problem"/>
+                <dl class="o_miqdar_pairs">
+                    <t t-foreach="this.state.data.settlement.rows" t-as="row" t-key="row.code">
+                        <dt><t t-out="row.label"/> <small class="o_miqdar_quiet" t-out="row.detail"/></dt>
+                        <dd><bdi dir="ltr" t-out="row.amount.text"/></dd>
+                    </t>
+                </dl>
+                <button t-foreach="this.state.data.settlement.records" t-as="record" t-key="record.model + record.id" type="button"
+                        class="btn btn-link p-0 me-3" t-on-click="() => this.openRecord(record)" t-out="record.label"/>
+            </section>
+
+            <section t-if="this.state.data.later.length" class="o_miqdar_block" aria-label="What happened later">
+                <h2>What happened later</h2>
+                <ul>
+                    <li t-foreach="this.state.data.later" t-as="item" t-key="item_index">
+                        <bdi dir="ltr"><t t-out="item.key"/>: <t t-out="item.quantity"/> <t t-out="item.unit"/></bdi>
+                        <t t-if="item.certified"> certified later in </t><t t-else=""> sent again for </t>
+                        <button t-if="item.certificate_id" type="button" class="btn btn-link p-0" t-on-click="() => this.load(item.certificate_id)"><bdi dir="ltr" t-out="item.certificate"/></button>
+                        <span t-else="">the next certificate</span>
+                    </li>
+                </ul>
+                <p class="o_miqdar_quiet mb-0">This certificate still shows the decision of its own period.</p>
+            </section>
+
+            <section class="o_miqdar_block" aria-label="Comparison with the previous certificate">
+                <h2>This period and the one before</h2>
+                <table class="table table-sm o_miqdar_table">
+                    <thead><tr><th scope="col">Figure</th><th scope="col" class="text-end"><t t-if="this.state.data.comparison.previous"><bdi dir="ltr" t-out="this.state.data.comparison.previous"/></t><t t-else="">Before</t></th><th scope="col" class="text-end"><bdi dir="ltr" t-out="cert.name"/></th><th scope="col" class="text-end">Change</th></tr></thead>
+                    <tbody>
+                        <tr t-foreach="this.state.data.comparison.rows" t-as="row" t-key="row.code">
+                            <th scope="row" t-out="row.label"/>
+                            <td class="text-end"><span class="d-sm-none">Before</span><bdi dir="ltr" t-out="row.previous.text"/></td>
+                            <td class="text-end"><span class="d-sm-none">Now</span><bdi dir="ltr" t-out="row.now.text"/></td>
+                            <td class="text-end"><span class="d-sm-none">Change</span><bdi dir="ltr" t-out="row.change.text"/></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <section class="o_miqdar_block" aria-label="What if">
+                <h2>What if the decision were different?</h2>
+                <p>A preview only. It does not change this certificate.</p>
+                <div t-foreach="this.state.data.what_if" t-as="line" t-key="line.id" class="o_miqdar_field">
+                    <label t-att-for="'miqdar_qty_' + line.id"><bdi dir="ltr" t-out="line.key"/> <t t-out="line.name"/> (<bdi dir="ltr"><t t-out="line.requested"/> <t t-out="line.unit"/></bdi> requested)</label>
+                    <input t-if="line.status === 'approved' or this.state.approve[line.id]" class="form-control" type="number" min="0" inputmode="decimal"
+                           t-att-id="'miqdar_qty_' + line.id" t-att-max="line.requested" t-att-step="line.step" t-att-value="this.state.accepted[line.id]"
+                           t-on-input="(ev) => this.setAccepted(line, ev)"/>
+                    <label t-if="line.status === 'pending'"><input type="checkbox" t-att-checked="this.state.approve[line.id]" t-on-change="(ev) => this.setApproved(line, ev)"/> Assume the variation was approved</label>
+                </div>
+                <button type="button" class="btn btn-primary me-2" t-att-disabled="this.state.previewing" t-on-click="() => this.runPreview()">Recalculate</button>
+                <button type="button" class="btn btn-secondary" t-on-click="() => this.resetPreview()">Start over</button>
+                <p t-if="this.state.previewError" class="alert alert-warning mt-2" role="alert" t-out="this.state.previewError"/>
+                <dl t-if="this.state.preview" class="o_miqdar_pairs mt-3" role="status">
+                    <t t-foreach="this.state.preview" t-as="row" t-key="row.code">
+                        <dt t-out="row.label"/>
+                        <dd><bdi dir="ltr" t-out="row.after.text"/> <small t-if="row.changed" class="o_miqdar_quiet">was <bdi dir="ltr" t-out="row.before.text"/></small></dd>
+                    </t>
+                </dl>
+            </section>
+        </main>
+    </div>
+</templates>

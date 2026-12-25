@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <div t-name="miqdar_cost.Exposure" class="o_action overflow-auto">
+        <div t-if="this.state.status === 'loading'" class="p-4" role="status">Loading the purchase figures…</div>
+        <div t-elif="this.state.status === 'failed'" class="p-4" role="alert">
+            <h2>The purchase figures did not load</h2>
+            <p t-out="this.state.error"/>
+            <button type="button" class="btn btn-primary" t-on-click="() => this.load()">Try again</button>
+        </div>
+        <main t-else="" class="o_miqdar_page">
+            <t t-set="data" t-value="this.state.data"/>
+            <p class="alert alert-warning">Internal only. Purchase exposure of the project, not a profit and loss.</p>
+            <h1>Purchase exposure <bdi dir="ltr" t-out="data.exposure.text"/></h1>
+            <p><t t-out="data.project"/>, on <bdi dir="ltr" t-out="data.as_of"/>, in <bdi dir="ltr" t-out="data.currency"/>. Bills count once they are posted.</p>
+            <dl class="o_miqdar_pairs">
+                <dt>Billed by suppliers</dt><dd><bdi dir="ltr" t-out="data.totals.billed.text"/></dd>
+                <dt>Still committed on confirmed orders</dt><dd><bdi dir="ltr" t-out="data.totals.committed.text"/></dd>
+                <dt>Ordered</dt><dd><bdi dir="ltr" t-out="data.totals.ordered.text"/></dd>
+            </dl>
+            <p t-if="!data.rows.length">No purchase line is allocated to this project yet.</p>
+            <article t-foreach="data.rows" t-as="row" t-key="row.id" class="o_miqdar_line">
+                <div class="o_miqdar_line_head"><strong><bdi t-out="row.name"/></strong><bdi dir="ltr" t-out="row.ordered.text"/></div>
+                <div class="o_miqdar_quiet"><t t-out="row.supplier"/></div>
+                <div>Billed <bdi dir="ltr" t-out="row.billed.text"/>, committed <bdi dir="ltr" t-out="row.committed.text"/></div>
+                <button type="button" class="btn btn-link p-0 me-3" t-on-click="() => this.open('purchase.order', row.order_id)"><bdi dir="ltr" t-out="row.order"/></button>
+                <button t-foreach="row.bills" t-as="bill" t-key="bill.id" type="button" class="btn btn-link p-0 me-3" t-on-click="() => this.open('account.move', bill.id)"><bdi dir="ltr" t-out="bill.name"/></button>
+            </article>
+        </main>
+    </div>
+</templates>

@@ -1,0 +1,715 @@
+en,ar
+1000 means 10 percent of the cumulative certified value.,القيمة 1000 تعني 10 بالمئة من إجمالي المعتمد تراكميًا.
+2000 means 20 percent of the cumulative certified value.,القيمة 2000 تعني 20 بالمئة من إجمالي المعتمد تراكميًا.
+Accept (,الكمية المقبولة (
+Accepted,المقبول
+Accepted earlier,المقبول سابقًا
+Accepted quantity cannot exceed the quantity covered by validated evidence.,لا تتجاوز الكمية المقبولة ما تغطيه الأدلة المتحقق منها.
+Accept these quantities,قبول هذه الكميات
+Accountant,المحاسب
+A certificate cannot be duplicated.,لا يمكن تكرار شهادة الإنجاز.
+A certificate that was submitted stays on record.,الشهادة التي أُرسلت تبقى في السجل.
+A certified line is missing from the invoice.,بند معتمد غير موجود في الفاتورة.
+Action,الإجراء
+Activate the measured contract first.,فعّل عقد القياس أولًا.
+Active,نشط
+Actor,المنفّذ
+Actor Company,شركة المنفّذ
+Add a new file instead of replacing recorded evidence.,أضف ملفًا جديدًا بدلًا من استبدال دليل مسجّل.
+Add at least one priced line and one supporting document.,أضف بندًا مسعّرًا واحدًا ومستندًا داعمًا واحدًا على الأقل.
+A decision on this revision is already recorded.,سُجّل قرار على هذه المراجعة من قبل.
+A deduction rate must be between 0 and 100 percent.,يجب أن تكون نسبة الخصم بين 0 و100 بالمئة.
+Advance agreed,الدفعة المقدمة المتفق عليها
+Advance invoice,فاتورة الدفعة المقدمة
+Advance Received,المحصّل من الدفعة المقدمة
+Advance recovered,المسترد من الدفعة المقدمة
+"Advance recovered, from invoice %s",استرداد الدفعة المقدمة من الفاتورة %s
+Advance recovery and retention together exceed 100 percent.,مجموع نسبتي استرداد الدفعة المقدمة والاحتجاز يتجاوز 100 بالمئة.
+Advance recovery (basis points),استرداد الدفعة المقدمة (نقاط أساس)
+A field has the wrong type. Send quantities as text.,نوع أحد الحقول غير صحيح. أرسل الكميات كنص.
+%(after)s to date − %(before)s before = %(now)s now,%(after)s حتى تاريخه − %(before)s سابقًا = %(now)s الآن
+Agreement,الاتفاق
+. All amounts in,. جميع المبالغ بعملة
+Amount,المبلغ
+Amount Certified,المبلغ المعتمد
+Amount Deferred,المبلغ المؤجل
+Amount Pending,المبلغ المعلّق
+Amount Requested,المبلغ المطلوب
+Amounts,المبالغ
+An approved variation is final. Raise another one.,أمر التغيير المعتمد نهائي. أنشئ أمرًا آخر.
+An earlier revision is missing.,توجد مراجعة سابقة ناقصة.
+A negative value is not allowed (%s).,لا تُقبل قيمة سالبة (%s).
+An evidence file has missing or unknown fields.,ملف دليل به حقول ناقصة أو غير معروفة.
+An evidence file is not valid base64.,ملف دليل ليس بترميز base64 صحيح.
+A newer revision replaced the one you opened. Review the new figures.,صدرت مراجعة أحدث من التي فتحتها. راجع الأرقام الجديدة.
+An issued certificate never changes.,الشهادة الصادرة لا تتغير أبدًا.
+A note is required when you ask for changes or decline.,الملاحظة مطلوبة عند طلب تعديل أو عند الرفض.
+Another revision of this measurement is current.,توجد مراجعة أخرى سارية لهذا القياس.
+Answer the client on %s,الرد على العميل بشأن %s
+Anything the reviewer needs to know,أي معلومة يحتاجها المراجع
+Applied,مطبّق
+Applied At,وقت التطبيق
+Apply all rows,تطبيق كل الصفوف
+Approval adds the priced lines from the effective date. Certificates already issued stay as they are.,يضيف الاعتماد البنود المسعّرة من تاريخ السريان. الشهادات الصادرة تبقى كما هي.
+Approve,اعتماد
+Approved,معتمد
+Approved scope,نطاق العمل المعتمد
+Approved Scope,نطاق العمل المعتمد
+A preview only. It does not change this certificate.,معاينة فقط. لا تغيّر هذه الشهادة.
+A release is final.,قرار الإفراج نهائي.
+A release stays on record.,قرار الإفراج يبقى في السجل.
+Ask for changes,طلب تعديل
+Ask the commercial controller for access to the contract.,اطلب من المراقب التجاري صلاحية الاطلاع على العقد.
+Assign a client representative first.,عيّن ممثلًا للعميل أولًا.
+Assume the variation was approved,افترض أن أمر التغيير معتمد
+A submitted measurement is not edited. Send a new revision.,لا يُعدّل القياس بعد إرساله. أرسل مراجعة جديدة.
+A submitted measurement stays on record.,القياس المرسل يبقى في السجل.
+A submitted revision and its decision never change.,المراجعة المرسلة وقرارها لا يتغيران.
+A submitted revision stays on record.,المراجعة المرسلة تبقى في السجل.
+Attach evidence to one measurement or to one variation.,اربط الدليل بقياس واحد أو بأمر تغيير واحد.
+A variation that was submitted stays on record.,أمر التغيير الذي أُرسل يبقى في السجل.
+Baseline digest,بصمة خط الأساس
+Before,قبل
+Being prepared,قيد الإعداد
+Billed,المفوتر
+Billed by suppliers,فواتير الموردين
+Billing,الفوترة
+Billing Link,روابط الفوترة
+Billing Problem,مشكلة الفوترة
+Billing State,حالة الفوترة
+. Bills count once they are posted.,. تُحتسب فواتير الموردين بعد ترحيلها.
+BOQ import,استيراد جدول الكميات
+BOQ import row,صف من جدول الكميات
+BOQ imports,استيراد جداول الكميات
+BOQ version,إصدار جدول الكميات
+Calendar that decides cut-off and due dates.,التقويم الذي يحدد نهاية الفترة وتواريخ الاستحقاق.
+Cancelled,ملغى
+Cancel measurement,إلغاء القياس
+Cancel the draft or reverse the posted invoice first.,ألغِ المسودة أو اعكس الفاتورة المرحّلة أولًا.
+Certificate,الشهادة
+Certificate invoice,فاتورة الشهادة
+Certificate line,بند الشهادة
+Certificates,الشهادات
+Certificates already recovered part of the advance. Review them first.,استردت الشهادات جزءًا من الدفعة المقدمة. راجعها أولًا.
+Certificates to certify,شهادات للاعتماد
+Certificates to invoice,شهادات للفوترة
+Certificates to review,شهادات للمراجعة
+Certified,معتمدة
+Certified amount,المبلغ المعتمد
+Certified Amount,المبلغ المعتمد
+Certified At,وقت الاعتماد
+Certified before,المعتمد سابقًا
+Certified by,اعتمدها
+certified later in,اعتُمد لاحقًا في
+Certified Qty,الكمية المعتمدة
+Certified this period,المعتمد هذه الفترة
+Certified to date,المعتمد حتى تاريخه
+Certify,اعتماد الشهادة
+Certify %s,اعتماد %s
+Change,التغيّر
+Changes requested,مطلوب تعديل
+Check,الفحص
+"Check the rates, the cap and the due days. Retention must fall due after the current installment.",راجع النسب والحد الأقصى وأيام الاستحقاق. يجب أن يستحق المحتجز بعد القسط الحالي.
+Choose a decision.,اختر قرارًا.
+Choose a reason,اختر سببًا
+Choose a scope line of the same contract.,اختر بندًا من نطاق العقد نفسه.
+Client representative,ممثل العميل
+Client representatives,ممثلو العميل
+Closed,مغلق
+Code,الرمز
+Collect measurements again,جمع القياسات من جديد
+Commercial controller,المراقب التجاري
+", committed",، المرتبط به
+Company,الشركة
+Compared,تمت المقارنة
+Compare with Odoo,مقارنة مع أودو
+Comparison with the previous certificate,المقارنة مع الشهادة السابقة
+Confirmed,مؤكد
+Confirmed At,وقت التأكيد
+Confirmed By,أكّده
+Confirm the match,تأكيد التطابق
+Confirm the sales order first.,أكّد أمر البيع أولًا.
+Contract,العقد
+Contract event,حدث في العقد
+Contract events cannot be changed.,لا يمكن تعديل أحداث العقد.
+Contract events cannot be deleted.,لا يمكن حذف أحداث العقد.
+Contractor:,المقاول:
+Contracts,العقود
+Contract terms,شروط العقد
+". Copy your notes first, they are still in the form.",. انسخ ملاحظاتك أولًا، ما زالت في النموذج.
+"Correct the rows in error, then preview the file again.",صحح الصفوف التي بها أخطاء ثم عاين الملف من جديد.
+"Counted in whole items, such as doors.",يُعد بالوحدات الكاملة، مثل الأبواب.
+Covered by evidence,ما تغطيه الأدلة
+Covered by inspection,ما يغطيه الفحص
+Covered Qty,الكمية المغطاة
+Create advance invoice,إنشاء فاتورة الدفعة المقدمة
+Create a measured contract,أنشئ عقد قياس
+Create draft invoice,إنشاء مسودة الفاتورة
+Create the replacement,إنشاء البديل
+Creek House fit-out,تشطيب بيت الخور
+CSV file,ملف CSV
+Cumulative calculation,الحساب التراكمي
+Cumulative rounding of measured quantities,فرق التقريب التراكمي للكميات المقيسة
+Currency,العملة
+Currency:,العملة:
+Current Due Date,استحقاق القسط الحالي
+Current installment,القسط المستحق حاليًا
+Current installment due:,استحقاق القسط الحالي:
+Current installment due after (days),يستحق القسط الحالي بعد (أيام)
+"Current installment, open",القسط الحالي، المفتوح
+"Current installment, open (due",القسط الحالي، المفتوح (يستحق
+Customer:,العميل:
+Dates and evidence,التواريخ والأدلة
+Decide,اتخاذ القرار
+Decided At,وقت القرار
+Decided By,متخذ القرار
+Decided by %s,قرار %s
+Decided in a certificate,تقرر في شهادة
+Decide on a variation,قرار بشأن أمر تغيير
+Decide on every line of the certificate.,حدد قرارك في كل بنود الشهادة.
+Decide on the quantities of your projects,راجع كميات مشاريعك
+Decide on variation %s,قرار بشأن أمر التغيير %s
+Decision,القرار
+Decision and reason,القرار والسبب
+Decision At,وقت القرار
+Decision By,متخذ القرار
+Decision Digest,بصمة القرار
+Decision Note,ملاحظة القرار
+Decision Payload,محتوى القرار
+Declined,مرفوضة
+Decline the certificate,رفض الشهادة
+Deductions,الاستقطاعات
+Deferred,المؤجل
+Demo Date,تاريخ العرض
+Description,الوصف
+Difference Count,عدد الفروق
+Digest,البصمة
+Discard,تجاهل
+Draft,مسودة
+Draft invoice,فاتورة مسودة
+due today,يستحق اليوم
+Effective From,يسري من
+Effective since BOQ version,سارٍ منذ إصدار جدول الكميات
+Eligible for review,القابل للمراجعة
+Eligible for your review,القابل لمراجعتك
+Eligible for your review:,القابل لمراجعتك:
+Engineer,المهندس
+English PDF,نسخة PDF إنجليزية
+Enter a plain positive number for %s.,أدخل رقمًا موجبًا واضحًا في %s.
+Enter a quantity above zero.,أدخل كمية أكبر من صفر.
+"Enter only the quantity done in this period, then attach the inspection.",أدخل كمية هذه الفترة فقط ثم أرفق الفحص.
+Error,خطأ
+Error Count,عدد الأخطاء
+Estimated Margin,الهامش التقديري
+Estimated Unit Cost,تكلفة الوحدة التقديرية
+Event,الحدث
+Evidence,الأدلة
+Evidence missing for %s,لا يوجد دليل على %s
+Evidence register,سجل الأدلة
+Evidence to validate,أدلة للتحقق
+Expected Revision,المراجعة المتوقعة
+Explain what must change.,اشرح ما يجب تعديله.
+Explanation,الشرح
+External ID,المعرّف الخارجي
+%(field)s has too many decimal places: %(value)s,عدد المنازل العشرية في %(field)s أكبر من المسموح: %(value)s
+%(field)s is not a valid positive number: %(value)s,%(field)s ليس رقمًا موجبًا صحيحًا: %(value)s
+Figure,الرقم
+File,الملف
+File digest,بصمة الملف
+File name,اسم الملف
+Filename,اسم الملف
+Finish the open certificate of this contract first.,أنهِ الشهادة المفتوحة لهذا العقد أولًا.
+Fixed business date for a reproducible demonstration. Leave empty in normal use.,تاريخ عمل ثابت لعرض قابل للتكرار. اتركه فارغًا في الاستخدام العادي.
+"Follow requests, decisions and issued documents",تابع الطلبات والقرارات والمستندات الصادرة
+Foreign currency contracts are not supported.,العقود بعملة أجنبية غير مدعومة.
+Freeze and activate,تجميد وتفعيل
+Give a reason for the rejection.,اذكر سبب الرفض.
+Give a reason for the replacement.,اذكر سبب الاستبدال.
+"Give one row for each document, without repeats.",اكتب صفًا واحدًا لكل مستند دون تكرار.
+go?,؟
+History,السجل
+Import,الاستيراد
+Import the bill of quantities first.,استورد جدول الكميات أولًا.
+Import the BOQ while the order is still a quotation.,استورد جدول الكميات وأمر البيع ما زال عرض سعر.
+", in",، بعملة
+Indivisible,غير قابل للتجزئة
+In Odoo,في أودو
+Inspection evidence,دليل الفحص
+Inspection evidence missing,دليل الفحص غير موجود
+Inspection files:,ملفات الفحص:
+Internal cost viewer,مطّلع على التكلفة الداخلية
+Internal estimate. It never reaches a client document.,تقدير داخلي. لا يظهر في أي مستند للعميل.
+Internal only,داخلي فقط
+"Internal only. Purchase exposure of the project, not a profit and loss.",داخلي فقط. التزامات مشتريات المشروع وليست قائمة أرباح وخسائر.
+Internal reconciliation,المطابقة الداخلية
+In the file,في الملف
+Invoice,الفاتورة
+Invoice cancelled,الفاتورة ملغاة
+Invoice Date,تاريخ الفاتورة
+Invoice reversed,الفاتورة معكوسة
+Invoice the advance of one measured contract at a time.,أصدر فاتورة الدفعة المقدمة لعقد قياس واحد في كل مرة.
+Invoice total,إجمالي الفاتورة
+Is Current,سارٍ
+Issued,صادرة
+Issued:,تاريخ الإصدار:
+Issue Date,تاريخ الإصدار
+Issued document,المستند الصادر
+"Issued document, Arabic",المستند الصادر بالعربية
+"Issued document, English",المستند الصادر بالإنجليزية
+Issued Pdf Ar Sha256,بصمة المستند العربي
+Issued Pdf En Sha256,بصمة المستند الإنجليزي
+Item,البند
+Justification,المبرر
+Key,الرمز
+%(key)s: %(asked)s would exceed the scope of %(scope)s.,%(key)s: الكمية %(asked)s تتجاوز النطاق %(scope)s.
+%(key)s: validated evidence covers %(covered)s only.,%(key)s: الأدلة المتحقق منها تغطي %(covered)s فقط.
+Less advance recovered,يُخصم المسترد من الدفعة المقدمة
+Less deferred work,يُخصم العمل المؤجل
+Less pending variation,يُخصم أمر التغيير المعلّق
+"Level 1, east wing",المستوى 1، الجناح الشرقي
+Line,البند
+Lines,البنود
+Link the sales order to the contract project.,اربط أمر البيع بمشروع العقد.
+Live Digest,بصمة الوضع الحالي
+Loading the figures…,جارٍ تحميل الأرقام…
+Loading the purchase figures…,جارٍ تحميل أرقام المشتريات…
+Location,الموقع
+Lock Version,إصدار القفل
+Measured contract,عقد قياس
+Measured contracts,عقود القياس
+Measured contracts accountant,محاسب عقود القياس
+Measured unit,وحدة القياس
+Measured units,وحدات القياس
+Measurement,القياس
+Measurement by %s,قياس %s
+Measurements,القياسات
+Message,الرسالة
+Mimetype,نوع الملف
+Miqdar,مِقدار
+missing,غير موجود
+Move,القيد
+My measurements,قياساتي
+My work,عملي
+Name,الاسم
+Needs review,يحتاج مراجعة
+New,جديد
+No certificate is waiting for you. The contractor will send the next one here.,لا توجد شهادة بانتظارك. سيرسل المقاول الشهادة التالية هنا.
+No change,بلا تغيير
+No project task is named: %s,لا توجد مهمة في المشروع باسم: %s
+No purchase line is allocated to this project yet.,لم يُخصّص لهذا المشروع أي بند شراء حتى الآن.
+no such document,لا يوجد مستند بهذا المعرّف
+not due yet,لم يستحق بعد
+Note,ملاحظة
+Note to the contractor,ملاحظة إلى المقاول
+"Nothing is payable on this certificate, so no invoice is needed.",لا يوجد مبلغ مستحق في هذه الشهادة، فلا حاجة إلى فاتورة.
+Nothing to invoice,لا شيء للفوترة
+Nothing was recorded. Your entries are still in the form.,لم يُسجّل شيء. ما أدخلته ما زال في النموذج.
+Not invoiced,لم تُفوتر
+Not reviewed yet. These figures follow the validated evidence and are a suggestion.,لم تُراجع بعد. هذه الأرقام مقترحة بناءً على الأدلة المتحقق منها.
+Number,الرقم
+"Odoo built a different invoice, so nothing was saved:",أنشأ أودو فاتورة مختلفة، فلم يُحفظ شيء:
+"Of which retained, due later",منها محتجز يستحق لاحقًا
+", on",، بتاريخ
+One invoice line points to several order lines.,أحد بنود الفاتورة مرتبط بأكثر من بند في أمر البيع.
+One line per scope item.,صف واحد لكل بند.
+Only a certificate that is not with the client can be withdrawn.,لا تُسحب إلا شهادة ليست لدى العميل.
+Only a certified certificate can be invoiced.,لا تُفوتر إلا شهادة معتمدة.
+Only a contract in preparation can be deleted.,لا يُحذف إلا عقد قيد الإعداد.
+Only a variation being priced on an active contract can be submitted.,لا يُرسل إلا أمر تغيير قيد التسعير على عقد نشط.
+Only evidence of a submitted measurement can be validated.,لا يُتحقق إلا من أدلة قياس تم إرساله.
+Only one invoice bills a certificate at any time.,فاتورة واحدة فقط لكل شهادة في أي وقت.
+Only %s is left to release.,المتبقي للإفراج هو %s فقط.
+Only %s of the earlier deferral is still open.,المتبقي من التأجيل السابق هو %s فقط.
+Only the assigned engineer who measured the work can submit it.,لا يرسل القياس إلا المهندس المعيّن الذي نفّذه.
+On record,المسجّل
+Open Balance,الرصيد المتبقي
+Opening balance check,فحص الرصيد الافتتاحي
+Opening balance checks,فحوص الأرصدة الافتتاحية
+Opening balance difference,فرق في الرصيد الافتتاحي
+Open invoice,فتح الفاتورة
+Open on another invoice,المفتوح في فاتورة أخرى
+Open on the whole contract,الرصيد المتبقي على العقد كله
+Open on this invoice,الرصيد المتبقي من هذه الفاتورة
+"Open the certificate again, the form is incomplete.",افتح الشهادة من جديد، النموذج غير مكتمل.
+Open the current figures,افتح الأرقام الحالية
+Order:,أمر البيع:
+Ordered,المطلوب شراؤه
+Origin Line,البند الأصلي
+Other,سبب آخر
+Outside the approved scope,خارج النطاق المعتمد
+overdue,متأخر
+Paid,مدفوعة
+Partly paid,مدفوعة جزئيًا
+Customer,العميل
+Payload,المحتوى
+Pending approval,بانتظار الاعتماد
+Pending variation,أمر تغيير معلّق
+"Pending variation, excluded",أمر تغيير معلّق، مستبعد
+"Pending variation, excluded.",أمر تغيير معلّق، مستبعد.
+People,الأشخاص
+Period,الفترة
+Period:,الفترة:
+Period End,نهاية الفترة
+Period Start,بداية الفترة
+Position,الموقف
+"Posted, open",مرحّلة ومفتوحة
+Prepare,إعداد
+Prepare a certificate,إعداد شهادة
+Prepare certificate,إعداد شهادة
+"Prepare the first certificate, then trace it here.",أعد الشهادة الأولى ثم تتبعها هنا.
+Preparing,قيد الإعداد
+Preview again,معاينة من جديد
+Preview changes,معاينة التغييرات
+Previewed,تمت المعاينة
+Pricing,قيد التسعير
+Product,المنتج
+Progress certificate,شهادة إنجاز
+Progress certificates,شهادات الإنجاز
+Project,المشروع
+Purchase exposure,التزامات المشتريات
+Purchase exposure (internal),التزامات المشتريات (داخلي)
+Quantities,الكميات
+Quantity,الكمية
+Quantity and rate must be positive.,يجب أن تكون الكمية والسعر أكبر من صفر.
+Quantity measured differently,اختلاف في قياس الكمية
+Quantity surveyor,مسّاح الكميات
+Quantity that this inspection confirms.,الكمية التي يؤكدها هذا الفحص.
+Quantity this period,كمية هذه الفترة
+Rate,السعر
+"%(rate)s%% of certified work to date, up to the advance received, less what was recovered before. It offsets the earlier advance invoice.",%(rate)s%% من العمل المعتمد حتى تاريخه، بحد أقصى المحصّل من الدفعة المقدمة، ناقص ما استُرد سابقًا. هذا المبلغ يقابل فاتورة الدفعة المقدمة السابقة.
+"%(rate)s%% of certified work to date, up to the cap, less what was retained before. It is billed now and due later.",%(rate)s%% من العمل المعتمد حتى تاريخه، حتى الحد الأقصى، ناقص ما احتُجز سابقًا. يُفوتر الآن ويستحق لاحقًا.
+"Read from the journal items today. It changes with receipts, the certificate does not.",من قيود اليومية اليوم. تتغير مع المقبوضات، أما الشهادة فلا تتغير.
+Read-only manager,مدير للاطلاع فقط
+Reads contracts and certificates of the allowed companies. Changes nothing.,يطّلع على عقود وشهادات الشركات المسموح بها ولا يغيّر شيئًا.
+Reason,السبب
+Reason:,السبب:
+Reason Code,رمز السبب
+Reason if lower,السبب إذا كانت أقل
+Recalculate,إعادة الحساب
+Receive current installment,تحصيل القسط الحالي
+Receive retention,تحصيل المحتجز
+Record,السجل المرتبط
+Record site work,تسجيل أعمال الموقع
+Records measurements on assigned contracts only.,يسجّل القياسات على العقود المعيّن عليها فقط.
+Record today's work,سجّل عمل اليوم
+Register a receipt,تسجيل مقبوضات
+Reject,رفض
+Rejected,مرفوض
+Release,الإفراج
+Release an amount above zero.,أدخل مبلغ إفراج أكبر من صفر.
+Released By,أفرج عنه
+Released On,تاريخ الإفراج
+Release retention,الإفراج عن المحتجز
+Remaining Qty,الكمية المتبقية
+Remaining Scope,نطاق العمل المتبقي
+Replace an invoice,استبدال فاتورة
+Replaced,مستبدل
+Replace invoice,استبدال الفاتورة
+Replaces,يحل محل
+Replace the invoice,استبدال الفاتورة
+requested),المطلوب)
+Requested,المطلوب
+Requested amount,المبلغ المطلوب
+Requested now,المطلوب الآن
+"Requested on approved scope, but not accepted yet. It can be sent again.",مطلوب ضمن النطاق المعتمد لكنه لم يُقبل بعد. يمكن إرساله من جديد.
+Required for a rejection,مطلوب عند الرفض
+Require Evidence,الدليل إلزامي
+Res,رقم السجل
+Res Model,نوع السجل
+Resubmission,إعادة التقديم
+"Retained, due later",المحتجز، يستحق لاحقًا
+Retained installment due after (days),يستحق المحتجز بعد (أيام)
+"Retained installment, open",القسط المحتجز، المفتوح
+"Retained installment, open (due",القسط المحتجز، المفتوح (يستحق
+Retention (basis points),الاحتجاز (نقاط أساس)
+Retention Cap,الحد الأقصى للاحتجاز
+Retention due:,استحقاق المحتجز:
+Retention Due Date,تاريخ استحقاق المحتجز
+Retention of %s falls due,يقترب استحقاق المحتجز من %s
+Retention release,الإفراج عن المحتجز
+Review,المراجعة
+Reviewed At,وقت المراجعة
+Reviewed by,راجعها
+"Reviewed, to certify",روجعت، بانتظار الاعتماد
+Review Note,ملاحظة المراجعة
+(revision,(المراجعة
+", revision",، المراجعة
+Revision,المراجعة
+Revision %s is already on record.,المراجعة %s مسجّلة من قبل.
+Revoke this representative and assign another one.,ألغِ تعيين هذا الممثل وعيّن غيره.
+Row,الصف
+Sale Line,بند أمر البيع
+Sale Order,أمر البيع
+Sales order,أمر البيع
+Save the file as UTF-8 CSV.,احفظ الملف بصيغة CSV وترميز UTF-8.
+%s belongs to a submitted decision. Start a new revision to change it.,‏%s ضمن قرار تم إرساله. ابدأ مراجعة جديدة لتعديله.
+%s bills measured work without a certificate. Invoice it from the certificate instead.,‏%s تفوتر عملًا مقيسًا دون شهادة. أصدر الفاتورة من الشهادة.
+"%s carries a discount, which is not supported.",‏%s عليه خصم، وهذا غير مدعوم.
+"%s carries a tax. This product bills untaxed contracts only, so billing is blocked.",‏%s عليه ضريبة. هذا المنتج يفوتر العقود غير الخاضعة للضريبة فقط، لذلك أُوقفت الفوترة.
+%s changed since the review. Start a new revision.,‏%s تغيّر بعد المراجعة. ابدأ مراجعة جديدة.
+%s: choose a reason and explain the lower quantity.,‏%s: اختر سببًا واشرح الكمية الأقل.
+Scope,نطاق العمل
+"Scope %(key)s, BOQ version %(version)s",البند %(key)s، إصدار جدول الكميات %(version)s
+Scope line,بند نطاق العمل
+Scope Line,بند نطاق العمل
+Scope Qty,كمية النطاق
+%s differs from its sales order line.,‏%s يختلف عن بند أمر البيع.
+%s differs from the certified quantity or rate.,‏%s يختلف عن الكمية المعتمدة أو السعر.
+Sees purchase exposure and estimated unit costs. Never give this to a client.,يطّلع على التزامات المشتريات والتكلفة التقديرية. لا تمنح هذه الصلاحية لأي عميل.
+Send at most 5 evidence files.,أرسل 5 ملفات أدلة على الأكثر.
+Send between 1 and %s measurements.,أرسل من قياس واحد إلى %s قياسًا.
+Send to the client,إرسال إلى العميل
+sent again for,أُرسل من جديد بكمية
+Sequence,التسلسل
+"Sets the contract up, decides on variations and certifies reviewed revisions.",يجهّز العقد ويقرر أوامر التغيير ويعتمد المراجعات التي راجعها العميل.
+settled,مسدد
+Settlement,التسوية
+Settlement on,التسوية بتاريخ
+Setup,الإعداد
+Sha256,بصمة SHA-256
+SHA-256,بصمة SHA-256
+%s has no line on the sales order.,‏%s ليس له بند في أمر البيع.
+%s has no quantity or no price.,‏%s بلا كمية أو بلا سعر.
+"%s has work deferred earlier. Link the earlier decision, or write in the note why this is new work.",‏%s له عمل مؤجل من قبل. اربط القرار السابق، أو اكتب في الملاحظة لماذا هذا عمل جديد.
+%s is a pending variation and cannot be valued.,‏%s أمر تغيير معلّق ولا يمكن تقييمه.
+%s is counted in whole items.,‏%s يُعد بالوحدات الكاملة.
+%s is in another currency. This view covers the contract currency only.,‏%s بعملة أخرى. هذا العرض يغطي عملة العقد فقط.
+Site engineer,مهندس الموقع
+Site engineers,مهندسو الموقع
+Site measurement,قياس الموقع
+Site measurements,قياسات الموقع
+Site request,طلب الموقع
+Size,الحجم
+%s must be above zero.,يجب أن تكون قيمة %s أكبر من صفر.
+%s must be a portal user of the customer.,يجب أن يكون %s مستخدم بوابة تابعًا للعميل.
+"%s must be a service invoiced on manually delivered quantities, without automatic tasks.",يجب أن يكون %s خدمة تُفوتر حسب الكميات المسلّمة يدويًا، دون إنشاء مهام تلقائيًا.
+%s must point to a task of the contract project.,يجب أن يشير %s إلى مهمة في مشروع العقد.
+Snapshot,النسخة المجمّدة
+Snapshot digest,بصمة النسخة المجمّدة
+Some order lines are not part of the measured scope.,بعض بنود أمر البيع ليست ضمن النطاق المقيس.
+Source ID,معرّف المصدر
+Start a new revision,بدء مراجعة جديدة
+Start a new revision before you change a submitted variation.,ابدأ مراجعة جديدة قبل تعديل أمر تغيير تم إرساله.
+Start a new revision to collect measurements again.,ابدأ مراجعة جديدة لجمع القياسات من جديد.
+"Start from a quotation and its project, then import the bill of quantities.",ابدأ من عرض سعر ومشروعه، ثم استورد جدول الكميات.
+Start over,البدء من جديد
+State,الحالة
+State of the scope when the preview was made.,وضع النطاق وقت المعاينة.
+Status,الحالة
+Steps from the request to the installment,الخطوات من الطلب إلى القسط
+%s: the accepted quantity exceeds the request.,‏%s: الكمية المقبولة تتجاوز المطلوب.
+%s: the request exceeds the approved scope.,‏%s: المطلوب يتجاوز النطاق المعتمد.
+Still committed on confirmed orders,الملتزم به في أوامر الشراء المؤكدة
+Still in scope,المتبقي في النطاق
+<strong>Certified this period</strong>,<strong>المعتمد هذه الفترة</strong>
+<strong>Current installment</strong>,<strong>القسط المستحق حاليًا</strong>
+<strong>Open on this invoice</strong>,<strong>الرصيد المتبقي من هذه الفاتورة</strong>
+Submit for approval,إرسال للاعتماد
+Submit measurement,إرسال القياس
+Submitted,مُرسل
+Submitted At,وقت الإرسال
+Submitted by,أرسلها
+Submitted By,المُرسل
+Submitted certificate revision,مراجعة شهادة مرسلة
+Submitted measurements dated up to the end of the period are collected. Earlier work that arrived late is included.,تُجمع القياسات المرسلة حتى نهاية الفترة، وتشمل الأعمال الأقدم التي وصلت متأخرة.
+Supersedes,يحل محل
+%s was replaced and cannot be posted.,استُبدلت %s ولا يمكن ترحيلها.
+Synthetic demonstration data. Amounts exclude any tax.,بيانات عرض خيالية. المبالغ لا تشمل أي ضريبة.
+Task,المهمة
+Terms,الشروط
+The accepted quantity must stay within the request and the approved scope.,يجب أن تبقى الكمية المقبولة ضمن المطلوب وضمن النطاق المعتمد.
+The advance invoice already exists: %s,فاتورة الدفعة المقدمة موجودة من قبل: %s
+"The advance invoice differs from the agreed amount, so nothing was saved.",تختلف فاتورة الدفعة المقدمة عن المبلغ المتفق عليه، فلم يُحفظ شيء.
+"The advance must be one fixed amount, equal to the agreed advance.",يجب أن تكون الدفعة المقدمة مبلغًا ثابتًا واحدًا يساوي المتفق عليه.
+The advance must sit on exactly one down payment line of the order.,يجب أن تكون الدفعة المقدمة في بند دفعة مقدمة واحد فقط في أمر البيع.
+The advance recovery line is missing.,بند استرداد الدفعة المقدمة غير موجود.
+The baseline is frozen. Use a variation to change the scope.,خط الأساس مجمّد. استخدم أمر تغيير لتعديل النطاق.
+The certificate is under review. Revise it before you change evidence.,الشهادة قيد المراجعة. ابدأ مراجعة جديدة قبل تغيير الأدلة.
+The certificate line that deferred or excluded this work earlier.,بند الشهادة الذي أجّل هذا العمل أو استبعده من قبل.
+The code is not valid: %s,الرمز غير صحيح: %s
+The code repeats row %s.,الرمز مكرر من الصف %s.
+The contract is not active.,العقد غير نشط.
+The controller has not released this retention yet.,لم يفرج المراقب التجاري عن هذا المحتجز بعد.
+. The current installment is,. القسط المستحق حاليًا
+The customer invoice for this certificate.,فاتورة العميل لهذه الشهادة.
+The deductions exceed the certified value of this period. Review the terms.,الاستقطاعات تتجاوز القيمة المعتمدة لهذه الفترة. راجع الشروط.
+The description is empty.,الوصف فارغ.
+The document is available once the certificate is issued.,يتوفر المستند بعد إصدار الشهادة.
+"The document type, customer, company or currency changed.",تغيّر نوع المستند أو العميل أو الشركة أو العملة.
+The due dates or installments differ from the certificate.,تختلف تواريخ الاستحقاق أو الأقساط عن الشهادة.
+The earlier decision belongs to another scope line.,القرار السابق يخص بندًا آخر.
+The earlier invoice was cancelled or reversed. Reissue it with a reason.,أُلغيت الفاتورة السابقة أو عُكست. أعد إصدارها مع ذكر السبب.
+The earlier revision is already under review.,المراجعة السابقة قيد المراجعة بالفعل.
+"The effective date must fall after %s, the end of the last certificate period.",يجب أن يقع تاريخ السريان بعد %s، وهو نهاية فترة آخر شهادة.
+The figures did not load,لم تُحمّل الأرقام
+The file changed since the comparison. Compare it again.,تغيّر الملف بعد المقارنة. قارنه من جديد.
+The file has more than %s rows.,في الملف أكثر من %s صف.
+The file has no rows.,لا توجد صفوف في الملف.
+The file is larger than 512 KB.,حجم الملف أكبر من 512 كيلوبايت.
+The file is not valid CSV: %s,الملف ليس CSV صحيحًا: %s
+The file still has %s differences. Nothing was confirmed.,عدد الفروق المتبقية في الملف: %s. لم يُؤكد شيء.
+The first row must be exactly: %s,يجب أن يكون الصف الأول بالضبط: %s
+"The invoice carries a tax, which this product does not support.",في الفاتورة ضريبة، وهذا المنتج لا يدعمها.
+The invoice date changed.,تغيّر تاريخ الفاتورة.
+The invoice has lines that are not part of the certificate.,في الفاتورة بنود ليست من الشهادة.
+The invoice no longer matches this certificate.,لم تعد الفاتورة تطابق هذه الشهادة.
+The invoice total differs from the certificate.,إجمالي الفاتورة يختلف عن الشهادة.
+The invoice was cancelled or reversed. The certificate and its issued document are unchanged.,أُلغيت الفاتورة أو عُكست. الشهادة ومستندها الصادر لم يتغيرا.
+"The issued certificates no longer agree with the contract terms (%(what)s: recorded %(recorded)s, expected %(expected)s). Review the terms, nothing was revalued.",لم تعد الشهادات الصادرة متفقة مع شروط العقد (%(what)s: المسجّل %(recorded)s والمتوقع %(expected)s). راجع الشروط، ولم يُعد تقييم أي شيء.
+The link between a certificate and its invoice stays on record.,يبقى الرابط بين الشهادة وفاتورتها في السجل.
+The measurement has missing or unknown fields.,في القياس حقول ناقصة أو غير معروفة.
+the next certificate,الشهادة التالية
+The part of the invoice that falls due first.,جزء الفاتورة الذي يستحق أولًا.
+The period ends before it starts.,تنتهي الفترة قبل بدايتها.
+The period is still open until %s.,الفترة مفتوحة حتى %s.
+The period must start after %s.,يجب أن تبدأ الفترة بعد %s.
+The period up to %s is certified. Date the new inspection in the open period.,اعتُمدت الفترة حتى %s. سجّل الفحص الجديد بتاريخ في الفترة المفتوحة.
+The preview failed. Try again.,فشلت المعاينة. حاول من جديد.
+The preview refers to an unknown line.,تشير المعاينة إلى بند غير معروف.
+The preview request is not valid.,طلب المعاينة غير صحيح.
+The price list and the terms cannot change afterwards. Continue?,لا يمكن تغيير قائمة الأسعار والشروط بعد ذلك. هل تتابع؟
+The purchase figures did not load,لم تُحمّل أرقام المشتريات
+The records no longer match the issued snapshot. Stop and investigate.,لم تعد السجلات تطابق النسخة الصادرة. توقف وابحث عن السبب.
+The record was submitted. Start a new revision to change its evidence.,أُرسل السجل. ابدأ مراجعة جديدة لتغيير أدلته.
+The recovered advance differs from the certificate.,المسترد من الدفعة المقدمة يختلف عن الشهادة.
+There is no posted invoice with a retained installment.,لا توجد فاتورة مرحّلة بها قسط محتجز.
+There is no scope line to value.,لا يوجد بند لتقييمه.
+There is no submitted measurement in this period.,لا يوجد قياس مرسل في هذه الفترة.
+There is nothing open on this installment.,لا يوجد مبلغ مفتوح في هذا القسط.
+The retention falls due on %s.,يستحق المحتجز في %s.
+The reviewed quantities become final. Continue?,تصبح الكميات المراجعة نهائية. هل تتابع؟
+The row has %s cells.,عدد خلايا الصف: %s.
+The same scope key appears twice.,رمز البند نفسه مكرر.
+The scope or the file changed since the preview. Preview it again.,تغيّر النطاق أو الملف بعد المعاينة. عاينه من جديد.
+These orders are billed from certificates: %s. Remove them from the selection.,هذه الأوامر تُفوتر من الشهادات: %s. أزلها من التحديد.
+These values are set by the workflow only: %s,هذه القيم يحددها مسار العمل فقط: %s
+The site requested,طلب الموقع
+The snapshot does not match its digest.,النسخة المجمّدة لا تطابق بصمتها.
+The source ID must be a lowercase UUID.,يجب أن يكون معرّف المصدر UUID بحروف صغيرة.
+"The terms are frozen. Issued certificates are never revalued, agree a separate contract for new terms.",الشروط مجمّدة. لا يُعاد تقييم الشهادات الصادرة، ويلزم عقد منفصل للشروط الجديدة.
+The valuation is inconsistent and was stopped (%s).,التقييم غير متسق وأُوقف (%s).
+The value is too large (%s).,القيمة أكبر من المسموح (%s).
+The variation was not approved for this period.,لم يُعتمد أمر التغيير لهذه الفترة.
+"The variation was not approved for this period, so its work is excluded.",لم يُعتمد أمر التغيير لهذه الفترة، لذلك استُبعد عمله.
+The work date is in the future.,تاريخ العمل في المستقبل.
+The work date is invalid.,تاريخ العمل غير صحيح.
+This amount is not part of the approved scope yet.,هذا المبلغ ليس ضمن النطاق المعتمد بعد.
+This certificate already has an invoice.,لهذه الشهادة فاتورة بالفعل.
+This certificate cannot be revised.,لا يمكن مراجعة هذه الشهادة من جديد.
+This certificate is no longer waiting for your review.,لم تعد هذه الشهادة بانتظار مراجعتك.
+This certificate number already exists.,رقم الشهادة موجود من قبل.
+This certificate still shows the decision of its own period.,ما زالت هذه الشهادة تعرض قرار فترتها.
+This certificate was already submitted.,أُرسلت هذه الشهادة من قبل.
+This check never posts an entry. It compares legacy figures with documents that already exist.,هذا الفحص لا ينشئ أي قيد. يقارن الأرقام السابقة بمستندات موجودة بالفعل.
+This contract is already active.,هذا العقد نشط بالفعل.
+"This document shows the decision on its issue date. Later receipts appear in the settlement statement, not here.",يعرض هذا المستند القرار في تاريخ إصداره. تظهر المقبوضات اللاحقة في كشف التسوية وليس هنا.
+This evidence was already validated.,تم التحقق من هذا الدليل من قبل.
+This figure is the result of the steps above.,هذا الرقم هو نتيجة الخطوات السابقة.
+This file was already applied.,طُبّق هذا الملف من قبل.
+This file was already confirmed.,أُكّد هذا الملف من قبل.
+This invoice already bills another certificate.,هذه الفاتورة تخص شهادة أخرى.
+This invoice was reversed. The issued certificate is unchanged.,عُكست هذه الفاتورة. الشهادة الصادرة لم تتغير.
+This is a preview. Nothing on the contract or the order has changed.,هذه معاينة. لم يتغير شيء في العقد أو أمر البيع.
+This is not the revision the client accepted. Reload the certificate.,ليست هذه المراجعة التي قبلها العميل. أعد تحميل الشهادة.
+This measurement is already under review.,هذا القياس قيد المراجعة بالفعل.
+This measurement was already decided or replaced.,تقرر هذا القياس أو استُبدل من قبل.
+This measurement was already received.,استُلم هذا القياس من قبل.
+This opening file was already confirmed.,أُكّد هذا الملف الافتتاحي من قبل.
+This order already has a measured contract.,لأمر البيع هذا عقد قياس بالفعل.
+This period and the one before,هذه الفترة والسابقة
+This representative is already assigned.,هذا الممثل معيّن بالفعل.
+This revision already exists.,هذه المراجعة موجودة من قبل.
+This revision was already received with different content.,استُلمت هذه المراجعة من قبل بمحتوى مختلف.
+This scope key already exists in the contract.,رمز البند موجود في العقد من قبل.
+This scope line was rejected.,رُفض هذا البند.
+This source ID is already used for other work.,معرّف المصدر مستخدم لعمل آخر.
+This unit code already exists.,رمز الوحدة موجود من قبل.
+This unit is counted in whole items: %s,تُعد هذه الوحدة بأعداد كاملة: %s
+This variation changed since you opened it. Reload and review it again.,تغيّر أمر التغيير منذ فتحته. أعد تحميله وراجعه من جديد.
+This variation is not approved. It is shown for information and is excluded from the amount.,أمر التغيير هذا غير معتمد. يظهر للعلم فقط وهو مستبعد من المبلغ.
+This variation number already exists.,رقم أمر التغيير موجود من قبل.
+Timezone,المنطقة الزمنية
+To certify,للاعتماد
+Too many decimal places (%s).,عدد المنازل العشرية أكبر من المسموح (%s).
+To send,للإرسال
+Total,الإجمالي
+To validate,للتحقق
+Trace the figures,تتبع الأرقام
+Try again,إعادة المحاولة
+Turns certified events into native invoices and registers receipts.,يحوّل الشهادات المعتمدة إلى فواتير أصلية في أودو ويسجل المقبوضات.
+Unit,الوحدة
+Unit price,سعر الوحدة
+Unknown scope code: %s,رمز بند غير معروف: %s
+Unknown time zone: %s,منطقة زمنية غير معروفة: %s
+Unknown unit: %s,وحدة غير معروفة: %s
+Uom,وحدة القياس في أودو
+"Use a PNG, JPEG or PDF file of at most 2 MB.",استخدم ملف PNG أو JPEG أو PDF لا يتجاوز 2 ميجابايت.
+User,المستخدم
+Use the BOQ import to change the baseline.,استخدم استيراد جدول الكميات لتغيير خط الأساس.
+V01,V01
+Validate,تحقق
+Validated,تم التحقق
+Validated At,وقت التحقق
+Validated By,تحقق منه
+"Validates evidence, prices variations and submits certificates.",يتحقق من الأدلة ويسعّر أوامر التغيير ويرسل الشهادات.
+Variation,أمر تغيير
+Variations,أوامر التغيير
+Version,الإصدار
+Visibility,الظهور
+Visible to the client,ظاهر للعميل
+Waiting for approval,بانتظار الاعتماد
+was,كان
+What happened later,ما حدث لاحقًا
+What if,ماذا لو
+What if the decision were different?,ماذا لو كان القرار مختلفًا؟
+What the client accepted and the controller certified.,ما قبله العميل واعتمده المراقب التجاري.
+What was done,العمل المنفّذ
+Where did the,أين ذهبت
+Where it stands,الموقف الحالي
+Why the earlier invoice was cancelled or reversed,لماذا أُلغيت الفاتورة السابقة أو عُكست
+Withdraw,سحب
+Withdrawn,مسحوبة
+With the client,لدى العميل
+Work Date,تاريخ العمل
+Work dated earlier than this is not eligible.,العمل المؤرخ قبل هذا التاريخ غير مؤهل.
+Workflow guarded fields,حقول يحميها مسار العمل
+Work needs correction,العمل يحتاج إلى إصلاح
+Work the site team reported for this period only.,العمل الذي سجّله فريق الموقع لهذه الفترة فقط.
+"You already took part in this certificate, so another person must certify it.",شاركت في هذه الشهادة من قبل، لذلك يجب أن يعتمدها شخص آخر.
+You are not assigned to this contract.,لست معيّنًا على هذا العقد.
+You cannot open this certificate,لا يمكنك فتح هذه الشهادة
+"You certified this work, so another person must invoice it.",أنت من اعتمد هذا العمل، لذلك يجب أن يفوتره شخص آخر.
+"You measured this work, so another person must submit the certificate.",أنت من قاس هذا العمل، لذلك يجب أن يرسل الشهادة شخص آخر.
+"You priced this variation, so another person must decide.",أنت من سعّر أمر التغيير، لذلك يجب أن يقرره شخص آخر.
+Your decision was recorded.,سُجّل قرارك.
+Your note:,ملاحظتك:
+Your role does not allow this step.,دورك لا يسمح بهذه الخطوة.
+"You supplied this evidence, so another person must validate it.",أنت من قدّم هذا الدليل، لذلك يجب أن يتحقق منه شخص آخر.
+"You took part in this request, so another person must review it.",شاركت في هذا الطلب، لذلك يجب أن يراجعه شخص آخر.
+نسخة عربية PDF,نسخة عربية PDF
+"Set the decimal accuracy of Product Unit to %s, or Odoo rounds the measured quantities.",اضبط الدقة العشرية لوحدة المنتج (Product Unit) على %s خانات، وإلا سيقرّب أودو الكميات المقاسة.
+Submitted revisions,المراجعات المقدَّمة
+Evidenced,المُثبَت
+From,من
+Remaining,المتبقي
+The whole request is due now,الطلب كله مستحق الآن
+Received for the current installment,المقبوض من القسط الحالي
+Received for the retained installment,المقبوض من المبلغ المحتجز
+"due %(date)s, %(state)s",يستحق في %(date)s، %(state)s
+Only the items requested in this period are listed.,تظهر هنا البنود المطلوبة في هذه الفترة فقط.
+Now,الآن
+New measurement,قياس جديد
+Due first,يستحق أولًا
+Nothing to validate,لا يوجد ما يحتاج إلى تحقق
+Evidence appears here when an engineer submits a measurement.,تظهر الأدلة هنا عندما يرسل المهندس قياسًا.
+Price a change,سعّر تغييرًا
+"Write down the instruction, the date and the new lines, then ask for approval.",اكتب التعليمات والتاريخ والبنود الجديدة، ثم اطلب الاعتماد.
+No certificate yet,لا توجد شهادات بعد
+Open an active contract and prepare the next certificate.,افتح عقدًا نشطًا وجهّز الشهادة التالية.
+Nothing to certify,لا يوجد ما يحتاج إلى اعتماد
+A certificate appears here after the client accepts it.,تظهر الشهادة هنا بعد أن يقبلها العميل.
+Import a bill of quantities,استورد جدول كميات
+Upload the CSV file and check the preview. Nothing changes until you apply it.,ارفع ملف CSV وراجع المعاينة. لا يتغير شيء قبل التطبيق.
+Compare an opening balance,قارن رصيدًا افتتاحيًا
+Upload the legacy figures. The check never posts an entry.,ارفع الأرقام القديمة. هذا الفحص لا يرحّل أي قيد.
+A certificate appears here after the controller certifies it.,تظهر الشهادة هنا بعد أن يعتمدها المراقب التجاري.

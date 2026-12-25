@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="group_cost" model="res.groups">
+        <field name="name">Internal cost viewer</field>
+        <field name="comment">Sees purchase exposure and estimated unit costs. Never give this to a client.</field>
+        <field name="implied_ids" eval="[(4, ref('miqdar_core.group_viewer'))]"/>
+    </record>
+</odoo>

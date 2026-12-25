@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="measurement_form" model="ir.ui.view">
+        <field name="name">miqdar.measurement.form</field>
+        <field name="model">miqdar.measurement</field>
+        <field name="arch" type="xml">
+            <form string="Site measurement">
+                <header>
+                    <button name="action_submit" type="object" string="Submit measurement" class="btn-primary" invisible="state != 'draft'" groups="miqdar_core.group_engineer"/>
+                    <button name="action_cancel" type="object" string="Cancel measurement" invisible="state not in ('draft', 'submitted')" groups="miqdar_core.group_engineer"/>
+                    <field name="state" widget="statusbar" statusbar_visible="draft,submitted,reviewed"/>
+                </header>
+                <sheet>
+                    <group>
+                        <group string="What was done">
+                            <field name="contract_id" readonly="state != 'draft'"/>
+                            <field name="scope_line_id" readonly="state != 'draft'" options="{'no_create': True}"/>
+                            <field name="task_id"/>
+                            <field name="location" readonly="state != 'draft'" placeholder="Level 1, east wing"/>
+                            <field name="work_date" readonly="state != 'draft'"/>
+                            <label for="quantity"/>
+                            <div class="o_row"><field name="quantity" readonly="state != 'draft'" class="oe_inline"/> <field name="unit_code" class="oe_inline"/></div>
+                        </group>
+                        <group string="Where it stands">
+                            <field name="certified_qty"/>
+                            <field name="remaining_qty"/>
+                            <field name="origin_line_id" readonly="state != 'draft'" options="{'no_create': True}"/>
+                            <field name="engineer_id"/>
+                            <field name="submitted_at"/>
+                        </group>
+                    </group>
+                    <group><field name="note" readonly="state != 'draft'" placeholder="Anything the reviewer needs to know"/></group>
+                    <separator string="Inspection evidence"/>
+                    <field name="evidence_ids" readonly="state != 'draft'">
+                        <list editable="bottom"><field name="name"/><field name="content" filename="name"/><field name="covered_qty"/><field name="visibility"/><field name="state" widget="badge"/>
+                            <button name="action_validate" type="object" string="Validate" invisible="state != 'new' or parent.state != 'submitted'" groups="miqdar_core.group_surveyor"/>
+                            <button name="action_reject" type="object" string="Reject" invisible="state != 'new' or parent.state != 'submitted'" groups="miqdar_core.group_surveyor"/>
+                        </list>
+                        <form string="Evidence"><group><field name="name"/><field name="content" filename="name"/><field name="covered_qty"/><field name="visibility"/><field name="state"/><field name="sha256"/></group></form>
+                    </field>
+                    <group string="Record"><field name="source_uuid" readonly="1" force_save="1"/><field name="revision"/><field name="supersedes_id"/></group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="measurement_kanban" model="ir.ui.view">
+        <field name="name">miqdar.measurement.kanban</field>
+        <field name="model">miqdar.measurement</field>
+        <field name="arch" type="xml">
+            <kanban class="o_kanban_mobile">
+                <templates>
+                    <t t-name="card">
+                        <div class="o_miqdar_card">
+                            <div class="d-flex justify-content-between gap-2"><strong><field name="scope_line_id"/></strong><field name="state" widget="label_selection"/></div>
+                            <div><field name="quantity"/> <field name="unit_code"/></div>
+                            <div class="o_miqdar_quiet"><field name="location"/> · <field name="work_date"/></div>
+                            <div class="o_miqdar_quiet"><field name="contract_id"/></div>
+                        </div>
+                    </t>
+                </templates>
+            </kanban>
+        </field>
+    </record>
+
+    <record id="measurement_list" model="ir.ui.view">
+        <field name="name">miqdar.measurement.list</field>
+        <field name="model">miqdar.measurement</field>
+        <field name="arch" type="xml">
+            <list string="Site measurements"><field name="work_date"/><field name="contract_id"/><field name="scope_line_id"/><field name="location"/><field name="quantity"/><field name="unit_code"/><field name="engineer_id"/><field name="state" widget="badge"/></list>
+        </field>
+    </record>
+
+    <record id="measurement_search" model="ir.ui.view">
+        <field name="name">miqdar.measurement.search</field>
+        <field name="model">miqdar.measurement</field>
+        <field name="arch" type="xml">
+            <search string="Site measurements">
+                <field name="scope_line_id"/><field name="contract_id"/><field name="source_uuid"/>
+                <filter name="mine" string="My measurements" domain="[('engineer_id', '=', uid)]"/>
+                <separator/>
+                <filter name="draft" string="Draft" domain="[('state', '=', 'draft')]"/>
+                <filter name="submitted" string="Submitted" domain="[('state', '=', 'submitted')]"/>
+                <group><filter name="by_contract" string="Contract" context="{'group_by': 'contract_id'}"/></group>
+            </search>
+        </field>
+    </record>
+
+    <record id="evidence_form" model="ir.ui.view">
+        <field name="name">miqdar.evidence.form</field>
+        <field name="model">miqdar.evidence</field>
+        <field name="arch" type="xml">
+            <form string="Evidence" create="0" edit="0">
+                <header>
+                    <button name="action_validate" type="object" string="Validate" class="btn-primary" invisible="state != 'new' or not measurement_id" groups="miqdar_core.group_surveyor"/>
+                    <button name="action_reject" type="object" string="Reject" invisible="state != 'new' or not measurement_id" groups="miqdar_core.group_surveyor"/>
+                    <field name="state" widget="statusbar"/>
+                </header>
+                <sheet><group>
+                    <field name="name"/><field name="content" filename="name"/><field name="measurement_id"/><field name="variation_id"/>
+                    <field name="covered_qty"/><field name="visibility"/><field name="mimetype"/><field name="size"/><field name="sha256"/>
+                    <field name="validated_by_id"/><field name="validated_at"/>
+                </group></sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_measurement" model="ir.actions.act_window">
+        <field name="name">Site measurements</field>
+        <field name="res_model">miqdar.measurement</field>
+        <field name="view_mode">kanban,list,form</field>
+        <field name="help" type="html"><p class="o_view_nocontent_smiling_face">Record today's work</p><p>Enter only the quantity done in this period, then attach the inspection.</p></field>
+    </record>
+
+    <record id="action_evidence_todo" model="ir.actions.act_window">
+        <field name="name">Evidence to validate</field>
+        <field name="res_model">miqdar.evidence</field>
+        <field name="view_mode">list,form</field>
+        <field name="domain">[('state', '=', 'new'), ('measurement_id.state', '=', 'submitted')]</field>
+        <field name="help" type="html"><p class="o_view_nocontent_smiling_face">Nothing to validate</p><p>Evidence appears here when an engineer submits a measurement.</p></field>
+    </record>
+</odoo>

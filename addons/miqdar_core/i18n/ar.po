@@ -1,0 +1,3117 @@
+# Arabic translation of Odoo module
+# This file contains the translation of the following modules:
+# 	* miqdar_core
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/certificate_trace.py:0
+#, python-format
+msgid "%(after)s to date − %(before)s before = %(now)s now"
+msgstr "%(after)s حتى تاريخه − %(before)s سابقًا = %(now)s الآن"
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/boq_import.py:0
+#, python-format
+msgid "%(field)s has too many decimal places: %(value)s"
+msgstr "عدد المنازل العشرية في %(field)s أكبر من المسموح: %(value)s"
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/boq_import.py:0
+#, python-format
+msgid "%(field)s is not a valid positive number: %(value)s"
+msgstr "%(field)s ليس رقمًا موجبًا صحيحًا: %(value)s"
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/measurement.py:0
+#, python-format
+msgid "%(key)s: %(asked)s would exceed the scope of %(scope)s."
+msgstr "%(key)s: الكمية %(asked)s تتجاوز النطاق %(scope)s."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/certificate.py:0
+#, python-format
+msgid "%(key)s: validated evidence covers %(covered)s only."
+msgstr "%(key)s: الأدلة المتحقق منها تغطي %(covered)s فقط."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/certificate_trace.py:0
+#, python-format
+msgid "%(rate)s%% of certified work to date, up to the advance received, less what was recovered before. It offsets the earlier advance invoice."
+msgstr "%(rate)s%% من العمل المعتمد حتى تاريخه، بحد أقصى المحصّل من الدفعة المقدمة، ناقص ما استُرد سابقًا. هذا المبلغ يقابل فاتورة الدفعة المقدمة السابقة."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/certificate_trace.py:0
+#, python-format
+msgid "%(rate)s%% of certified work to date, up to the cap, less what was retained before. It is billed now and due later."
+msgstr "%(rate)s%% من العمل المعتمد حتى تاريخه، حتى الحد الأقصى، ناقص ما احتُجز سابقًا. يُفوتر الآن ويستحق لاحقًا."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/scope_line.py:0
+#, python-format
+msgid "%s belongs to a submitted decision. Start a new revision to change it."
+msgstr "‏%s ضمن قرار تم إرساله. ابدأ مراجعة جديدة لتعديله."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/scope_line.py:0
+#, python-format
+msgid "%s carries a discount, which is not supported."
+msgstr "‏%s عليه خصم، وهذا غير مدعوم."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/scope_line.py:0
+#, python-format
+msgid "%s carries a tax. This product bills untaxed contracts only, so billing is blocked."
+msgstr "‏%s عليه ضريبة. هذا المنتج يفوتر العقود غير الخاضعة للضريبة فقط، لذلك أُوقفت الفوترة."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/certificate.py:0
+#, python-format
+msgid "%s changed since the review. Start a new revision."
+msgstr "‏%s تغيّر بعد المراجعة. ابدأ مراجعة جديدة."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/scope_line.py:0
+#, python-format
+msgid "%s differs from its sales order line."
+msgstr "‏%s يختلف عن بند أمر البيع."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/scope_line.py:0
+#, python-format
+msgid "%s has no line on the sales order."
+msgstr "‏%s ليس له بند في أمر البيع."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/tools.py:0
+#, python-format
+msgid "%s has no quantity or no price."
+msgstr "‏%s بلا كمية أو بلا سعر."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/measurement.py:0
+#, python-format
+msgid "%s has work deferred earlier. Link the earlier decision, or write in the note why this is new work."
+msgstr "‏%s له عمل مؤجل من قبل. اربط القرار السابق، أو اكتب في الملاحظة لماذا هذا عمل جديد."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/certificate.py:0
+#: code:addons/miqdar_core/models/tools.py:0
+#, python-format
+msgid "%s is a pending variation and cannot be valued."
+msgstr "‏%s أمر تغيير معلّق ولا يمكن تقييمه."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/certificate.py:0
+#: code:addons/miqdar_core/models/measurement.py:0
+#: code:addons/miqdar_core/models/scope_line.py:0
+#: code:addons/miqdar_core/models/tools.py:0
+#, python-format
+msgid "%s is counted in whole items."
+msgstr "‏%s يُعد بالوحدات الكاملة."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/contract.py:0
+#, python-format
+msgid "%s must be a portal user of the customer."
+msgstr "يجب أن يكون %s مستخدم بوابة تابعًا للعميل."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/unit.py:0
+#, python-format
+msgid "%s must be a service invoiced on manually delivered quantities, without automatic tasks."
+msgstr "يجب أن يكون %s خدمة تُفوتر حسب الكميات المسلّمة يدويًا، دون إنشاء مهام تلقائيًا."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/boq_import.py:0
+#, python-format
+msgid "%s must be above zero."
+msgstr "يجب أن تكون قيمة %s أكبر من صفر."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/scope_line.py:0
+#, python-format
+msgid "%s must point to a task of the contract project."
+msgstr "يجب أن يشير %s إلى مهمة في مشروع العقد."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/certificate.py:0
+#, python-format
+msgid "%s: choose a reason and explain the lower quantity."
+msgstr "‏%s: اختر سببًا واشرح الكمية الأقل."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/certificate.py:0
+#: code:addons/miqdar_core/models/tools.py:0
+#, python-format
+msgid "%s: the accepted quantity exceeds the request."
+msgstr "‏%s: الكمية المقبولة تتجاوز المطلوب."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/tools.py:0
+#, python-format
+msgid "%s: the request exceeds the approved scope."
+msgstr "‏%s: المطلوب يتجاوز النطاق المعتمد."
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.report_certificate
+msgid "(revision"
+msgstr "(المراجعة"
+
+#. module: miqdar_core
+#. odoo-javascript
+#: code:addons/miqdar_core/static/src/trace/trace.xml:0
+msgid ". The current installment is"
+msgstr ". القسط المستحق حاليًا"
+
+#. module: miqdar_core
+#: model:ir.model.fields,help:miqdar_core.field_miqdar_contract__retention_bp
+msgid "1000 means 10 percent of the cumulative certified value."
+msgstr "القيمة 1000 تعني 10 بالمئة من إجمالي المعتمد تراكميًا."
+
+#. module: miqdar_core
+#: model:ir.model.fields,help:miqdar_core.field_miqdar_contract__recovery_bp
+msgid "2000 means 20 percent of the cumulative certified value."
+msgstr "القيمة 2000 تعني 20 بالمئة من إجمالي المعتمد تراكميًا."
+
+#. module: miqdar_core
+#: model_terms:ir.actions.act_window,help:miqdar_core.action_certificate_to_certify
+msgid "A certificate appears here after the client accepts it."
+msgstr "تظهر الشهادة هنا بعد أن يقبلها العميل."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/certificate.py:0
+msgid "A certificate cannot be duplicated."
+msgstr "لا يمكن تكرار شهادة الإنجاز."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/certificate.py:0
+msgid "A certificate that was submitted stays on record."
+msgstr "الشهادة التي أُرسلت تبقى في السجل."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/certificate.py:0
+msgid "A decision on this revision is already recorded."
+msgstr "سُجّل قرار على هذه المراجعة من قبل."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/tools.py:0
+msgid "A deduction rate must be between 0 and 100 percent."
+msgstr "يجب أن تكون نسبة الخصم بين 0 و100 بالمئة."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/measurement.py:0
+msgid "A field has the wrong type. Send quantities as text."
+msgstr "نوع أحد الحقول غير صحيح. أرسل الكميات كنص."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/tools.py:0
+#, python-format
+msgid "A negative value is not allowed (%s)."
+msgstr "لا تُقبل قيمة سالبة (%s)."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/certificate.py:0
+msgid "A newer revision replaced the one you opened. Review the new figures."
+msgstr "صدرت مراجعة أحدث من التي فتحتها. راجع الأرقام الجديدة."
+
+#. module: miqdar_core
+#. odoo-javascript
+#: code:addons/miqdar_core/static/src/trace/trace.xml:0
+msgid "A preview only. It does not change this certificate."
+msgstr "معاينة فقط. لا تغيّر هذه الشهادة."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/measurement.py:0
+msgid "A submitted measurement is not edited. Send a new revision."
+msgstr "لا يُعدّل القياس بعد إرساله. أرسل مراجعة جديدة."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/measurement.py:0
+msgid "A submitted measurement stays on record."
+msgstr "القياس المرسل يبقى في السجل."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/certificate_revision.py:0
+msgid "A submitted revision and its decision never change."
+msgstr "المراجعة المرسلة وقرارها لا يتغيران."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/certificate_revision.py:0
+msgid "A submitted revision stays on record."
+msgstr "المراجعة المرسلة تبقى في السجل."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/variation.py:0
+msgid "A variation that was submitted stays on record."
+msgstr "أمر التغيير الذي أُرسل يبقى في السجل."
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate_line__qty_accepted
+#: model:ir.model.fields.selection,name:miqdar_core.selection__miqdar_certificate_revision__decision__accepted
+#: model_terms:ir.ui.view,arch_db:miqdar_core.report_certificate
+msgid "Accepted"
+msgstr "المقبول"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_measurement__certified_qty
+msgid "Accepted earlier"
+msgstr "المقبول سابقًا"
+
+#. module: miqdar_core
+#: model:ir.model.fields,help:miqdar_core.field_miqdar_contract__require_evidence
+msgid "Accepted quantity cannot exceed the quantity covered by validated evidence."
+msgstr "لا تتجاوز الكمية المقبولة ما تغطيه الأدلة المتحقق منها."
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_boq_import_row__action
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_event__action
+msgid "Action"
+msgstr "الإجراء"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_assignment__active
+#: model:ir.model.fields.selection,name:miqdar_core.selection__miqdar_contract__state__active
+msgid "Active"
+msgstr "نشط"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_event__actor_id
+msgid "Actor"
+msgstr "المنفّذ"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_event__actor_company_id
+msgid "Actor Company"
+msgstr "شركة المنفّذ"
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/evidence.py:0
+msgid "Add a new file instead of replacing recorded evidence."
+msgstr "أضف ملفًا جديدًا بدلًا من استبدال دليل مسجّل."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/variation.py:0
+msgid "Add at least one priced line and one supporting document."
+msgstr "أضف بندًا مسعّرًا واحدًا ومستندًا داعمًا واحدًا على الأقل."
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_contract__advance_amount
+msgid "Advance agreed"
+msgstr "الدفعة المقدمة المتفق عليها"
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/certificate_trace.py:0
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate__amount_recovery
+msgid "Advance recovered"
+msgstr "المسترد من الدفعة المقدمة"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_contract__recovery_bp
+msgid "Advance recovery (basis points)"
+msgstr "استرداد الدفعة المقدمة (نقاط أساس)"
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/tools.py:0
+msgid "Advance recovery and retention together exceed 100 percent."
+msgstr "مجموع نسبتي استرداد الدفعة المقدمة والاحتجاز يتجاوز 100 بالمئة."
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.contract_form
+msgid "Agreement"
+msgstr "الاتفاق"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_scope_line__amount
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_variation__amount
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_variation_decision__amount
+msgid "Amount"
+msgstr "المبلغ"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate_line__amount_certified
+msgid "Amount Certified"
+msgstr "المبلغ المعتمد"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate_line__amount_deferred
+msgid "Amount Deferred"
+msgstr "المبلغ المؤجل"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate_line__amount_pending
+msgid "Amount Pending"
+msgstr "المبلغ المعلّق"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate_line__amount_requested
+msgid "Amount Requested"
+msgstr "المبلغ المطلوب"
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.certificate_form
+#: model_terms:ir.ui.view,arch_db:miqdar_core.report_certificate
+msgid "Amounts"
+msgstr "المبالغ"
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/variation.py:0
+msgid "An approved variation is final. Raise another one."
+msgstr "أمر التغيير المعتمد نهائي. أنشئ أمرًا آخر."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/measurement.py:0
+msgid "An earlier revision is missing."
+msgstr "توجد مراجعة سابقة ناقصة."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/measurement.py:0
+msgid "An evidence file has missing or unknown fields."
+msgstr "ملف دليل به حقول ناقصة أو غير معروفة."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/measurement.py:0
+msgid "An evidence file is not valid base64."
+msgstr "ملف دليل ليس بترميز base64 صحيح."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/certificate.py:0
+#: code:addons/miqdar_core/models/certificate_line.py:0
+msgid "An issued certificate never changes."
+msgstr "الشهادة الصادرة لا تتغير أبدًا."
+
+#. module: miqdar_core
+#: model:ir.model.constraint,message:miqdar_core.constraint_miqdar_measurement_current_unique
+msgid "Another revision of this measurement is current."
+msgstr "توجد مراجعة أخرى سارية لهذا القياس."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/certificate.py:0
+#, python-format
+msgid "Answer the client on %s"
+msgstr "الرد على العميل بشأن %s"
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.measurement_form
+msgid "Anything the reviewer needs to know"
+msgstr "أي معلومة يحتاجها المراجع"
+
+#. module: miqdar_core
+#: model:ir.model.fields.selection,name:miqdar_core.selection__miqdar_boq_import__state__applied
+msgid "Applied"
+msgstr "مطبّق"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_boq_import__applied_at
+msgid "Applied At"
+msgstr "وقت التطبيق"
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.boq_import_form
+msgid "Apply all rows"
+msgstr "تطبيق كل الصفوف"
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.variation_decision_form
+msgid "Approval adds the priced lines from the effective date. Certificates already issued stay as they are."
+msgstr "يضيف الاعتماد البنود المسعّرة من تاريخ السريان. الشهادات الصادرة تبقى كما هي."
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.variation_decision_form
+msgid "Approve"
+msgstr "اعتماد"
+
+#. module: miqdar_core
+#: model:ir.model.fields.selection,name:miqdar_core.selection__miqdar_scope_line__status__approved
+#: model:ir.model.fields.selection,name:miqdar_core.selection__miqdar_variation__state__approved
+msgid "Approved"
+msgstr "معتمد"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_contract__approved_scope
+msgid "Approved Scope"
+msgstr "نطاق العمل المعتمد"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate__amount_scope
+#: model:ir.model.fields.selection,name:miqdar_core.selection__miqdar_certificate_line__status__approved
+#: model_terms:ir.ui.view,arch_db:miqdar_core.report_certificate
+msgid "Approved scope"
+msgstr "نطاق العمل المعتمد"
+
+#. module: miqdar_core
+#. odoo-javascript
+#: code:addons/miqdar_core/static/src/trace/trace.xml:0
+msgid "Ask the commercial controller for access to the contract."
+msgstr "اطلب من المراقب التجاري صلاحية الاطلاع على العقد."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/certificate.py:0
+msgid "Assign a client representative first."
+msgstr "عيّن ممثلًا للعميل أولًا."
+
+#. module: miqdar_core
+#. odoo-javascript
+#: code:addons/miqdar_core/static/src/trace/trace.xml:0
+msgid "Assume the variation was approved"
+msgstr "افترض أن أمر التغيير معتمد"
+
+#. module: miqdar_core
+#: model:ir.model.constraint,message:miqdar_core.constraint_miqdar_evidence_one_parent
+msgid "Attach evidence to one measurement or to one variation."
+msgstr "اربط الدليل بقياس واحد أو بأمر تغيير واحد."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/boq_import.py:0
+#: model:ir.model,name:miqdar_core.model_miqdar_boq_import
+#: model_terms:ir.ui.view,arch_db:miqdar_core.boq_import_form
+msgid "BOQ import"
+msgstr "استيراد جدول الكميات"
+
+#. module: miqdar_core
+#: model:ir.model,name:miqdar_core.model_miqdar_boq_import_row
+msgid "BOQ import row"
+msgstr "صف من جدول الكميات"
+
+#. module: miqdar_core
+#: model:ir.actions.act_window,name:miqdar_core.action_boq_import
+#: model:ir.ui.menu,name:miqdar_core.menu_import
+#: model_terms:ir.ui.view,arch_db:miqdar_core.boq_import_list
+msgid "BOQ imports"
+msgstr "استيراد جداول الكميات"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_contract__boq_version
+msgid "BOQ version"
+msgstr "إصدار جدول الكميات"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_contract__baseline_sha256
+msgid "Baseline digest"
+msgstr "بصمة خط الأساس"
+
+#. module: miqdar_core
+#. odoo-javascript
+#: code:addons/miqdar_core/static/src/trace/trace.xml:0
+#: model_terms:ir.ui.view,arch_db:miqdar_core.certificate_form
+msgid "Before"
+msgstr "قبل"
+
+#. module: miqdar_core
+#: model:ir.model.fields.selection,name:miqdar_core.selection__miqdar_certificate__state__draft
+msgid "Being prepared"
+msgstr "قيد الإعداد"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_boq_import__content
+msgid "CSV file"
+msgstr "ملف CSV"
+
+#. module: miqdar_core
+#: model:ir.model.fields,help:miqdar_core.field_miqdar_contract__timezone
+msgid "Calendar that decides cut-off and due dates."
+msgstr "التقويم الذي يحدد نهاية الفترة وتواريخ الاستحقاق."
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.measurement_form
+msgid "Cancel measurement"
+msgstr "إلغاء القياس"
+
+#. module: miqdar_core
+#: model:ir.model.fields.selection,name:miqdar_core.selection__miqdar_measurement__state__cancelled
+msgid "Cancelled"
+msgstr "ملغى"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate_line__certificate_id
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate_revision__certificate_id
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_contract__certificate_ids
+msgid "Certificate"
+msgstr "الشهادة"
+
+#. module: miqdar_core
+#: model:ir.model,name:miqdar_core.model_miqdar_certificate_line
+msgid "Certificate line"
+msgstr "بند الشهادة"
+
+#. module: miqdar_core
+#. odoo-javascript
+#: code:addons/miqdar_core/static/src/trace/trace.xml:0
+#: model:ir.actions.act_window,name:miqdar_core.action_certificate
+#: model:ir.ui.menu,name:miqdar_core.menu_certificates
+#: model_terms:ir.ui.view,arch_db:miqdar_core.certificate_list
+#: model_terms:ir.ui.view,arch_db:miqdar_core.certificate_search
+#: model_terms:ir.ui.view,arch_db:miqdar_core.contract_form
+msgid "Certificates"
+msgstr "الشهادات"
+
+#. module: miqdar_core
+#: model:ir.actions.act_window,name:miqdar_core.action_certificate_to_certify
+#: model:ir.ui.menu,name:miqdar_core.menu_todo_certify
+msgid "Certificates to certify"
+msgstr "شهادات للاعتماد"
+
+#. module: miqdar_core
+#: model:ir.model.fields.selection,name:miqdar_core.selection__miqdar_certificate__state__certified
+#: model_terms:ir.ui.view,arch_db:miqdar_core.certificate_form
+#: model_terms:ir.ui.view,arch_db:miqdar_core.certificate_list
+#: model_terms:ir.ui.view,arch_db:miqdar_core.certificate_search
+#: model_terms:ir.ui.view,arch_db:miqdar_core.contract_form
+msgid "Certified"
+msgstr "معتمدة"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_contract__certified_amount
+msgid "Certified Amount"
+msgstr "المبلغ المعتمد"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate__certified_at
+msgid "Certified At"
+msgstr "وقت الاعتماد"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_scope_line__certified_qty
+msgid "Certified Qty"
+msgstr "الكمية المعتمدة"
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.report_certificate
+msgid "Certified amount"
+msgstr "المبلغ المعتمد"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate__amount_prior
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate_line__qty_prior
+#: model_terms:ir.ui.view,arch_db:miqdar_core.report_certificate
+msgid "Certified before"
+msgstr "المعتمد سابقًا"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate__certified_by_id
+#: model_terms:ir.ui.view,arch_db:miqdar_core.report_certificate
+msgid "Certified by"
+msgstr "اعتمدها"
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/certificate_trace.py:0
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate__amount_certified
+#: model_terms:ir.ui.view,arch_db:miqdar_core.report_certificate
+msgid "Certified this period"
+msgstr "المعتمد هذه الفترة"
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/certificate_trace.py:0
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate__amount_cumulative
+#: model_terms:ir.ui.view,arch_db:miqdar_core.report_certificate
+msgid "Certified to date"
+msgstr "المعتمد حتى تاريخه"
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.certificate_form
+msgid "Certify"
+msgstr "اعتماد الشهادة"
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/certificate.py:0
+#, python-format
+msgid "Certify %s"
+msgstr "اعتماد %s"
+
+#. module: miqdar_core
+#. odoo-javascript
+#: code:addons/miqdar_core/static/src/trace/trace.xml:0
+#: model:ir.model.fields.selection,name:miqdar_core.selection__miqdar_boq_import_row__action__update
+msgid "Change"
+msgstr "التغيّر"
+
+#. module: miqdar_core
+#: model:ir.model.fields.selection,name:miqdar_core.selection__miqdar_certificate__state__referred
+#: model:ir.model.fields.selection,name:miqdar_core.selection__miqdar_certificate_revision__decision__referred
+msgid "Changes requested"
+msgstr "مطلوب تعديل"
+
+#. module: miqdar_core
+#: model:ir.model.constraint,message:miqdar_core.constraint_miqdar_contract_terms_check
+msgid "Check the rates, the cap and the due days. Retention must fall due after the current installment."
+msgstr "راجع النسب والحد الأقصى وأيام الاستحقاق. يجب أن يستحق المحتجز بعد القسط الحالي."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/certificate.py:0
+msgid "Choose a decision."
+msgstr "اختر قرارًا."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/measurement.py:0
+msgid "Choose a scope line of the same contract."
+msgstr "اختر بندًا من نطاق العقد نفسه."
+
+#. module: miqdar_core
+#: model:ir.model,name:miqdar_core.model_miqdar_assignment
+msgid "Client representative"
+msgstr "ممثل العميل"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_contract__assignment_ids
+msgid "Client representatives"
+msgstr "ممثلو العميل"
+
+#. module: miqdar_core
+#: model:ir.model.fields.selection,name:miqdar_core.selection__miqdar_contract__state__closed
+msgid "Closed"
+msgstr "مغلق"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_boq_import_row__key
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_scope_line__key
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_unit__code
+#: model_terms:ir.ui.view,arch_db:miqdar_core.report_certificate
+msgid "Code"
+msgstr "الرمز"
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.certificate_form
+msgid "Collect measurements again"
+msgstr "جمع القياسات من جديد"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_contract__controller_id
+#: model:res.groups,name:miqdar_core.group_controller
+msgid "Commercial controller"
+msgstr "المراقب التجاري"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_assignment__company_id
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_boq_import__company_id
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_boq_import_row__company_id
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate__company_id
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate_line__company_id
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate_revision__company_id
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_contract__company_id
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_event__company_id
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_evidence__company_id
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_measurement__company_id
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_scope_line__company_id
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_unit__company_id
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_variation__company_id
+msgid "Company"
+msgstr "الشركة"
+
+#. module: miqdar_core
+#. odoo-javascript
+#: code:addons/miqdar_core/static/src/trace/trace.xml:0
+msgid "Comparison with the previous certificate"
+msgstr "المقارنة مع الشهادة السابقة"
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/contract.py:0
+msgid "Confirm the sales order first."
+msgstr "أكّد أمر البيع أولًا."
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_assignment__contract_id
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_boq_import__contract_id
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate__contract_id
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate_line__contract_id
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate_revision__contract_id
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_event__contract_id
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_evidence__contract_id
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_measurement__contract_id
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_prepare__contract_id
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_scope_line__contract_id
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_variation__contract_id
+#: model_terms:ir.ui.view,arch_db:miqdar_core.certificate_search
+#: model_terms:ir.ui.view,arch_db:miqdar_core.measurement_search
+msgid "Contract"
+msgstr "العقد"
+
+#. module: miqdar_core
+#: model:ir.model,name:miqdar_core.model_miqdar_event
+msgid "Contract event"
+msgstr "حدث في العقد"
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/event.py:0
+msgid "Contract events cannot be changed."
+msgstr "لا يمكن تعديل أحداث العقد."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/event.py:0
+msgid "Contract events cannot be deleted."
+msgstr "لا يمكن حذف أحداث العقد."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/certificate_trace.py:0
+msgid "Contract terms"
+msgstr "شروط العقد"
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.report_certificate
+msgid "Contractor:"
+msgstr "المقاول:"
+
+#. module: miqdar_core
+#: model:ir.actions.act_window,name:miqdar_core.action_contract
+#: model:ir.ui.menu,name:miqdar_core.menu_contracts
+msgid "Contracts"
+msgstr "العقود"
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/boq_import.py:0
+msgid "Correct the rows in error, then preview the file again."
+msgstr "صحح الصفوف التي بها أخطاء ثم عاين الملف من جديد."
+
+#. module: miqdar_core
+#: model:ir.model.fields,help:miqdar_core.field_miqdar_unit__indivisible
+msgid "Counted in whole items, such as doors."
+msgstr "يُعد بالوحدات الكاملة، مثل الأبواب."
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_evidence__covered_qty
+msgid "Covered Qty"
+msgstr "الكمية المغطاة"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate_line__qty_evidenced
+msgid "Covered by evidence"
+msgstr "ما تغطيه الأدلة"
+
+#. module: miqdar_core
+#: model_terms:ir.actions.act_window,help:miqdar_core.action_contract
+msgid "Create a measured contract"
+msgstr "أنشئ عقد قياس"
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.contract_form
+msgid "Creek House fit-out"
+msgstr "تشطيب بيت الخور"
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/certificate_trace.py:0
+msgid "Cumulative calculation"
+msgstr "الحساب التراكمي"
+
+#. module: miqdar_core
+#. odoo-javascript
+#: code:addons/miqdar_core/static/src/trace/trace.xml:0
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate__currency_id
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate_line__currency_id
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_contract__currency_id
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_scope_line__currency_id
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_variation__currency_id
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_variation_decision__currency_id
+msgid "Currency"
+msgstr "العملة"
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.report_certificate
+msgid "Currency:"
+msgstr "العملة:"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate__current_due_date
+msgid "Current Due Date"
+msgstr "استحقاق القسط الحالي"
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/certificate_trace.py:0
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate__amount_current
+#: model_terms:ir.ui.view,arch_db:miqdar_core.report_certificate
+msgid "Current installment"
+msgstr "القسط المستحق حاليًا"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_contract__payment_days
+msgid "Current installment due after (days)"
+msgstr "يستحق القسط الحالي بعد (أيام)"
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.report_certificate
+msgid "Current installment due:"
+msgstr "استحقاق القسط الحالي:"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate__partner_id
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_contract__partner_id
+msgid "Customer"
+msgstr "العميل"
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.report_certificate
+msgid "Customer:"
+msgstr "العميل:"
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.contract_form
+msgid "Dates and evidence"
+msgstr "التواريخ والأدلة"
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.variation_form
+msgid "Decide"
+msgstr "اتخاذ القرار"
+
+#. module: miqdar_core
+#: model:ir.actions.act_window,name:miqdar_core.action_variation_decision
+#: model:ir.model,name:miqdar_core.model_miqdar_variation_decision
+#: model_terms:ir.ui.view,arch_db:miqdar_core.variation_decision_form
+msgid "Decide on a variation"
+msgstr "قرار بشأن أمر تغيير"
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/certificate.py:0
+msgid "Decide on every line of the certificate."
+msgstr "حدد قرارك في كل بنود الشهادة."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/variation.py:0
+#, python-format
+msgid "Decide on variation %s"
+msgstr "قرار بشأن أمر التغيير %s"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_variation__decided_at
+msgid "Decided At"
+msgstr "وقت القرار"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_variation__decided_by_id
+msgid "Decided By"
+msgstr "متخذ القرار"
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/certificate_trace.py:0
+#, python-format
+msgid "Decided by %s"
+msgstr "قرار %s"
+
+#. module: miqdar_core
+#: model:ir.model.fields.selection,name:miqdar_core.selection__miqdar_measurement__state__reviewed
+msgid "Decided in a certificate"
+msgstr "تقرر في شهادة"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate_revision__decision
+msgid "Decision"
+msgstr "القرار"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate_revision__decision_at
+msgid "Decision At"
+msgstr "وقت القرار"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate_revision__decision_by_id
+msgid "Decision By"
+msgstr "متخذ القرار"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate_revision__decision_digest
+msgid "Decision Digest"
+msgstr "بصمة القرار"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate_revision__decision_note
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_variation__decision_note
+msgid "Decision Note"
+msgstr "ملاحظة القرار"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate_revision__decision_payload
+msgid "Decision Payload"
+msgstr "محتوى القرار"
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.report_certificate
+msgid "Decision and reason"
+msgstr "القرار والسبب"
+
+#. module: miqdar_core
+#: model:ir.model.fields.selection,name:miqdar_core.selection__miqdar_certificate__state__declined
+#: model:ir.model.fields.selection,name:miqdar_core.selection__miqdar_certificate_revision__decision__declined
+msgid "Declined"
+msgstr "مرفوضة"
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.contract_form
+msgid "Deductions"
+msgstr "الاستقطاعات"
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/certificate_trace.py:0
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate__amount_deferred
+msgid "Deferred"
+msgstr "المؤجل"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_contract__demo_date
+msgid "Demo Date"
+msgstr "تاريخ العرض"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_boq_import_row__description
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_scope_line__name
+msgid "Description"
+msgstr "الوصف"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate_revision__digest
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_measurement__digest
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_variation__digest
+msgid "Digest"
+msgstr "البصمة"
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.prepare_form
+#: model_terms:ir.ui.view,arch_db:miqdar_core.variation_decision_form
+msgid "Discard"
+msgstr "تجاهل"
+
+#. module: miqdar_core
+#: model:ir.model.fields.selection,name:miqdar_core.selection__miqdar_measurement__state__draft
+#: model_terms:ir.ui.view,arch_db:miqdar_core.measurement_search
+msgid "Draft"
+msgstr "مسودة"
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.certificate_list
+msgid "Due first"
+msgstr "يستحق أولًا"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_scope_line__effective_from
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_variation__effective_from
+msgid "Effective From"
+msgstr "يسري من"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_scope_line__version_from
+msgid "Effective since BOQ version"
+msgstr "سارٍ منذ إصدار جدول الكميات"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate__amount_eligible
+msgid "Eligible for review"
+msgstr "القابل للمراجعة"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_measurement__engineer_id
+msgid "Engineer"
+msgstr "المهندس"
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/tools.py:0
+#, python-format
+msgid "Enter a plain positive number for %s."
+msgstr "أدخل رقمًا موجبًا واضحًا في %s."
+
+#. module: miqdar_core
+#: model:ir.model.constraint,message:miqdar_core.constraint_miqdar_measurement_quantity_positive
+msgid "Enter a quantity above zero."
+msgstr "أدخل كمية أكبر من صفر."
+
+#. module: miqdar_core
+#: model_terms:ir.actions.act_window,help:miqdar_core.action_measurement
+msgid "Enter only the quantity done in this period, then attach the inspection."
+msgstr "أدخل كمية هذه الفترة فقط ثم أرفق الفحص."
+
+#. module: miqdar_core
+#: model:ir.model.fields.selection,name:miqdar_core.selection__miqdar_boq_import_row__action__error
+msgid "Error"
+msgstr "خطأ"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_boq_import__error_count
+msgid "Error Count"
+msgstr "عدد الأخطاء"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_contract__event_ids
+msgid "Event"
+msgstr "الحدث"
+
+#. module: miqdar_core
+#: model:ir.model,name:miqdar_core.model_miqdar_evidence
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate_line__evidence_ids
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_measurement__evidence_ids
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_variation__evidence_ids
+#: model_terms:ir.ui.view,arch_db:miqdar_core.evidence_form
+#: model_terms:ir.ui.view,arch_db:miqdar_core.measurement_form
+msgid "Evidence"
+msgstr "الأدلة"
+
+#. module: miqdar_core
+#: model_terms:ir.actions.act_window,help:miqdar_core.action_evidence_todo
+msgid "Evidence appears here when an engineer submits a measurement."
+msgstr "تظهر الأدلة هنا عندما يرسل المهندس قياسًا."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/measurement.py:0
+#, python-format
+msgid "Evidence missing for %s"
+msgstr "لا يوجد دليل على %s"
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.report_certificate
+msgid "Evidence register"
+msgstr "سجل الأدلة"
+
+#. module: miqdar_core
+#: model:ir.actions.act_window,name:miqdar_core.action_evidence_todo
+#: model:ir.ui.menu,name:miqdar_core.menu_todo_evidence
+msgid "Evidence to validate"
+msgstr "أدلة للتحقق"
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.certificate_form
+msgid "Evidenced"
+msgstr "المُثبَت"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_variation_decision__expected_revision
+msgid "Expected Revision"
+msgstr "المراجعة المتوقعة"
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/certificate.py:0
+msgid "Explain what must change."
+msgstr "اشرح ما يجب تعديله."
+
+#. module: miqdar_core
+#. odoo-javascript
+#: code:addons/miqdar_core/static/src/trace/trace.xml:0
+msgid "Figure"
+msgstr "الرقم"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_evidence__content
+#: model_terms:ir.ui.view,arch_db:miqdar_core.report_certificate
+msgid "File"
+msgstr "الملف"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_boq_import__sha256
+msgid "File digest"
+msgstr "بصمة الملف"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_boq_import__filename
+msgid "Filename"
+msgstr "اسم الملف"
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/certificate.py:0
+#: model:ir.model.constraint,message:miqdar_core.constraint_miqdar_certificate_one_open
+msgid "Finish the open certificate of this contract first."
+msgstr "أنهِ الشهادة المفتوحة لهذا العقد أولًا."
+
+#. module: miqdar_core
+#: model:ir.model.fields,help:miqdar_core.field_miqdar_contract__demo_date
+msgid "Fixed business date for a reproducible demonstration. Leave empty in normal use."
+msgstr "تاريخ عمل ثابت لعرض قابل للتكرار. اتركه فارغًا في الاستخدام العادي."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/contract.py:0
+msgid "Foreign currency contracts are not supported."
+msgstr "العقود بعملة أجنبية غير مدعومة."
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.contract_form
+msgid "Freeze and activate"
+msgstr "تجميد وتفعيل"
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.contract_form
+msgid "From"
+msgstr "من"
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/variation.py:0
+msgid "Give a reason for the rejection."
+msgstr "اذكر سبب الرفض."
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.contract_form
+msgid "History"
+msgstr "السجل"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_boq_import_row__import_id
+msgid "Import"
+msgstr "الاستيراد"
+
+#. module: miqdar_core
+#: model_terms:ir.actions.act_window,help:miqdar_core.action_boq_import
+msgid "Import a bill of quantities"
+msgstr "استورد جدول كميات"
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/boq_import.py:0
+msgid "Import the BOQ while the order is still a quotation."
+msgstr "استورد جدول الكميات وأمر البيع ما زال عرض سعر."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/contract.py:0
+msgid "Import the bill of quantities first."
+msgstr "استورد جدول الكميات أولًا."
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_boq_import_row__after
+msgid "In the file"
+msgstr "في الملف"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_unit__indivisible
+msgid "Indivisible"
+msgstr "غير قابل للتجزئة"
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.measurement_form
+msgid "Inspection evidence"
+msgstr "دليل الفحص"
+
+#. module: miqdar_core
+#: model:ir.model.fields.selection,name:miqdar_core.selection__miqdar_certificate_line__reason_code__evidence
+msgid "Inspection evidence missing"
+msgstr "دليل الفحص غير موجود"
+
+#. module: miqdar_core
+#: model:ir.model.fields.selection,name:miqdar_core.selection__miqdar_evidence__visibility__internal
+msgid "Internal only"
+msgstr "داخلي فقط"
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.certificate_list
+msgid "Invoice"
+msgstr "الفاتورة"
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/certificate_trace.py:0
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate__amount_invoice
+#: model_terms:ir.ui.view,arch_db:miqdar_core.report_certificate
+msgid "Invoice total"
+msgstr "إجمالي الفاتورة"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate__issue_date
+msgid "Issue Date"
+msgstr "تاريخ الإصدار"
+
+#. module: miqdar_core
+#. odoo-javascript
+#: code:addons/miqdar_core/static/src/trace/trace.xml:0
+msgid "Issued"
+msgstr "صادرة"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate__issued_pdf_ar_sha256
+msgid "Issued Pdf Ar Sha256"
+msgstr "بصمة المستند العربي"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate__issued_pdf_en_sha256
+msgid "Issued Pdf En Sha256"
+msgstr "بصمة المستند الإنجليزي"
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.certificate_form
+msgid "Issued document"
+msgstr "المستند الصادر"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate__issued_pdf_ar
+msgid "Issued document, Arabic"
+msgstr "المستند الصادر بالعربية"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate__issued_pdf_en
+msgid "Issued document, English"
+msgstr "المستند الصادر بالإنجليزية"
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.report_certificate
+msgid "Issued:"
+msgstr "تاريخ الإصدار:"
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.report_certificate
+msgid "Item"
+msgstr "البند"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_event__justification
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_variation_decision__note
+msgid "Justification"
+msgstr "المبرر"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate_line__key
+msgid "Key"
+msgstr "الرمز"
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.report_certificate
+msgid "Less advance recovered"
+msgstr "يُخصم المسترد من الدفعة المقدمة"
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.report_certificate
+msgid "Less deferred work"
+msgstr "يُخصم العمل المؤجل"
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.report_certificate
+msgid "Less pending variation"
+msgstr "يُخصم أمر التغيير المعلّق"
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.measurement_form
+msgid "Level 1, east wing"
+msgstr "المستوى 1، الجناح الشرقي"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate__line_ids
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_variation__line_ids
+msgid "Line"
+msgstr "البند"
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.certificate_form
+msgid "Lines"
+msgstr "البنود"
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/contract.py:0
+msgid "Link the sales order to the contract project."
+msgstr "اربط أمر البيع بمشروع العقد."
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_boq_import__live_digest
+msgid "Live Digest"
+msgstr "بصمة الوضع الحالي"
+
+#. module: miqdar_core
+#. odoo-javascript
+#: code:addons/miqdar_core/static/src/trace/trace.xml:0
+msgid "Loading the figures…"
+msgstr "جارٍ تحميل الأرقام…"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_measurement__location
+msgid "Location"
+msgstr "الموقع"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_contract__lock_version
+msgid "Lock Version"
+msgstr "إصدار القفل"
+
+#. module: miqdar_core
+#: model:ir.model,name:miqdar_core.model_miqdar_contract
+#: model_terms:ir.ui.view,arch_db:miqdar_core.contract_form
+msgid "Measured contract"
+msgstr "عقد قياس"
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.contract_list
+msgid "Measured contracts"
+msgstr "عقود القياس"
+
+#. module: miqdar_core
+#: model:ir.model,name:miqdar_core.model_miqdar_unit
+msgid "Measured unit"
+msgstr "وحدة القياس"
+
+#. module: miqdar_core
+#: model:ir.actions.act_window,name:miqdar_core.action_unit
+#: model:ir.ui.menu,name:miqdar_core.menu_units
+#: model_terms:ir.ui.view,arch_db:miqdar_core.unit_list
+msgid "Measured units"
+msgstr "وحدات القياس"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate_line__measurement_ids
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_contract__measurement_ids
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_evidence__measurement_id
+msgid "Measurement"
+msgstr "القياس"
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/certificate_trace.py:0
+#, python-format
+msgid "Measurement by %s"
+msgstr "قياس %s"
+
+#. module: miqdar_core
+#: model:ir.ui.menu,name:miqdar_core.menu_measurements
+msgid "Measurements"
+msgstr "القياسات"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_boq_import_row__message
+msgid "Message"
+msgstr "الرسالة"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_evidence__mimetype
+msgid "Mimetype"
+msgstr "نوع الملف"
+
+#. module: miqdar_core
+#: model:ir.ui.menu,name:miqdar_core.menu_root
+#: model:res.groups.privilege,name:miqdar_core.privilege_miqdar
+msgid "Miqdar"
+msgstr "مِقدار"
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.measurement_search
+msgid "My measurements"
+msgstr "قياساتي"
+
+#. module: miqdar_core
+#: model:ir.ui.menu,name:miqdar_core.menu_todo
+msgid "My work"
+msgstr "عملي"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_boq_import__name
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate__name
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate_line__name
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_contract__name
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_evidence__name
+msgid "Name"
+msgstr "الاسم"
+
+#. module: miqdar_core
+#: model:ir.model.fields.selection,name:miqdar_core.selection__miqdar_boq_import__state__new
+#: model:ir.model.fields.selection,name:miqdar_core.selection__miqdar_boq_import_row__action__create
+msgid "New"
+msgstr "جديد"
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/measurement.py:0
+msgid "New measurement"
+msgstr "قياس جديد"
+
+#. module: miqdar_core
+#: model_terms:ir.actions.act_window,help:miqdar_core.action_certificate
+msgid "No certificate yet"
+msgstr "لا توجد شهادات بعد"
+
+#. module: miqdar_core
+#: model:ir.model.fields.selection,name:miqdar_core.selection__miqdar_boq_import_row__action__same
+msgid "No change"
+msgstr "بلا تغيير"
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/boq_import.py:0
+#, python-format
+msgid "No project task is named: %s"
+msgstr "لا توجد مهمة في المشروع باسم: %s"
+
+#. module: miqdar_core
+#. odoo-javascript
+#: code:addons/miqdar_core/static/src/trace/trace.xml:0
+msgid "Not reviewed yet. These figures follow the validated evidence and are a suggestion."
+msgstr "لم تُراجع بعد. هذه الأرقام مقترحة بناءً على الأدلة المتحقق منها."
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_measurement__note
+msgid "Note"
+msgstr "ملاحظة"
+
+#. module: miqdar_core
+#: model_terms:ir.actions.act_window,help:miqdar_core.action_certificate_to_certify
+msgid "Nothing to certify"
+msgstr "لا يوجد ما يحتاج إلى اعتماد"
+
+#. module: miqdar_core
+#: model_terms:ir.actions.act_window,help:miqdar_core.action_evidence_todo
+msgid "Nothing to validate"
+msgstr "لا يوجد ما يحتاج إلى تحقق"
+
+#. module: miqdar_core
+#. odoo-javascript
+#: code:addons/miqdar_core/static/src/trace/trace.xml:0
+msgid "Now"
+msgstr "الآن"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate_revision__number
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_variation__name
+msgid "Number"
+msgstr "الرقم"
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.report_certificate
+msgid "Of which retained, due later"
+msgstr "منها محتجز يستحق لاحقًا"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_boq_import_row__before
+msgid "On record"
+msgstr "المسجّل"
+
+#. module: miqdar_core
+#: model:ir.model.constraint,message:miqdar_core.constraint_miqdar_certificate_line_scope_unique
+msgid "One line per scope item."
+msgstr "صف واحد لكل بند."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/measurement.py:0
+#, python-format
+msgid "Only %s of the earlier deferral is still open."
+msgstr "المتبقي من التأجيل السابق هو %s فقط."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/certificate.py:0
+msgid "Only a certificate that is not with the client can be withdrawn."
+msgstr "لا تُسحب إلا شهادة ليست لدى العميل."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/contract.py:0
+msgid "Only a contract in preparation can be deleted."
+msgstr "لا يُحذف إلا عقد قيد الإعداد."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/variation.py:0
+msgid "Only a variation being priced on an active contract can be submitted."
+msgstr "لا يُرسل إلا أمر تغيير قيد التسعير على عقد نشط."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/evidence.py:0
+msgid "Only evidence of a submitted measurement can be validated."
+msgstr "لا يُتحقق إلا من أدلة قياس تم إرساله."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/measurement.py:0
+msgid "Only the assigned engineer who measured the work can submit it."
+msgstr "لا يرسل القياس إلا المهندس المعيّن الذي نفّذه."
+
+#. module: miqdar_core
+#: model_terms:ir.actions.act_window,help:miqdar_core.action_certificate
+msgid "Open an active contract and prepare the next certificate."
+msgstr "افتح عقدًا نشطًا وجهّز الشهادة التالية."
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.report_certificate
+msgid "Order:"
+msgstr "أمر البيع:"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_measurement__origin_line_id
+msgid "Origin Line"
+msgstr "البند الأصلي"
+
+#. module: miqdar_core
+#: model:ir.model.fields.selection,name:miqdar_core.selection__miqdar_certificate_line__reason_code__other
+msgid "Other"
+msgstr "سبب آخر"
+
+#. module: miqdar_core
+#: model:ir.model.fields.selection,name:miqdar_core.selection__miqdar_certificate_line__reason_code__scope
+msgid "Outside the approved scope"
+msgstr "خارج النطاق المعتمد"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate_revision__payload
+msgid "Payload"
+msgstr "المحتوى"
+
+#. module: miqdar_core
+#: model:ir.model.fields.selection,name:miqdar_core.selection__miqdar_scope_line__status__pending
+msgid "Pending approval"
+msgstr "بانتظار الاعتماد"
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/certificate_trace.py:0
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate__amount_pending
+#: model:ir.model.fields.selection,name:miqdar_core.selection__miqdar_certificate_line__status__pending
+msgid "Pending variation"
+msgstr "أمر تغيير معلّق"
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.report_certificate
+msgid "Pending variation, excluded."
+msgstr "أمر تغيير معلّق، مستبعد."
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.contract_form
+msgid "People"
+msgstr "الأشخاص"
+
+#. module: miqdar_core
+#. odoo-javascript
+#: code:addons/miqdar_core/static/src/trace/trace.xml:0
+#: model_terms:ir.ui.view,arch_db:miqdar_core.certificate_form
+msgid "Period"
+msgstr "الفترة"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate__period_end
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_prepare__period_end
+msgid "Period End"
+msgstr "نهاية الفترة"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate__period_start
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_prepare__period_start
+msgid "Period Start"
+msgstr "بداية الفترة"
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.report_certificate
+msgid "Period:"
+msgstr "الفترة:"
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.contract_form
+msgid "Position"
+msgstr "الموقف"
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.prepare_form
+msgid "Prepare"
+msgstr "إعداد"
+
+#. module: miqdar_core
+#: model:ir.actions.act_window,name:miqdar_core.action_prepare
+#: model:ir.model,name:miqdar_core.model_miqdar_prepare
+#: model_terms:ir.ui.view,arch_db:miqdar_core.prepare_form
+msgid "Prepare a certificate"
+msgstr "إعداد شهادة"
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.contract_form
+msgid "Prepare certificate"
+msgstr "إعداد شهادة"
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/contract.py:0
+msgid "Prepare the first certificate, then trace it here."
+msgstr "أعد الشهادة الأولى ثم تتبعها هنا."
+
+#. module: miqdar_core
+#: model:ir.model.fields.selection,name:miqdar_core.selection__miqdar_contract__state__draft
+msgid "Preparing"
+msgstr "قيد الإعداد"
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.boq_import_form
+msgid "Preview again"
+msgstr "معاينة من جديد"
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.boq_import_form
+msgid "Preview changes"
+msgstr "معاينة التغييرات"
+
+#. module: miqdar_core
+#: model:ir.model.fields.selection,name:miqdar_core.selection__miqdar_boq_import__state__previewed
+msgid "Previewed"
+msgstr "تمت المعاينة"
+
+#. module: miqdar_core
+#: model_terms:ir.actions.act_window,help:miqdar_core.action_variation
+msgid "Price a change"
+msgstr "سعّر تغييرًا"
+
+#. module: miqdar_core
+#: model:ir.model.fields.selection,name:miqdar_core.selection__miqdar_variation__state__draft
+msgid "Pricing"
+msgstr "قيد التسعير"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_unit__product_id
+msgid "Product"
+msgstr "المنتج"
+
+#. module: miqdar_core
+#: model:ir.actions.report,name:miqdar_core.report_certificate_action
+#: model:ir.model,name:miqdar_core.model_miqdar_certificate
+#: model_terms:ir.ui.view,arch_db:miqdar_core.certificate_form
+#: model_terms:ir.ui.view,arch_db:miqdar_core.report_certificate
+msgid "Progress certificate"
+msgstr "شهادة إنجاز"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_contract__project_id
+msgid "Project"
+msgstr "المشروع"
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.report_certificate
+msgid "Quantities"
+msgstr "الكميات"
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/boq_import.py:0
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_scope_line__quantity
+msgid "Quantity"
+msgstr "الكمية"
+
+#. module: miqdar_core
+#: model:ir.model.constraint,message:miqdar_core.constraint_miqdar_scope_line_positive
+msgid "Quantity and rate must be positive."
+msgstr "يجب أن تكون الكمية والسعر أكبر من صفر."
+
+#. module: miqdar_core
+#: model:ir.model.fields.selection,name:miqdar_core.selection__miqdar_certificate_line__reason_code__measure
+msgid "Quantity measured differently"
+msgstr "اختلاف في قياس الكمية"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_contract__surveyor_id
+#: model:res.groups,name:miqdar_core.group_surveyor
+msgid "Quantity surveyor"
+msgstr "مسّاح الكميات"
+
+#. module: miqdar_core
+#: model:ir.model.fields,help:miqdar_core.field_miqdar_evidence__covered_qty
+msgid "Quantity that this inspection confirms."
+msgstr "الكمية التي يؤكدها هذا الفحص."
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_measurement__quantity
+msgid "Quantity this period"
+msgstr "كمية هذه الفترة"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate_line__price_unit
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_scope_line__price_unit
+#: model_terms:ir.ui.view,arch_db:miqdar_core.report_certificate
+msgid "Rate"
+msgstr "السعر"
+
+#. module: miqdar_core
+#. odoo-javascript
+#: code:addons/miqdar_core/static/src/trace/trace.xml:0
+msgid "Read from the journal items today. It changes with receipts, the certificate does not."
+msgstr "من قيود اليومية اليوم. تتغير مع المقبوضات، أما الشهادة فلا تتغير."
+
+#. module: miqdar_core
+#: model:res.groups,name:miqdar_core.group_viewer
+msgid "Read-only manager"
+msgstr "مدير للاطلاع فقط"
+
+#. module: miqdar_core
+#: model:res.groups,comment:miqdar_core.group_viewer
+msgid "Reads contracts and certificates of the allowed companies. Changes nothing."
+msgstr "يطّلع على عقود وشهادات الشركات المسموح بها ولا يغيّر شيئًا."
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate_line__reason
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_variation__reason
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_variation_decision__reason
+msgid "Reason"
+msgstr "السبب"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate_line__reason_code
+msgid "Reason Code"
+msgstr "رمز السبب"
+
+#. module: miqdar_core
+#. odoo-javascript
+#: code:addons/miqdar_core/static/src/trace/trace.xml:0
+msgid "Reason:"
+msgstr "السبب:"
+
+#. module: miqdar_core
+#. odoo-javascript
+#: code:addons/miqdar_core/static/src/trace/trace.xml:0
+msgid "Recalculate"
+msgstr "إعادة الحساب"
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.measurement_form
+msgid "Record"
+msgstr "السجل المرتبط"
+
+#. module: miqdar_core
+#: model:ir.ui.menu,name:miqdar_core.menu_todo_site
+msgid "Record site work"
+msgstr "تسجيل أعمال الموقع"
+
+#. module: miqdar_core
+#: model_terms:ir.actions.act_window,help:miqdar_core.action_measurement
+msgid "Record today's work"
+msgstr "سجّل عمل اليوم"
+
+#. module: miqdar_core
+#: model:res.groups,comment:miqdar_core.group_engineer
+msgid "Records measurements on assigned contracts only."
+msgstr "يسجّل القياسات على العقود المعيّن عليها فقط."
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.evidence_form
+#: model_terms:ir.ui.view,arch_db:miqdar_core.measurement_form
+#: model_terms:ir.ui.view,arch_db:miqdar_core.variation_decision_form
+msgid "Reject"
+msgstr "رفض"
+
+#. module: miqdar_core
+#: model:ir.model.fields.selection,name:miqdar_core.selection__miqdar_evidence__state__rejected
+#: model:ir.model.fields.selection,name:miqdar_core.selection__miqdar_scope_line__status__rejected
+#: model:ir.model.fields.selection,name:miqdar_core.selection__miqdar_variation__state__rejected
+msgid "Rejected"
+msgstr "مرفوض"
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.contract_form
+msgid "Remaining"
+msgstr "المتبقي"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_scope_line__remaining_qty
+msgid "Remaining Qty"
+msgstr "الكمية المتبقية"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_contract__remaining_scope
+msgid "Remaining Scope"
+msgstr "نطاق العمل المتبقي"
+
+#. module: miqdar_core
+#: model:ir.model.fields.selection,name:miqdar_core.selection__miqdar_measurement__state__superseded
+msgid "Replaced"
+msgstr "مستبدل"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate_line__qty_requested
+#: model_terms:ir.ui.view,arch_db:miqdar_core.report_certificate
+msgid "Requested"
+msgstr "المطلوب"
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/certificate_trace.py:0
+msgid "Requested on approved scope, but not accepted yet. It can be sent again."
+msgstr "مطلوب ضمن النطاق المعتمد لكنه لم يُقبل بعد. يمكن إرساله من جديد."
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_contract__require_evidence
+msgid "Require Evidence"
+msgstr "الدليل إلزامي"
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.variation_decision_form
+msgid "Required for a rejection"
+msgstr "مطلوب عند الرفض"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_event__res_id
+msgid "Res"
+msgstr "رقم السجل"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_event__res_model
+msgid "Res Model"
+msgstr "نوع السجل"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate_line__resubmission_ids
+msgid "Resubmission"
+msgstr "إعادة التقديم"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_contract__retention_days
+msgid "Retained installment due after (days)"
+msgstr "يستحق المحتجز بعد (أيام)"
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/certificate_trace.py:0
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate__amount_retention
+msgid "Retained, due later"
+msgstr "المحتجز، يستحق لاحقًا"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_contract__retention_bp
+msgid "Retention (basis points)"
+msgstr "الاحتجاز (نقاط أساس)"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_contract__retention_cap
+msgid "Retention Cap"
+msgstr "الحد الأقصى للاحتجاز"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate__retention_due_date
+msgid "Retention Due Date"
+msgstr "تاريخ استحقاق المحتجز"
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.report_certificate
+msgid "Retention due:"
+msgstr "استحقاق المحتجز:"
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.certificate_form
+msgid "Review"
+msgstr "المراجعة"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate__review_note
+msgid "Review Note"
+msgstr "ملاحظة المراجعة"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate__reviewed_at
+msgid "Reviewed At"
+msgstr "وقت المراجعة"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate__reviewed_by_id
+#: model_terms:ir.ui.view,arch_db:miqdar_core.report_certificate
+msgid "Reviewed by"
+msgstr "راجعها"
+
+#. module: miqdar_core
+#: model:ir.model.fields.selection,name:miqdar_core.selection__miqdar_certificate__state__accepted
+msgid "Reviewed, to certify"
+msgstr "روجعت، بانتظار الاعتماد"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate__revision
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_measurement__revision
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_variation__revision
+msgid "Revision"
+msgstr "المراجعة"
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/measurement.py:0
+#, python-format
+msgid "Revision %s is already on record."
+msgstr "المراجعة %s مسجّلة من قبل."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/contract.py:0
+msgid "Revoke this representative and assign another one."
+msgstr "ألغِ تعيين هذا الممثل وعيّن غيره."
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_boq_import__row_ids
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_boq_import_row__number
+msgid "Row"
+msgstr "الصف"
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.report_certificate
+msgid "SHA-256"
+msgstr "بصمة SHA-256"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_scope_line__sale_line_id
+msgid "Sale Line"
+msgstr "بند أمر البيع"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_contract__sale_order_id
+msgid "Sale Order"
+msgstr "أمر البيع"
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.contract_form
+msgid "Sales order"
+msgstr "أمر البيع"
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/boq_import.py:0
+msgid "Save the file as UTF-8 CSV."
+msgstr "احفظ الملف بصيغة CSV وترميز UTF-8."
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.contract_form
+msgid "Scope"
+msgstr "نطاق العمل"
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/certificate_trace.py:0
+#, python-format
+msgid "Scope %(key)s, BOQ version %(version)s"
+msgstr "البند %(key)s، إصدار جدول الكميات %(version)s"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate_line__scope_line_id
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_contract__scope_line_ids
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_measurement__scope_line_id
+msgid "Scope Line"
+msgstr "بند نطاق العمل"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate_line__scope_qty
+msgid "Scope Qty"
+msgstr "كمية النطاق"
+
+#. module: miqdar_core
+#: model:ir.model,name:miqdar_core.model_miqdar_scope_line
+#: model_terms:ir.ui.view,arch_db:miqdar_core.scope_form
+msgid "Scope line"
+msgstr "بند نطاق العمل"
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/measurement.py:0
+msgid "Send at most 5 evidence files."
+msgstr "أرسل 5 ملفات أدلة على الأكثر."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/measurement.py:0
+#, python-format
+msgid "Send between 1 and %s measurements."
+msgstr "أرسل من قياس واحد إلى %s قياسًا."
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.certificate_form
+msgid "Send to the client"
+msgstr "إرسال إلى العميل"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate__sequence
+msgid "Sequence"
+msgstr "التسلسل"
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/contract.py:0
+#, python-format
+msgid "Set the decimal accuracy of Product Unit to %s, or Odoo rounds the measured quantities."
+msgstr "اضبط الدقة العشرية لوحدة المنتج (Product Unit) على %s خانات، وإلا سيقرّب أودو الكميات المقاسة."
+
+#. module: miqdar_core
+#: model:res.groups,comment:miqdar_core.group_controller
+msgid "Sets the contract up, decides on variations and certifies reviewed revisions."
+msgstr "يجهّز العقد ويقرر أوامر التغيير ويعتمد المراجعات التي راجعها العميل."
+
+#. module: miqdar_core
+#. odoo-javascript
+#: code:addons/miqdar_core/static/src/trace/trace.xml:0
+msgid "Settlement"
+msgstr "التسوية"
+
+#. module: miqdar_core
+#. odoo-javascript
+#: code:addons/miqdar_core/static/src/trace/trace.xml:0
+msgid "Settlement on"
+msgstr "التسوية بتاريخ"
+
+#. module: miqdar_core
+#: model:ir.ui.menu,name:miqdar_core.menu_setup
+msgid "Setup"
+msgstr "الإعداد"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_evidence__sha256
+msgid "Sha256"
+msgstr "بصمة SHA-256"
+
+#. module: miqdar_core
+#: model:res.groups,name:miqdar_core.group_engineer
+msgid "Site engineer"
+msgstr "مهندس الموقع"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_contract__engineer_ids
+msgid "Site engineers"
+msgstr "مهندسو الموقع"
+
+#. module: miqdar_core
+#: model:ir.model,name:miqdar_core.model_miqdar_measurement
+#: model_terms:ir.ui.view,arch_db:miqdar_core.measurement_form
+msgid "Site measurement"
+msgstr "قياس الموقع"
+
+#. module: miqdar_core
+#: model:ir.actions.act_window,name:miqdar_core.action_measurement
+#: model_terms:ir.ui.view,arch_db:miqdar_core.measurement_list
+#: model_terms:ir.ui.view,arch_db:miqdar_core.measurement_search
+msgid "Site measurements"
+msgstr "قياسات الموقع"
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/certificate_trace.py:0
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate__amount_requested
+#: model_terms:ir.ui.view,arch_db:miqdar_core.report_certificate
+msgid "Site request"
+msgstr "طلب الموقع"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_evidence__size
+msgid "Size"
+msgstr "الحجم"
+
+#. module: miqdar_core
+#. odoo-javascript
+#: code:addons/miqdar_core/static/src/trace/trace.xml:0
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate__snapshot
+msgid "Snapshot"
+msgstr "النسخة المجمّدة"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate__snapshot_sha256
+msgid "Snapshot digest"
+msgstr "بصمة النسخة المجمّدة"
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/contract.py:0
+msgid "Some order lines are not part of the measured scope."
+msgstr "بعض بنود أمر البيع ليست ضمن النطاق المقيس."
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_measurement__source_uuid
+msgid "Source ID"
+msgstr "معرّف المصدر"
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.certificate_form
+#: model_terms:ir.ui.view,arch_db:miqdar_core.variation_form
+msgid "Start a new revision"
+msgstr "بدء مراجعة جديدة"
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/variation.py:0
+msgid "Start a new revision before you change a submitted variation."
+msgstr "ابدأ مراجعة جديدة قبل تعديل أمر تغيير تم إرساله."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/certificate.py:0
+msgid "Start a new revision to collect measurements again."
+msgstr "ابدأ مراجعة جديدة لجمع القياسات من جديد."
+
+#. module: miqdar_core
+#: model_terms:ir.actions.act_window,help:miqdar_core.action_contract
+msgid "Start from a quotation and its project, then import the bill of quantities."
+msgstr "ابدأ من عرض سعر ومشروعه، ثم استورد جدول الكميات."
+
+#. module: miqdar_core
+#. odoo-javascript
+#: code:addons/miqdar_core/static/src/trace/trace.xml:0
+msgid "Start over"
+msgstr "البدء من جديد"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_boq_import__state
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate__state
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_contract__state
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_evidence__state
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_measurement__state
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_variation__state
+msgid "State"
+msgstr "الحالة"
+
+#. module: miqdar_core
+#: model:ir.model.fields,help:miqdar_core.field_miqdar_boq_import__live_digest
+msgid "State of the scope when the preview was made."
+msgstr "وضع النطاق وقت المعاينة."
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate_line__status
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_scope_line__status
+msgid "Status"
+msgstr "الحالة"
+
+#. module: miqdar_core
+#. odoo-javascript
+#: code:addons/miqdar_core/static/src/trace/trace.xml:0
+msgid "Steps from the request to the installment"
+msgstr "الخطوات من الطلب إلى القسط"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_measurement__remaining_qty
+msgid "Still in scope"
+msgstr "المتبقي في النطاق"
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.variation_form
+msgid "Submit for approval"
+msgstr "إرسال للاعتماد"
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.measurement_form
+msgid "Submit measurement"
+msgstr "إرسال القياس"
+
+#. module: miqdar_core
+#: model:ir.model.fields.selection,name:miqdar_core.selection__miqdar_measurement__state__submitted
+#: model_terms:ir.ui.view,arch_db:miqdar_core.measurement_search
+msgid "Submitted"
+msgstr "مُرسل"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate__submitted_at
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate_revision__submitted_at
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_measurement__submitted_at
+msgid "Submitted At"
+msgstr "وقت الإرسال"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate_revision__submitted_by_id
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_variation__submitted_by_id
+msgid "Submitted By"
+msgstr "المُرسل"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate__submitted_by_id
+#: model_terms:ir.ui.view,arch_db:miqdar_core.report_certificate
+msgid "Submitted by"
+msgstr "أرسلها"
+
+#. module: miqdar_core
+#: model:ir.model,name:miqdar_core.model_miqdar_certificate_revision
+msgid "Submitted certificate revision"
+msgstr "مراجعة شهادة مرسلة"
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.prepare_form
+msgid "Submitted measurements dated up to the end of the period are collected. Earlier work that arrived late is included."
+msgstr "تُجمع القياسات المرسلة حتى نهاية الفترة، وتشمل الأعمال الأقدم التي وصلت متأخرة."
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate__revision_ids
+msgid "Submitted revisions"
+msgstr "المراجعات المقدَّمة"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_measurement__supersedes_id
+msgid "Supersedes"
+msgstr "يحل محل"
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.report_certificate
+msgid "Synthetic demonstration data. Amounts exclude any tax."
+msgstr "بيانات عرض خيالية. المبالغ لا تشمل أي ضريبة."
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_measurement__task_id
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_scope_line__task_id
+msgid "Task"
+msgstr "المهمة"
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.contract_form
+msgid "Terms"
+msgstr "الشروط"
+
+#. module: miqdar_core
+#: model:ir.model.constraint,message:miqdar_core.constraint_miqdar_certificate_line_quantities
+msgid "The accepted quantity must stay within the request and the approved scope."
+msgstr "يجب أن تبقى الكمية المقبولة ضمن المطلوب وضمن النطاق المعتمد."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/boq_import.py:0
+#: code:addons/miqdar_core/models/scope_line.py:0
+msgid "The baseline is frozen. Use a variation to change the scope."
+msgstr "خط الأساس مجمّد. استخدم أمر تغيير لتعديل النطاق."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/evidence.py:0
+msgid "The certificate is under review. Revise it before you change evidence."
+msgstr "الشهادة قيد المراجعة. ابدأ مراجعة جديدة قبل تغيير الأدلة."
+
+#. module: miqdar_core
+#: model:ir.model.fields,help:miqdar_core.field_miqdar_measurement__origin_line_id
+msgid "The certificate line that deferred or excluded this work earlier."
+msgstr "بند الشهادة الذي أجّل هذا العمل أو استبعده من قبل."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/boq_import.py:0
+#, python-format
+msgid "The code is not valid: %s"
+msgstr "الرمز غير صحيح: %s"
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/boq_import.py:0
+#, python-format
+msgid "The code repeats row %s."
+msgstr "الرمز مكرر من الصف %s."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/certificate.py:0
+#: code:addons/miqdar_core/models/measurement.py:0
+msgid "The contract is not active."
+msgstr "العقد غير نشط."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/certificate_trace.py:0
+msgid "The customer invoice for this certificate."
+msgstr "فاتورة العميل لهذه الشهادة."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/tools.py:0
+msgid "The deductions exceed the certified value of this period. Review the terms."
+msgstr "الاستقطاعات تتجاوز القيمة المعتمدة لهذه الفترة. راجع الشروط."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/boq_import.py:0
+msgid "The description is empty."
+msgstr "الوصف فارغ."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/certificate.py:0
+msgid "The document is available once the certificate is issued."
+msgstr "يتوفر المستند بعد إصدار الشهادة."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/measurement.py:0
+msgid "The earlier decision belongs to another scope line."
+msgstr "القرار السابق يخص بندًا آخر."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/measurement.py:0
+msgid "The earlier revision is already under review."
+msgstr "المراجعة السابقة قيد المراجعة بالفعل."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/variation.py:0
+#, python-format
+msgid "The effective date must fall after %s, the end of the last certificate period."
+msgstr "يجب أن يقع تاريخ السريان بعد %s، وهو نهاية فترة آخر شهادة."
+
+#. module: miqdar_core
+#. odoo-javascript
+#: code:addons/miqdar_core/static/src/trace/trace.xml:0
+msgid "The figures did not load"
+msgstr "لم تُحمّل الأرقام"
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/boq_import.py:0
+#, python-format
+msgid "The file has more than %s rows."
+msgstr "في الملف أكثر من %s صف."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/boq_import.py:0
+msgid "The file has no rows."
+msgstr "لا توجد صفوف في الملف."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/boq_import.py:0
+msgid "The file is larger than 512 KB."
+msgstr "حجم الملف أكبر من 512 كيلوبايت."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/boq_import.py:0
+#, python-format
+msgid "The file is not valid CSV: %s"
+msgstr "الملف ليس CSV صحيحًا: %s"
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/boq_import.py:0
+#, python-format
+msgid "The first row must be exactly: %s"
+msgstr "يجب أن يكون الصف الأول بالضبط: %s"
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/tools.py:0
+#, python-format
+msgid "The issued certificates no longer agree with the contract terms (%(what)s: recorded %(recorded)s, expected %(expected)s). Review the terms, nothing was revalued."
+msgstr "لم تعد الشهادات الصادرة متفقة مع شروط العقد (%(what)s: المسجّل %(recorded)s والمتوقع %(expected)s). راجع الشروط، ولم يُعد تقييم أي شيء."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/measurement.py:0
+msgid "The measurement has missing or unknown fields."
+msgstr "في القياس حقول ناقصة أو غير معروفة."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/certificate_trace.py:0
+msgid "The part of the invoice that falls due first."
+msgstr "جزء الفاتورة الذي يستحق أولًا."
+
+#. module: miqdar_core
+#: model:ir.model.constraint,message:miqdar_core.constraint_miqdar_certificate_period
+msgid "The period ends before it starts."
+msgstr "تنتهي الفترة قبل بدايتها."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/certificate.py:0
+#, python-format
+msgid "The period is still open until %s."
+msgstr "الفترة مفتوحة حتى %s."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/certificate.py:0
+#, python-format
+msgid "The period must start after %s."
+msgstr "يجب أن تبدأ الفترة بعد %s."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/measurement.py:0
+#, python-format
+msgid "The period up to %s is certified. Date the new inspection in the open period."
+msgstr "اعتُمدت الفترة حتى %s. سجّل الفحص الجديد بتاريخ في الفترة المفتوحة."
+
+#. module: miqdar_core
+#. odoo-javascript
+#: code:addons/miqdar_core/static/src/trace/trace.js:0
+msgid "The preview failed. Try again."
+msgstr "فشلت المعاينة. حاول من جديد."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/certificate_trace.py:0
+msgid "The preview refers to an unknown line."
+msgstr "تشير المعاينة إلى بند غير معروف."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/certificate_trace.py:0
+msgid "The preview request is not valid."
+msgstr "طلب المعاينة غير صحيح."
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.contract_form
+msgid "The price list and the terms cannot change afterwards. Continue?"
+msgstr "لا يمكن تغيير قائمة الأسعار والشروط بعد ذلك. هل تتابع؟"
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/evidence.py:0
+msgid "The record was submitted. Start a new revision to change its evidence."
+msgstr "أُرسل السجل. ابدأ مراجعة جديدة لتغيير أدلته."
+
+#. module: miqdar_core
+#. odoo-javascript
+#: code:addons/miqdar_core/static/src/trace/trace.xml:0
+msgid "The records no longer match the issued snapshot. Stop and investigate."
+msgstr "لم تعد السجلات تطابق النسخة الصادرة. توقف وابحث عن السبب."
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.certificate_form
+msgid "The reviewed quantities become final. Continue?"
+msgstr "تصبح الكميات المراجعة نهائية. هل تتابع؟"
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/boq_import.py:0
+#, python-format
+msgid "The row has %s cells."
+msgstr "عدد خلايا الصف: %s."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/tools.py:0
+msgid "The same scope key appears twice."
+msgstr "رمز البند نفسه مكرر."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/boq_import.py:0
+msgid "The scope or the file changed since the preview. Preview it again."
+msgstr "تغيّر النطاق أو الملف بعد المعاينة. عاينه من جديد."
+
+#. module: miqdar_core
+#. odoo-javascript
+#: code:addons/miqdar_core/static/src/trace/trace.xml:0
+msgid "The site requested"
+msgstr "طلب الموقع"
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/certificate.py:0
+msgid "The snapshot does not match its digest."
+msgstr "النسخة المجمّدة لا تطابق بصمتها."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/measurement.py:0
+msgid "The source ID must be a lowercase UUID."
+msgstr "يجب أن يكون معرّف المصدر UUID بحروف صغيرة."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/contract.py:0
+msgid "The terms are frozen. Issued certificates are never revalued, agree a separate contract for new terms."
+msgstr "الشروط مجمّدة. لا يُعاد تقييم الشهادات الصادرة، ويلزم عقد منفصل للشروط الجديدة."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/tools.py:0
+#, python-format
+msgid "The valuation is inconsistent and was stopped (%s)."
+msgstr "التقييم غير متسق وأُوقف (%s)."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/tools.py:0
+#, python-format
+msgid "The value is too large (%s)."
+msgstr "القيمة أكبر من المسموح (%s)."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/certificate_trace.py:0
+msgid "The variation was not approved for this period, so its work is excluded."
+msgstr "لم يُعتمد أمر التغيير لهذه الفترة، لذلك استُبعد عمله."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/certificate.py:0
+msgid "The variation was not approved for this period."
+msgstr "لم يُعتمد أمر التغيير لهذه الفترة."
+
+#. module: miqdar_core
+#. odoo-javascript
+#: code:addons/miqdar_core/static/src/trace/trace.xml:0
+msgid "The whole request is due now"
+msgstr "الطلب كله مستحق الآن"
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/measurement.py:0
+msgid "The work date is in the future."
+msgstr "تاريخ العمل في المستقبل."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/measurement.py:0
+msgid "The work date is invalid."
+msgstr "تاريخ العمل غير صحيح."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/tools.py:0
+msgid "There is no scope line to value."
+msgstr "لا يوجد بند لتقييمه."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/certificate.py:0
+msgid "There is no submitted measurement in this period."
+msgstr "لا يوجد قياس مرسل في هذه الفترة."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/guarded_mixin.py:0
+#, python-format
+msgid "These values are set by the workflow only: %s"
+msgstr "هذه القيم يحددها مسار العمل فقط: %s"
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.variation_form
+msgid "This amount is not part of the approved scope yet."
+msgstr "هذا المبلغ ليس ضمن النطاق المعتمد بعد."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/certificate.py:0
+msgid "This certificate cannot be revised."
+msgstr "لا يمكن مراجعة هذه الشهادة من جديد."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/certificate.py:0
+msgid "This certificate is no longer waiting for your review."
+msgstr "لم تعد هذه الشهادة بانتظار مراجعتك."
+
+#. module: miqdar_core
+#: model:ir.model.constraint,message:miqdar_core.constraint_miqdar_certificate_sequence_unique
+msgid "This certificate number already exists."
+msgstr "رقم الشهادة موجود من قبل."
+
+#. module: miqdar_core
+#. odoo-javascript
+#: code:addons/miqdar_core/static/src/trace/trace.xml:0
+msgid "This certificate still shows the decision of its own period."
+msgstr "ما زالت هذه الشهادة تعرض قرار فترتها."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/certificate.py:0
+msgid "This certificate was already submitted."
+msgstr "أُرسلت هذه الشهادة من قبل."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/contract.py:0
+msgid "This contract is already active."
+msgstr "هذا العقد نشط بالفعل."
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.report_certificate
+msgid "This document shows the decision on its issue date. Later receipts appear in the settlement statement, not here."
+msgstr "يعرض هذا المستند القرار في تاريخ إصداره. تظهر المقبوضات اللاحقة في كشف التسوية وليس هنا."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/evidence.py:0
+msgid "This evidence was already validated."
+msgstr "تم التحقق من هذا الدليل من قبل."
+
+#. module: miqdar_core
+#. odoo-javascript
+#: code:addons/miqdar_core/static/src/trace/trace.xml:0
+msgid "This figure is the result of the steps above."
+msgstr "هذا الرقم هو نتيجة الخطوات السابقة."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/boq_import.py:0
+msgid "This file was already applied."
+msgstr "طُبّق هذا الملف من قبل."
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.boq_import_form
+msgid "This is a preview. Nothing on the contract or the order has changed."
+msgstr "هذه معاينة. لم يتغير شيء في العقد أو أمر البيع."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/certificate.py:0
+msgid "This is not the revision the client accepted. Reload the certificate."
+msgstr "ليست هذه المراجعة التي قبلها العميل. أعد تحميل الشهادة."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/measurement.py:0
+msgid "This measurement is already under review."
+msgstr "هذا القياس قيد المراجعة بالفعل."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/measurement.py:0
+msgid "This measurement was already decided or replaced."
+msgstr "تقرر هذا القياس أو استُبدل من قبل."
+
+#. module: miqdar_core
+#: model:ir.model.constraint,message:miqdar_core.constraint_miqdar_measurement_source_unique
+msgid "This measurement was already received."
+msgstr "استُلم هذا القياس من قبل."
+
+#. module: miqdar_core
+#: model:ir.model.constraint,message:miqdar_core.constraint_miqdar_contract_order_unique
+msgid "This order already has a measured contract."
+msgstr "لأمر البيع هذا عقد قياس بالفعل."
+
+#. module: miqdar_core
+#. odoo-javascript
+#: code:addons/miqdar_core/static/src/trace/trace.xml:0
+msgid "This period and the one before"
+msgstr "هذه الفترة والسابقة"
+
+#. module: miqdar_core
+#: model:ir.model.constraint,message:miqdar_core.constraint_miqdar_assignment_user_unique
+msgid "This representative is already assigned."
+msgstr "هذا الممثل معيّن بالفعل."
+
+#. module: miqdar_core
+#: model:ir.model.constraint,message:miqdar_core.constraint_miqdar_certificate_revision_number_unique
+msgid "This revision already exists."
+msgstr "هذه المراجعة موجودة من قبل."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/measurement.py:0
+msgid "This revision was already received with different content."
+msgstr "استُلمت هذه المراجعة من قبل بمحتوى مختلف."
+
+#. module: miqdar_core
+#: model:ir.model.constraint,message:miqdar_core.constraint_miqdar_scope_line_key_unique
+msgid "This scope key already exists in the contract."
+msgstr "رمز البند موجود في العقد من قبل."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/measurement.py:0
+msgid "This scope line was rejected."
+msgstr "رُفض هذا البند."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/measurement.py:0
+msgid "This source ID is already used for other work."
+msgstr "معرّف المصدر مستخدم لعمل آخر."
+
+#. module: miqdar_core
+#: model:ir.model.constraint,message:miqdar_core.constraint_miqdar_unit_code_unique
+msgid "This unit code already exists."
+msgstr "رمز الوحدة موجود من قبل."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/boq_import.py:0
+#, python-format
+msgid "This unit is counted in whole items: %s"
+msgstr "تُعد هذه الوحدة بأعداد كاملة: %s"
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/variation.py:0
+msgid "This variation changed since you opened it. Reload and review it again."
+msgstr "تغيّر أمر التغيير منذ فتحته. أعد تحميله وراجعه من جديد."
+
+#. module: miqdar_core
+#: model:ir.model.constraint,message:miqdar_core.constraint_miqdar_variation_name_unique
+msgid "This variation number already exists."
+msgstr "رقم أمر التغيير موجود من قبل."
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_contract__timezone
+msgid "Timezone"
+msgstr "المنطقة الزمنية"
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.certificate_search
+msgid "To certify"
+msgstr "للاعتماد"
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.certificate_search
+msgid "To send"
+msgstr "للإرسال"
+
+#. module: miqdar_core
+#: model:ir.model.fields.selection,name:miqdar_core.selection__miqdar_evidence__state__new
+msgid "To validate"
+msgstr "للتحقق"
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/tools.py:0
+#, python-format
+msgid "Too many decimal places (%s)."
+msgstr "عدد المنازل العشرية أكبر من المسموح (%s)."
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.certificate_form
+#: model_terms:ir.ui.view,arch_db:miqdar_core.contract_form
+msgid "Total"
+msgstr "الإجمالي"
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.certificate_form
+#: model_terms:ir.ui.view,arch_db:miqdar_core.contract_form
+msgid "Trace the figures"
+msgstr "تتبع الأرقام"
+
+#. module: miqdar_core
+#. odoo-javascript
+#: code:addons/miqdar_core/static/src/trace/trace.xml:0
+msgid "Try again"
+msgstr "إعادة المحاولة"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_certificate_line__unit_code
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_measurement__unit_code
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_scope_line__unit_id
+#: model_terms:ir.ui.view,arch_db:miqdar_core.report_certificate
+msgid "Unit"
+msgstr "الوحدة"
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/boq_import.py:0
+msgid "Unit price"
+msgstr "سعر الوحدة"
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/measurement.py:0
+#, python-format
+msgid "Unknown scope code: %s"
+msgstr "رمز بند غير معروف: %s"
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/contract.py:0
+#, python-format
+msgid "Unknown time zone: %s"
+msgstr "منطقة زمنية غير معروفة: %s"
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/boq_import.py:0
+#, python-format
+msgid "Unknown unit: %s"
+msgstr "وحدة غير معروفة: %s"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_unit__uom_id
+msgid "Uom"
+msgstr "وحدة القياس في أودو"
+
+#. module: miqdar_core
+#: model_terms:ir.actions.act_window,help:miqdar_core.action_boq_import
+msgid "Upload the CSV file and check the preview. Nothing changes until you apply it."
+msgstr "ارفع ملف CSV وراجع المعاينة. لا يتغير شيء قبل التطبيق."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/evidence.py:0
+msgid "Use a PNG, JPEG or PDF file of at most 2 MB."
+msgstr "استخدم ملف PNG أو JPEG أو PDF لا يتجاوز 2 ميجابايت."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/scope_line.py:0
+msgid "Use the BOQ import to change the baseline."
+msgstr "استخدم استيراد جدول الكميات لتغيير خط الأساس."
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_assignment__user_id
+msgid "User"
+msgstr "المستخدم"
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.variation_form
+msgid "V01"
+msgstr "V01"
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.evidence_form
+#: model_terms:ir.ui.view,arch_db:miqdar_core.measurement_form
+msgid "Validate"
+msgstr "تحقق"
+
+#. module: miqdar_core
+#: model:ir.model.fields.selection,name:miqdar_core.selection__miqdar_evidence__state__valid
+msgid "Validated"
+msgstr "تم التحقق"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_evidence__validated_at
+msgid "Validated At"
+msgstr "وقت التحقق"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_evidence__validated_by_id
+msgid "Validated By"
+msgstr "تحقق منه"
+
+#. module: miqdar_core
+#: model:res.groups,comment:miqdar_core.group_surveyor
+msgid "Validates evidence, prices variations and submits certificates."
+msgstr "يتحقق من الأدلة ويسعّر أوامر التغيير ويرسل الشهادات."
+
+#. module: miqdar_core
+#: model:ir.model,name:miqdar_core.model_miqdar_variation
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_contract__variation_ids
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_evidence__variation_id
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_scope_line__variation_id
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_variation_decision__variation_id
+#: model_terms:ir.ui.view,arch_db:miqdar_core.variation_form
+msgid "Variation"
+msgstr "أمر تغيير"
+
+#. module: miqdar_core
+#: model:ir.actions.act_window,name:miqdar_core.action_variation
+#: model:ir.ui.menu,name:miqdar_core.menu_variations
+#: model_terms:ir.ui.view,arch_db:miqdar_core.variation_list
+msgid "Variations"
+msgstr "أوامر التغيير"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_event__version
+msgid "Version"
+msgstr "الإصدار"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_evidence__visibility
+msgid "Visibility"
+msgstr "الظهور"
+
+#. module: miqdar_core
+#: model:ir.model.fields.selection,name:miqdar_core.selection__miqdar_evidence__visibility__client
+msgid "Visible to the client"
+msgstr "ظاهر للعميل"
+
+#. module: miqdar_core
+#: model:ir.model.fields.selection,name:miqdar_core.selection__miqdar_variation__state__submitted
+msgid "Waiting for approval"
+msgstr "بانتظار الاعتماد"
+
+#. module: miqdar_core
+#. odoo-javascript
+#: code:addons/miqdar_core/static/src/trace/trace.xml:0
+msgid "What happened later"
+msgstr "ما حدث لاحقًا"
+
+#. module: miqdar_core
+#. odoo-javascript
+#: code:addons/miqdar_core/static/src/trace/trace.xml:0
+msgid "What if"
+msgstr "ماذا لو"
+
+#. module: miqdar_core
+#. odoo-javascript
+#: code:addons/miqdar_core/static/src/trace/trace.xml:0
+msgid "What if the decision were different?"
+msgstr "ماذا لو كان القرار مختلفًا؟"
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/certificate_trace.py:0
+msgid "What the client accepted and the controller certified."
+msgstr "ما قبله العميل واعتمده المراقب التجاري."
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.measurement_form
+msgid "What was done"
+msgstr "العمل المنفّذ"
+
+#. module: miqdar_core
+#. odoo-javascript
+#: code:addons/miqdar_core/static/src/trace/trace.xml:0
+msgid "Where did the"
+msgstr "أين ذهبت"
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.measurement_form
+msgid "Where it stands"
+msgstr "الموقف الحالي"
+
+#. module: miqdar_core
+#: model:ir.model.fields.selection,name:miqdar_core.selection__miqdar_certificate__state__submitted
+msgid "With the client"
+msgstr "لدى العميل"
+
+#. module: miqdar_core
+#: model_terms:ir.ui.view,arch_db:miqdar_core.certificate_form
+msgid "Withdraw"
+msgstr "سحب"
+
+#. module: miqdar_core
+#: model:ir.model.fields.selection,name:miqdar_core.selection__miqdar_certificate__state__withdrawn
+msgid "Withdrawn"
+msgstr "مسحوبة"
+
+#. module: miqdar_core
+#: model:ir.model.fields,field_description:miqdar_core.field_miqdar_measurement__work_date
+msgid "Work Date"
+msgstr "تاريخ العمل"
+
+#. module: miqdar_core
+#: model:ir.model.fields,help:miqdar_core.field_miqdar_scope_line__effective_from
+msgid "Work dated earlier than this is not eligible."
+msgstr "العمل المؤرخ قبل هذا التاريخ غير مؤهل."
+
+#. module: miqdar_core
+#: model:ir.model.fields.selection,name:miqdar_core.selection__miqdar_certificate_line__reason_code__quality
+msgid "Work needs correction"
+msgstr "العمل يحتاج إلى إصلاح"
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/certificate_trace.py:0
+msgid "Work the site team reported for this period only."
+msgstr "العمل الذي سجّله فريق الموقع لهذه الفترة فقط."
+
+#. module: miqdar_core
+#: model:ir.model,name:miqdar_core.model_miqdar_guarded_mixin
+msgid "Workflow guarded fields"
+msgstr "حقول يحميها مسار العمل"
+
+#. module: miqdar_core
+#: model_terms:ir.actions.act_window,help:miqdar_core.action_variation
+msgid "Write down the instruction, the date and the new lines, then ask for approval."
+msgstr "اكتب التعليمات والتاريخ والبنود الجديدة، ثم اطلب الاعتماد."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/certificate.py:0
+msgid "You already took part in this certificate, so another person must certify it."
+msgstr "شاركت في هذه الشهادة من قبل، لذلك يجب أن يعتمدها شخص آخر."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/certificate.py:0
+#: code:addons/miqdar_core/models/measurement.py:0
+msgid "You are not assigned to this contract."
+msgstr "لست معيّنًا على هذا العقد."
+
+#. module: miqdar_core
+#. odoo-javascript
+#: code:addons/miqdar_core/static/src/trace/trace.xml:0
+msgid "You cannot open this certificate"
+msgstr "لا يمكنك فتح هذه الشهادة"
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/certificate.py:0
+msgid "You measured this work, so another person must submit the certificate."
+msgstr "أنت من قاس هذا العمل، لذلك يجب أن يرسل الشهادة شخص آخر."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/variation.py:0
+msgid "You priced this variation, so another person must decide."
+msgstr "أنت من سعّر أمر التغيير، لذلك يجب أن يقرره شخص آخر."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/evidence.py:0
+msgid "You supplied this evidence, so another person must validate it."
+msgstr "أنت من قدّم هذا الدليل، لذلك يجب أن يتحقق منه شخص آخر."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/certificate.py:0
+msgid "You took part in this request, so another person must review it."
+msgstr "شاركت في هذا الطلب، لذلك يجب أن يراجعه شخص آخر."
+
+#. module: miqdar_core
+#. odoo-python
+#: code:addons/miqdar_core/models/guarded_mixin.py:0
+#: code:addons/miqdar_core/models/measurement.py:0
+msgid "Your role does not allow this step."
+msgstr "دورك لا يسمح بهذه الخطوة."
+
+#. module: miqdar_core
+#. odoo-javascript
+#: code:addons/miqdar_core/static/src/trace/trace.xml:0
+msgid "certified later in"
+msgstr "اعتُمد لاحقًا في"
+
+#. module: miqdar_core
+#. odoo-javascript
+#: code:addons/miqdar_core/static/src/trace/trace.xml:0
+msgid "go?"
+msgstr "؟"
+
+#. module: miqdar_core
+#. odoo-javascript
+#: code:addons/miqdar_core/static/src/trace/trace.xml:0
+msgid "requested)"
+msgstr "المطلوب)"
+
+#. module: miqdar_core
+#. odoo-javascript
+#: code:addons/miqdar_core/static/src/trace/trace.xml:0
+msgid "sent again for"
+msgstr "أُرسل من جديد بكمية"
+
+#. module: miqdar_core
+#. odoo-javascript
+#: code:addons/miqdar_core/static/src/trace/trace.xml:0
+msgid "the next certificate"
+msgstr "الشهادة التالية"
+
+#. module: miqdar_core
+#. odoo-javascript
+#: code:addons/miqdar_core/static/src/trace/trace.xml:0
+msgid "was"
+msgstr "كان"

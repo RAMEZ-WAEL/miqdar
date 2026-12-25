@@ -1,0 +1,48 @@
+id,name,model_id,group_id/id,operation,domain
+contract_company,miqdar.contract: allowed companies,miqdar.contract,,crud,"[('company_id', 'in', company_ids)]"
+contract_viewer,miqdar.contract: read,miqdar.contract,miqdar_core.group_viewer,r,
+assignment_company,miqdar.assignment: allowed companies,miqdar.assignment,,crud,"[('company_id', 'in', company_ids)]"
+assignment_viewer,miqdar.assignment: read,miqdar.assignment,miqdar_core.group_viewer,r,
+scope_company,miqdar.scope.line: allowed companies,miqdar.scope.line,,crud,"[('company_id', 'in', company_ids)]"
+scope_viewer,miqdar.scope.line: read,miqdar.scope.line,miqdar_core.group_viewer,r,
+variation_company,miqdar.variation: allowed companies,miqdar.variation,,crud,"[('company_id', 'in', company_ids)]"
+variation_viewer,miqdar.variation: read,miqdar.variation,miqdar_core.group_viewer,r,
+measurement_company,miqdar.measurement: allowed companies,miqdar.measurement,,crud,"[('company_id', 'in', company_ids)]"
+measurement_viewer,miqdar.measurement: read,miqdar.measurement,miqdar_core.group_viewer,r,
+evidence_company,miqdar.evidence: allowed companies,miqdar.evidence,,crud,"[('company_id', 'in', company_ids)]"
+evidence_viewer,miqdar.evidence: read,miqdar.evidence,miqdar_core.group_viewer,r,
+certificate_company,miqdar.certificate: allowed companies,miqdar.certificate,,crud,"[('company_id', 'in', company_ids)]"
+certificate_viewer,miqdar.certificate: read,miqdar.certificate,miqdar_core.group_viewer,r,
+certificate_line_company,miqdar.certificate.line: allowed companies,miqdar.certificate.line,,crud,"[('company_id', 'in', company_ids)]"
+certificate_line_viewer,miqdar.certificate.line: read,miqdar.certificate.line,miqdar_core.group_viewer,r,
+revision_company,miqdar.certificate.revision: allowed companies,miqdar.certificate.revision,,crud,"[('company_id', 'in', company_ids)]"
+revision_viewer,miqdar.certificate.revision: read,miqdar.certificate.revision,miqdar_core.group_viewer,r,
+event_company,miqdar.event: allowed companies,miqdar.event,,crud,"[('company_id', 'in', company_ids)]"
+event_viewer,miqdar.event: read,miqdar.event,miqdar_core.group_viewer,r,
+unit_company,miqdar.unit: allowed companies,miqdar.unit,,crud,"[('company_id', 'in', company_ids)]"
+unit_viewer,miqdar.unit: read,miqdar.unit,miqdar_core.group_viewer,r,
+import_company,miqdar.boq.import: allowed companies,miqdar.boq.import,,crud,"[('company_id', 'in', company_ids)]"
+import_viewer,miqdar.boq.import: read,miqdar.boq.import,miqdar_core.group_viewer,r,
+import_row_company,miqdar.boq.import.row: allowed companies,miqdar.boq.import.row,,crud,"[('company_id', 'in', company_ids)]"
+import_row_viewer,miqdar.boq.import.row: read,miqdar.boq.import.row,miqdar_core.group_viewer,r,
+contract_engineer,Contract: assigned engineer,miqdar.contract,miqdar_core.group_engineer,r,"[('engineer_ids', 'in', user.id)]"
+scope_engineer,miqdar.scope.line: assigned engineer,miqdar.scope.line,miqdar_core.group_engineer,r,"[('contract_id.engineer_ids', 'in', user.id)]"
+variation_engineer,miqdar.variation: assigned engineer,miqdar.variation,miqdar_core.group_engineer,r,"[('contract_id.engineer_ids', 'in', user.id)]"
+certificate_engineer,miqdar.certificate: assigned engineer,miqdar.certificate,miqdar_core.group_engineer,r,"[('contract_id.engineer_ids', 'in', user.id)]"
+certificate_line_engineer,miqdar.certificate.line: assigned engineer,miqdar.certificate.line,miqdar_core.group_engineer,r,"[('contract_id.engineer_ids', 'in', user.id)]"
+unit_engineer,Unit: engineer,miqdar.unit,miqdar_core.group_engineer,r,
+measurement_engineer,Measurement: assigned engineer,miqdar.measurement,miqdar_core.group_engineer,r,"[('contract_id.engineer_ids', 'in', user.id)]"
+measurement_engineer_own,Measurement: own drafts,miqdar.measurement,miqdar_core.group_engineer,cud,"[('engineer_id', '=', user.id), ('contract_id.engineer_ids', 'in', user.id), ('state', '=', 'draft')]"
+evidence_engineer,Evidence: assigned engineer,miqdar.evidence,miqdar_core.group_engineer,r,"[('measurement_id.contract_id.engineer_ids', 'in', user.id)]"
+evidence_engineer_own,Evidence: own draft measurements,miqdar.evidence,miqdar_core.group_engineer,cud,"[('measurement_id.engineer_id', '=', user.id), ('measurement_id.state', '=', 'draft'), ('measurement_id.contract_id.engineer_ids', 'in', user.id)]"
+variation_surveyor,Variation: price,miqdar.variation,miqdar_core.group_surveyor,cud,"[('state', '=', 'draft')]"
+scope_surveyor,Scope: price draft variations,miqdar.scope.line,miqdar_core.group_surveyor,cud,"[('variation_id', '!=', False), ('variation_id.state', '=', 'draft')]"
+evidence_surveyor,Evidence: draft variations,miqdar.evidence,miqdar_core.group_surveyor,cud,"[('variation_id', '!=', False), ('variation_id.state', '=', 'draft')]"
+contract_controller,Contract: manage,miqdar.contract,miqdar_core.group_controller,cud,
+assignment_controller,Assignment: manage,miqdar.assignment,miqdar_core.group_controller,cu,
+unit_controller,Unit: manage,miqdar.unit,miqdar_core.group_controller,cud,
+import_controller,Import: manage,miqdar.boq.import,miqdar_core.group_controller,cu,
+prepare_surveyor,Prepare certificate,miqdar.prepare,miqdar_core.group_surveyor,cru,
+prepare_own,Prepare certificate: own wizard,miqdar.prepare,,crud,"[('create_uid', '=', user.id)]"
+decision_controller,Variation decision,miqdar.variation.decision,miqdar_core.group_controller,cru,
+decision_own,Variation decision: own wizard,miqdar.variation.decision,,crud,"[('create_uid', '=', user.id)]"

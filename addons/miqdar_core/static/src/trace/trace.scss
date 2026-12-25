@@ -1,0 +1,88 @@
+// Logical properties only, so the same rules serve Arabic and English.
+.o_miqdar_page {
+    max-inline-size: 60rem;
+    margin-inline: auto;
+    padding: 1.25rem 1rem 3rem;
+
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.15rem; }
+}
+
+// The usual muted grey is too light on this background for small text.
+.o_miqdar_quiet { color: $gray-700; }
+
+.o_miqdar_head {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: space-between;
+}
+
+.o_miqdar_meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .25rem 1rem;
+    margin-block: .75rem;
+}
+
+.o_miqdar_steps {
+    list-style: none;
+    padding: 0;
+    border-block-start: 1px solid $border-color;
+}
+
+.o_miqdar_step { border-block-end: 1px solid $border-color; }
+
+.o_miqdar_step_button {
+    display: grid;
+    grid-template-columns: 1.5rem 1fr auto;
+    gap: .25rem .5rem;
+    align-items: baseline;
+    inline-size: 100%;
+    min-block-size: 3rem;
+    padding: .6rem .25rem;
+    border: 0;
+    background: transparent;
+    color: inherit;
+    text-align: start;
+
+    &:hover { background: rgba($primary, .06); }
+    &:focus-visible { outline: 2px solid $primary; outline-offset: -2px; }
+}
+
+.o_miqdar_amount { font-variant-numeric: tabular-nums; }
+.o_miqdar_total .o_miqdar_label, .o_miqdar_total .o_miqdar_amount { font-weight: 600; }
+
+.o_miqdar_bar {
+    grid-column: 2 / -1;
+    block-size: 4px;
+    background: rgba($secondary, .2);
+
+    i { display: block; block-size: 100%; background: $primary; }
+}
+
+.o_miqdar_less .o_miqdar_bar i { background: $warning; }
+.o_miqdar_detail { padding-block: .25rem 1rem; padding-inline: 2rem .5rem; }
+.o_miqdar_line { padding-block: .6rem; border-block-start: 1px dashed $border-color; }
+.o_miqdar_line_head { display: flex; justify-content: space-between; gap: 1rem; }
+.o_miqdar_block { margin-block-start: 2rem; }
+
+.o_miqdar_pairs {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: .35rem 1rem;
+
+    dt { font-weight: 400; }
+    dd { margin: 0; text-align: end; font-variant-numeric: tabular-nums; }
+}
+
+.o_miqdar_field { margin-block-end: .75rem; max-inline-size: 28rem; }
+.o_miqdar_table td { font-variant-numeric: tabular-nums; }
+
+@media (max-width: 575.98px) {
+    .o_miqdar_table {
+        thead { position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden; clip-path: inset(50%); }
+        tr { display: block; padding-block: .5rem; border-block-end: 1px solid $border-color; }
+        th, td { display: flex; justify-content: space-between; border: 0; }
+    }
+}

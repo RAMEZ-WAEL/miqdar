@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="privilege_miqdar" model="res.groups.privilege">
+        <field name="name">Miqdar</field>
+        <field name="sequence">40</field>
+        <field name="category_id" ref="base.module_category_services"/>
+    </record>
+
+    <record id="group_engineer" model="res.groups">
+        <field name="name">Site engineer</field>
+        <field name="comment">Records measurements on assigned contracts only.</field>
+        <field name="implied_ids" eval="[(4, ref('base.group_user'))]"/>
+    </record>
+
+    <record id="group_viewer" model="res.groups">
+        <field name="name">Read-only manager</field>
+        <field name="comment">Reads contracts and certificates of the allowed companies. Changes nothing.</field>
+        <field name="privilege_id" ref="privilege_miqdar"/>
+        <field name="sequence">10</field>
+        <field name="implied_ids" eval="[(4, ref('base.group_user'))]"/>
+    </record>
+
+    <record id="group_surveyor" model="res.groups">
+        <field name="name">Quantity surveyor</field>
+        <field name="comment">Validates evidence, prices variations and submits certificates.</field>
+        <field name="implied_ids" eval="[(4, ref('miqdar_core.group_viewer'))]"/>
+    </record>
+
+    <record id="group_controller" model="res.groups">
+        <field name="name">Commercial controller</field>
+        <field name="comment">Sets the contract up, decides on variations and certifies reviewed revisions.</field>
+        <field name="implied_ids" eval="[(4, ref('miqdar_core.group_viewer')), (4, ref('sales_team.group_sale_salesman_all_leads')), (4, ref('project.group_project_user'))]"/>
+    </record>
+</odoo>

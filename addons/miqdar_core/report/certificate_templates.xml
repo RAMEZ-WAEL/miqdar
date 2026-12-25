@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Reads the frozen snapshot only. Live records never reach an issued document.
+         The styles travel inside the page, because the result is kept forever and must not
+         depend on a style sheet that failed to load. -->
+    <template id="report_certificate">
+        <t t-call="web.html_container">
+            <t t-foreach="docs" t-as="doc">
+                <t t-set="snap" t-value="doc._snapshot_data()"/>
+                <t t-set="tongue" t-value="'ar' if (env.context.get('lang') or '').startswith('ar') else 'en'"/>
+                <t t-set="start" t-value="'right' if tongue == 'ar' else 'left'"/>
+                <!-- The PDF engine takes missing glyphs from the next family, so the Arabic face comes first in Arabic. -->
+                <t t-set="face" t-value="&quot;'Noto Sans Arabic', 'Noto Sans', sans-serif&quot; if tongue == 'ar' else &quot;'Noto Sans', 'Noto Sans Arabic', sans-serif&quot;"/>
+                <div class="footer" t-translation="off" t-if="snap" t-att-dir="'rtl' if tongue == 'ar' else 'ltr'"
+                     t-attf-style="font-family: #{face}; font-size: 11px; color: #4a5560; text-align: center; border-top: 1px solid #c9ced3; padding-top: 4px;">
+                    <span dir="ltr" t-out="snap['certificate']"/> · <span dir="ltr" t-out="snap['contract']"/> · <span dir="ltr"><span class="page"/> / <span class="topage"/></span>
+                </div>
+                <div class="article" t-if="snap" t-att-data-oe-model="doc._name" t-att-data-oe-id="doc.id" t-att-data-oe-lang="env.context.get('lang')">
+                    <style t-translation="off">
+                        .mq { font-size: 13px; line-height: 1.45; color: #1c2730; text-align: <t t-out="start"/>; }
+                        .mq table { width: 100%; border-collapse: collapse; margin: 0; }
+                        .mq th, .mq td { padding: 5px 6px; vertical-align: top; text-align: <t t-out="start"/>; background: none; border: 0; }
+                        .mq .grid th { font-weight: bold; border-bottom: 2px solid #1c2730; font-size: 12px; vertical-align: bottom; }
+                        .mq .grid td { border-bottom: 1px solid #d5dadf; }
+                        .mq .grid tr { page-break-inside: avoid; }
+                        .mq thead { display: table-header-group; }
+                        .mq .num { text-align: right; white-space: nowrap; }
+                        .mq .total .num { width: 1%; padding-left: 16px; }
+                        .mq .code { white-space: nowrap; }
+                        .mq .sum td { font-weight: bold; border-top: 1px solid #1c2730; }
+                        .mq .due td { font-weight: bold; font-size: 15px; background: #e8eef0; border-top: 2px solid #1c2730; }
+                        .mq h1 { font-size: 24px; margin: 0; font-weight: bold; }
+                        .mq h2 { font-size: 15px; margin: 18px 0 4px 0; font-weight: bold; }
+                        .mq .muted { color: #4a5560; }
+                        .mq .digest { font-size: 10px; font-family: 'Noto Sans Mono', monospace; }
+                    </style>
+                    <div class="mq" t-attf-style="font-family: #{face};" t-att-dir="'rtl' if tongue == 'ar' else 'ltr'" t-att-lang="tongue">
+                        <t t-set="money" t-value="snap['amounts']"/>
+                        <h1>Progress certificate <span dir="ltr" t-out="snap['certificate']"/></h1>
+                        <div style="font-size: 16px;"><span t-att-dir="doc._document_dir(snap['project'][tongue])" t-out="snap['project'][tongue]"/></div>
+                        <div class="muted">Synthetic demonstration data. Amounts exclude any tax.</div>
+
+                        <table style="margin-top: 12px; page-break-inside: avoid;">
+                            <tr>
+                                <td style="width: 50%;">
+                                    <div>Contractor: <span t-att-dir="doc._document_dir(snap['contractor'])" t-out="snap['contractor']"/></div>
+                                    <div>Customer: <span t-att-dir="doc._document_dir(snap['customer'])" t-out="snap['customer']"/></div>
+                                    <div>Order: <span dir="ltr" t-out="snap['order']"/></div>
+                                    <div>Currency: <span dir="ltr" t-out="snap['currency']"/></div>
+                                </td>
+                                <td style="width: 50%;">
+                                    <div>Period: <span dir="ltr"><t t-out="snap['period'][0]"/> – <t t-out="snap['period'][1]"/></span></div>
+                                    <div>Issued: <span dir="ltr" t-out="snap['issue_date']"/></div>
+                                    <div>Current installment due: <span dir="ltr" t-out="snap['current_due_date']"/></div>
+                                    <div>Retention due: <span dir="ltr" t-out="snap['retention_due_date']"/></div>
+                                </td>
+                            </tr>
+                        </table>
+
+                        <h2>Quantities</h2>
+                        <table class="grid">
+                            <thead>
+                                <tr>
+                                    <th>Code</th><th style="width: 22%;">Item</th><th>Unit</th><th class="num">Rate</th><th class="num">Certified before</th>
+                                    <th class="num">Requested</th><th class="num">Accepted</th><th class="num">Certified amount</th><th style="width: 24%;">Decision and reason</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr t-foreach="snap['lines']" t-as="line">
+                                    <td class="code"><span dir="ltr" t-out="line['key']"/></td>
+                                    <td><span t-att-dir="doc._document_dir(line['name'][tongue])" t-out="line['name'][tongue]"/></td>
+                                    <td><span dir="ltr" t-out="line['unit']"/></td>
+                                    <td class="num"><span dir="ltr" t-out="doc._document_amount(line['rate'])"/></td>
+                                    <td class="num"><span dir="ltr" t-out="doc._document_quantity(line['prior'])"/></td>
+                                    <td class="num"><span dir="ltr" t-out="doc._document_quantity(line['requested'])"/></td>
+                                    <td class="num"><span dir="ltr" t-out="doc._document_quantity(line['accepted'])"/></td>
+                                    <td class="num"><span dir="ltr" t-out="doc._document_amount(line['amount_certified'])"/></td>
+                                    <td>
+                                        <strong t-if="line['status'] == 'pending'">Pending variation, excluded.</strong>
+                                        <t t-elif="line['reason_code']"><t t-out="doc._document_reason(line['reason_code'])"/>: <span t-att-dir="doc._document_dir(line['reason'])" t-out="line['reason']"/></t>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+
+                        <h2>Amounts</h2>
+                        <table style="page-break-inside: avoid;">
+                            <tr>
+                                <td style="width: 54%; padding: 0;">
+                                    <table class="grid total">
+                                        <tr><td>Site request</td><td class="num"><span dir="ltr" t-out="doc._document_amount(money['requested'])"/></td></tr>
+                                        <tr><td>Less pending variation</td><td class="num"><span dir="ltr" t-out="doc._document_amount(money['pending'])"/></td></tr>
+                                        <tr><td>Less deferred work</td><td class="num"><span dir="ltr" t-out="doc._document_amount(money['deferred'])"/></td></tr>
+                                        <tr class="sum"><td>Certified this period</td><td class="num"><span dir="ltr" t-out="doc._document_amount(money['certified'])"/></td></tr>
+                                        <tr><td>Less advance recovered</td><td class="num"><span dir="ltr" t-out="doc._document_amount(money['recovery'])"/></td></tr>
+                                        <tr class="sum"><td>Invoice total</td><td class="num"><span dir="ltr" t-out="doc._document_amount(money['invoice'])"/></td></tr>
+                                        <tr><td>Of which retained, due later</td><td class="num"><span dir="ltr" t-out="doc._document_amount(money['retention'])"/></td></tr>
+                                        <tr class="due"><td>Current installment</td><td class="num"><span dir="ltr" t-out="doc._document_amount(money['current'])"/></td></tr>
+                                    </table>
+                                </td>
+                                <td style="width: 6%;"/>
+                                <td style="width: 40%; padding: 0;">
+                                    <table class="grid total">
+                                        <tr><td>Approved scope</td><td class="num"><span dir="ltr" t-out="doc._document_amount(money['scope'])"/></td></tr>
+                                        <tr><td>Certified before</td><td class="num"><span dir="ltr" t-out="doc._document_amount(money['prior'])"/></td></tr>
+                                        <tr class="sum"><td>Certified to date</td><td class="num"><span dir="ltr" t-out="doc._document_amount(money['cumulative'])"/></td></tr>
+                                    </table>
+                                    <div style="padding: 10px 6px 0 6px;">
+                                        <div>Submitted by <span t-att-dir="doc._document_dir(snap['actors']['submitted'][0])" t-out="snap['actors']['submitted'][0]"/></div>
+                                        <div>Reviewed by <span t-att-dir="doc._document_dir(snap['actors']['reviewed'][0])" t-out="snap['actors']['reviewed'][0]"/> (revision <span dir="ltr" t-out="snap['revision']"/>)</div>
+                                        <div>Certified by <span t-att-dir="doc._document_dir(snap['actors']['certified'][0])" t-out="snap['actors']['certified'][0]"/></div>
+                                    </div>
+                                </td>
+                            </tr>
+                        </table>
+
+                        <h2>Evidence register</h2>
+                        <table class="grid">
+                            <thead><tr><th>Code</th><th>File</th><th>SHA-256</th></tr></thead>
+                            <tbody>
+                                <t t-foreach="snap['lines']" t-as="line">
+                                    <tr t-foreach="line['evidence']" t-as="file">
+                                        <td class="code"><span dir="ltr" t-out="line['key']"/></td>
+                                        <td><span t-att-dir="doc._document_dir(file['name'])" t-out="file['name']"/></td>
+                                        <td class="digest"><span dir="ltr" t-out="file['sha256']"/></td>
+                                    </tr>
+                                </t>
+                            </tbody>
+                        </table>
+                        <p class="muted" style="margin-top: 14px; font-size: 11px;">This document shows the decision on its issue date. Later receipts appear in the settlement statement, not here.</p>
+                    </div>
+                </div>
+            </t>
+        </t>
+    </template>
+</odoo>

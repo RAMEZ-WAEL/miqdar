@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="contract_form_cost" model="ir.ui.view">
+        <field name="name">miqdar.contract.form.cost</field>
+        <field name="model">miqdar.contract</field>
+        <field name="inherit_id" ref="miqdar_core.contract_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//header/button[@name='action_open_order']" position="after">
+                <button name="action_open_exposure" type="object" string="Purchase exposure (internal)" groups="miqdar_cost.group_cost"/>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="scope_form_cost" model="ir.ui.view">
+        <field name="name">miqdar.scope.line.form.cost</field>
+        <field name="model">miqdar.scope.line</field>
+        <field name="inherit_id" ref="miqdar_core.scope_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='remaining_qty']" position="after">
+                <field name="estimated_unit_cost" readonly="1" groups="miqdar_cost.group_cost"/>
+                <field name="estimated_margin" groups="miqdar_cost.group_cost"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>

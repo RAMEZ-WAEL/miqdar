@@ -1,0 +1,6 @@
+key,source,status,description,unit,scope_qty,unit_price,prior_qty,request_qty,cert_qty,reason
+F01,base,approved,Floor finish,m2,1000,400.00,600,50,50,
+C02,base,approved,Acoustic ceiling,m2,2000,200.00,1100,0,0,
+D03,base,approved,Doors,each,100,2000.00,0,0,0,
+V01,variation,approved,Directional signs,each,50,1000.00,10,0,0,
+V02,variation,approved,Privacy screens,each,30,1000.00,0,30,30,

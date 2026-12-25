@@ -1,0 +1,141 @@
+# Arabic translation of Odoo module
+# This file contains the translation of the following modules:
+# 	* miqdar_cost
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+
+#. module: miqdar_cost
+#. odoo-python
+#: code:addons/miqdar_cost/models/contract.py:0
+#, python-format
+msgid "%s is in another currency. This view covers the contract currency only."
+msgstr "‏%s بعملة أخرى. هذا العرض يغطي عملة العقد فقط."
+
+#. module: miqdar_cost
+#. odoo-javascript
+#: code:addons/miqdar_cost/static/src/exposure.xml:0
+msgid ", committed"
+msgstr "، المرتبط به"
+
+#. module: miqdar_cost
+#. odoo-javascript
+#: code:addons/miqdar_cost/static/src/exposure.xml:0
+msgid ", in"
+msgstr "، بعملة"
+
+#. module: miqdar_cost
+#. odoo-javascript
+#: code:addons/miqdar_cost/static/src/exposure.xml:0
+msgid ", on"
+msgstr "، بتاريخ"
+
+#. module: miqdar_cost
+#. odoo-javascript
+#: code:addons/miqdar_cost/static/src/exposure.xml:0
+msgid ". Bills count once they are posted."
+msgstr ". تُحتسب فواتير الموردين بعد ترحيلها."
+
+#. module: miqdar_cost
+#. odoo-javascript
+#: code:addons/miqdar_cost/static/src/exposure.xml:0
+msgid "Billed"
+msgstr "المفوتر"
+
+#. module: miqdar_cost
+#. odoo-javascript
+#: code:addons/miqdar_cost/static/src/exposure.xml:0
+msgid "Billed by suppliers"
+msgstr "فواتير الموردين"
+
+#. module: miqdar_cost
+#: model:ir.model.fields,field_description:miqdar_cost.field_miqdar_scope_line__estimated_margin
+msgid "Estimated Margin"
+msgstr "الهامش التقديري"
+
+#. module: miqdar_cost
+#: model:ir.model.fields,field_description:miqdar_cost.field_miqdar_scope_line__estimated_unit_cost
+msgid "Estimated Unit Cost"
+msgstr "تكلفة الوحدة التقديرية"
+
+#. module: miqdar_cost
+#: model:res.groups,name:miqdar_cost.group_cost
+msgid "Internal cost viewer"
+msgstr "مطّلع على التكلفة الداخلية"
+
+#. module: miqdar_cost
+#: model:ir.model.fields,help:miqdar_cost.field_miqdar_scope_line__estimated_unit_cost
+msgid "Internal estimate. It never reaches a client document."
+msgstr "تقدير داخلي. لا يظهر في أي مستند للعميل."
+
+#. module: miqdar_cost
+#. odoo-javascript
+#: code:addons/miqdar_cost/static/src/exposure.xml:0
+msgid "Internal only. Purchase exposure of the project, not a profit and loss."
+msgstr "داخلي فقط. التزامات مشتريات المشروع وليست قائمة أرباح وخسائر."
+
+#. module: miqdar_cost
+#. odoo-javascript
+#: code:addons/miqdar_cost/static/src/exposure.xml:0
+msgid "Loading the purchase figures…"
+msgstr "جارٍ تحميل أرقام المشتريات…"
+
+#. module: miqdar_cost
+#. odoo-javascript
+#: code:addons/miqdar_cost/static/src/exposure.xml:0
+msgid "No purchase line is allocated to this project yet."
+msgstr "لم يُخصّص لهذا المشروع أي بند شراء حتى الآن."
+
+#. module: miqdar_cost
+#. odoo-javascript
+#: code:addons/miqdar_cost/static/src/exposure.xml:0
+msgid "Ordered"
+msgstr "المطلوب شراؤه"
+
+#. module: miqdar_cost
+#. odoo-javascript
+#. odoo-python
+#: code:addons/miqdar_cost/models/contract.py:0
+#: code:addons/miqdar_cost/static/src/exposure.xml:0
+msgid "Purchase exposure"
+msgstr "التزامات المشتريات"
+
+#. module: miqdar_cost
+#: model_terms:ir.ui.view,arch_db:miqdar_cost.contract_form_cost
+msgid "Purchase exposure (internal)"
+msgstr "التزامات المشتريات (داخلي)"
+
+#. module: miqdar_cost
+#: model:res.groups,comment:miqdar_cost.group_cost
+msgid "Sees purchase exposure and estimated unit costs. Never give this to a client."
+msgstr "يطّلع على التزامات المشتريات والتكلفة التقديرية. لا تمنح هذه الصلاحية لأي عميل."
+
+#. module: miqdar_cost
+#. odoo-javascript
+#: code:addons/miqdar_cost/static/src/exposure.xml:0
+msgid "Still committed on confirmed orders"
+msgstr "الملتزم به في أوامر الشراء المؤكدة"
+
+#. module: miqdar_cost
+#. odoo-javascript
+#: code:addons/miqdar_cost/static/src/exposure.xml:0
+msgid "The purchase figures did not load"
+msgstr "لم تُحمّل أرقام المشتريات"
+
+#. module: miqdar_cost
+#. odoo-javascript
+#: code:addons/miqdar_cost/static/src/exposure.xml:0
+msgid "Try again"
+msgstr "إعادة المحاولة"
+
+#. module: miqdar_cost
+#. odoo-python
+#: code:addons/miqdar_cost/models/contract.py:0
+#: code:addons/miqdar_cost/models/scope_line.py:0
+msgid "Your role does not allow this step."
+msgstr "دورك لا يسمح بهذه الخطوة."

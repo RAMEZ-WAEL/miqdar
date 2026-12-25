@@ -1,0 +1,4 @@
+key,description,description_ar,unit,quantity,unit_price,task
+F01,Floor finish,تشطيب الأرضيات,m2,1000,400.00,Level 1
+C02,Acoustic ceiling,سقف عازل للصوت,m2,2000,200.00,Level 1
+D03,Doors,أبواب,each,100,2000.00,Level 2

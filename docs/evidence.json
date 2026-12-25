@@ -1,0 +1,222 @@
+{
+ "summary": "State on 2026-12-25. Everything ran on one workstation, on the pinned official image Odoo Server 20.0-20261215 with PostgreSQL 17, in disposable containers limited to two CPUs. The data is invented. A pass here is not a production validation, and no accountant or contractor reviewed the result.",
+ "source_sha256": "d756c4e3396300f2cee4e03d3f32024a87735ccfe02572415ac8828957e39db3",
+ "build": {
+  "odoo_target": "20.0",
+  "odoo_source_read": "c70d4835f0672b97cb903715a68aa2ec37660dfd",
+  "odoo_run": "20.0-20261215"
+ },
+ "gates": [
+  {
+   "id": "M01",
+   "status": "PASS",
+   "expected": "Clean install, upgrade in place, uninstall on a copy",
+   "actual": "Installed on an empty database, updated in place with identical figures, digests and event counts, removed from a copy with its posted invoices kept",
+   "gap": "There is no earlier released schema. A migration between versions is NOT RUN."
+  },
+  {
+   "id": "M02",
+   "status": "PASS",
+   "expected": "Quotation to project, CSV preview and replay, variation, opening check",
+   "actual": "`test_import.py` and the story. Preview writes nothing, errors block, replay keeps the same lines, an opening difference is shown and never posted",
+   "gap": "–"
+  },
+  {
+   "id": "M03",
+   "status": "PASS",
+   "expected": "Every request gets created, existing, conflict, stale or rejected",
+   "actual": "`test_measurement.py`, and the JSON intake over HTTP with a personal key",
+   "gap": "The device is simulated by a script."
+  },
+  {
+   "id": "M04",
+   "status": "PASS",
+   "expected": "Accept, refer, decline. No self-approval. Stale and foreign requests refused",
+   "actual": "`test_review.py`, `test_portal.py`. The same person cannot measure, submit and certify, whatever the roles",
+   "gap": "–"
+  },
+  {
+   "id": "M05",
+   "status": "PASS",
+   "expected": "C-001 to C-003 from native records",
+   "actual": "`test_story.py` reads every published amount from the records, other prices, caps and random labels included",
+   "gap": "–"
+  },
+  {
+   "id": "M06",
+   "status": "PASS",
+   "expected": "Invoice 140,000 = 130,000 + 10,000, receipt on the first installment, reversal, release",
+   "actual": "`test_story.py`, `test_billing.py`. 140,000 posted as 130,000 and 10,000, the receipt of 80,000 leaves 50,000 on the first due date, unmatching reopens it, release is separate",
+   "gap": "No accountant reviewed the entries."
+  },
+  {
+   "id": "M07",
+   "status": "PASS",
+   "expected": "One business effect for each race",
+   "actual": "5 races between real sessions: last quantity, same measurement, same decision, same certification, billing against ordinary invoicing. One effect each",
+   "gap": "–"
+  },
+  {
+   "id": "M08",
+   "status": "PASS",
+   "expected": "No access across roles, projects and companies",
+   "actual": "`test_access.py`, `test_portal.py`. A stranger and a revoked client get 404, companies are separate",
+   "gap": "No outside security review."
+  },
+  {
+   "id": "M09",
+   "status": "PASS",
+   "expected": "Stable reprints, readable Arabic, equal totals",
+   "actual": "`test_documents.py`. 8 issued PDFs were read back and print the totals of their records. English and Arabic pages were read by eye",
+   "gap": "No second Arabic reader."
+  },
+  {
+   "id": "M10",
+   "status": "PASS",
+   "expected": "20,000 = 8,000 + 12,000, also after a credit note",
+   "actual": "`test_cost.py`. 20,000 = 8,000 + 12,000, a credit note restores the commitment, shared projects are split",
+   "gap": "–"
+  },
+  {
+   "id": "M11",
+   "status": "PASS",
+   "expected": "Five roles, two languages, 1366 and 390 pixels, keyboard, axe",
+   "actual": "`e2e/journeys.mjs`, 12 screens in Chromium. Keyboard, error focus, slow double click, no sideways scrolling. No serious axe finding in the add-on's own markup",
+   "gap": "Odoo's own form markup has axe findings that a plain sales order shows too, they are listed in the report. No screen reader and no physical phone."
+  },
+  {
+   "id": "M12",
+   "status": "PASS",
+   "expected": "Generated and edge cases, bounded queries",
+   "actual": "400 random contracts agree with the reference, edge quantities, bounded queries in the trace",
+   "gap": "No load test."
+  },
+  {
+   "id": "M13",
+   "status": "PASS",
+   "expected": "Valid sources, pinned images, clean export, small workflow",
+   "actual": "Sources parse, images and actions are pinned, the archive is reproducible and holds no private data",
+   "gap": "Hosted CI is NOT RUN, nothing was published."
+  },
+  {
+   "id": "M14",
+   "status": "PASS",
+   "expected": "The archive installs and works in a fresh folder",
+   "actual": "The archive was unpacked in a new folder and installed on another port and project. Story, native totals, printed documents, restart and browser journeys passed",
+   "gap": "The receipt with the checksum of the exact archive lies beside it, because an archive cannot hold its own checksum."
+  }
+ ],
+ "checks": [
+  {
+   "command": "make test-fast",
+   "status": "PASS",
+   "result": "49 tests",
+   "gates": [
+    "M02",
+    "M03",
+    "M05",
+    "M08",
+    "M12",
+    "M13"
+   ]
+  },
+  {
+   "command": "make verify: install, seed, upgrade",
+   "status": "PASS",
+   "result": "Figures equal before and after, 145 s",
+   "gates": [
+    "M01"
+   ]
+  },
+  {
+   "command": "make verify: documents",
+   "status": "PASS",
+   "result": "8 PDFs, digests and printed totals agree",
+   "gates": [
+    "M09"
+   ]
+  },
+  {
+   "command": "make verify: uninstall",
+   "status": "PASS",
+   "result": "No module left, posted invoices kept",
+   "gates": [
+    "M01"
+   ]
+  },
+  {
+   "command": "make verify: module_tests",
+   "status": "PASS",
+   "result": "85 Odoo tests, no failure, no error",
+   "gates": [
+    "M02",
+    "M03",
+    "M04",
+    "M05",
+    "M06",
+    "M08",
+    "M09",
+    "M10",
+    "M12"
+   ]
+  },
+  {
+   "command": "make verify: contention",
+   "status": "PASS",
+   "result": "5 races, one effect each",
+   "gates": [
+    "M03",
+    "M07"
+   ]
+  },
+  {
+   "command": "make verify: browser",
+   "status": "PASS",
+   "result": "12 screens, slowest opening of the trace 14 s",
+   "gates": [
+    "M04",
+    "M11"
+   ]
+  },
+  {
+   "command": "python3 tools/i18n_build.py --check",
+   "status": "PASS",
+   "result": "Four Arabic catalogues, no missing term",
+   "gates": [
+    "M09",
+    "M13"
+   ]
+  },
+  {
+   "command": "make package",
+   "status": "PASS",
+   "result": "Two builds are byte-identical, the disclosure scan is clean",
+   "gates": [
+    "M13"
+   ]
+  },
+  {
+   "command": "make rehearse",
+   "status": "PASS",
+   "result": "The archive installs and works from a new folder",
+   "gates": [
+    "M14"
+   ]
+  }
+ ],
+ "assumptions": [
+  "The add-ons install in the declared order and every inherited view applies: confirmed.",
+  "A payment term with one fixed line and one 100 percent line gives exactly two receivable lines on the planned dates: confirmed.",
+  "Manual prices and explicitly empty taxes stay as written on order and invoice lines: confirmed.",
+  "A recovery line of −1 on the down payment order line keeps the original account: confirmed.",
+  "A payment registered from one receivable line reconciles that line only: confirmed.",
+  "Product Unit keeps enough decimals for measured quantities: wrong, the default is two. The add-on raises it to three.",
+  "The issued PDFs join and embed Arabic glyphs: confirmed after the font order was corrected."
+ ],
+ "external": [
+  "Hosted GitHub Actions: NOT RUN, nothing was published.",
+  "A machine that really has two CPUs: NOT RUN. The stack is limited to two CPUs, which is not the same.",
+  "Review by an accountant, by an Arabic-speaking contract specialist, or by a client: not done.",
+  "Tax, e-invoicing and retention law: out of scope."
+ ]
+}

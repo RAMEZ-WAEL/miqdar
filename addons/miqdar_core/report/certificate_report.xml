@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- No binding: users download the stored original instead of rendering a new one. -->
+    <record id="report_certificate_action" model="ir.actions.report">
+        <field name="name">Progress certificate</field>
+        <field name="model">miqdar.certificate</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">miqdar_core.report_certificate</field>
+        <field name="paperformat_id" ref="miqdar_core.paperformat_certificate"/>
+        <field name="group_ids" eval="[(4, ref('miqdar_core.group_controller'))]"/>
+    </record>
+</odoo>

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="scope_form" model="ir.ui.view">
+        <field name="name">miqdar.scope.line.form</field>
+        <field name="model">miqdar.scope.line</field>
+        <field name="arch" type="xml">
+            <form string="Scope line" create="0" edit="0">
+                <sheet>
+                    <div class="oe_title"><h1><field name="key"/></h1><field name="name"/></div>
+                    <group>
+                        <group><field name="contract_id"/><field name="variation_id"/><field name="task_id"/><field name="sale_line_id"/></group>
+                        <group>
+                            <field name="status" widget="badge"/><field name="version_from"/><field name="effective_from"/>
+                            <field name="quantity"/><field name="unit_id"/><field name="price_unit"/><field name="amount"/>
+                            <field name="certified_qty"/><field name="remaining_qty"/><field name="currency_id" invisible="1"/>
+                        </group>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="variation_form" model="ir.ui.view">
+        <field name="name">miqdar.variation.form</field>
+        <field name="model">miqdar.variation</field>
+        <field name="arch" type="xml">
+            <form string="Variation">
+                <header>
+                    <button name="action_submit" type="object" string="Submit for approval" class="btn-primary" invisible="state != 'draft'" groups="miqdar_core.group_surveyor"/>
+                    <button name="action_revise" type="object" string="Start a new revision" invisible="state not in ('submitted', 'rejected')" groups="miqdar_core.group_surveyor"/>
+                    <button name="%(miqdar_core.action_variation_decision)d" type="action" string="Decide" class="btn-primary" invisible="state != 'submitted'" groups="miqdar_core.group_controller"
+                            context="{'default_variation_id': id, 'default_expected_revision': revision}"/>
+                    <field name="state" widget="statusbar" statusbar_visible="draft,submitted,approved"/>
+                </header>
+                <sheet>
+                    <div class="oe_title"><label for="name"/><h1><field name="name" placeholder="V01" readonly="state != 'draft'"/></h1></div>
+                    <div class="alert alert-info" role="status" invisible="state == 'approved'">This amount is not part of the approved scope yet.</div>
+                    <group>
+                        <group><field name="contract_id" readonly="state != 'draft'"/><field name="effective_from" readonly="state != 'draft'"/><field name="amount"/><field name="currency_id" invisible="1"/></group>
+                        <group><field name="revision"/><field name="submitted_by_id"/><field name="decided_by_id"/><field name="decided_at"/><field name="decision_note"/></group>
+                    </group>
+                    <group><field name="reason" readonly="state != 'draft'"/></group>
+                    <field name="line_ids" readonly="state != 'draft'" context="{'default_contract_id': contract_id}">
+                        <list editable="bottom">
+                            <field name="contract_id" column_invisible="1"/><field name="key"/><field name="name"/><field name="unit_id"/>
+                            <field name="quantity"/><field name="price_unit"/><field name="amount"/><field name="task_id"/>
+                            <field name="status" widget="badge"/><field name="currency_id" column_invisible="1"/>
+                        </list>
+                    </field>
+                    <field name="evidence_ids" readonly="state != 'draft'">
+                        <list editable="bottom"><field name="name"/><field name="content" filename="name"/><field name="visibility"/><field name="size"/></list>
+                    </field>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="variation_list" model="ir.ui.view">
+        <field name="name">miqdar.variation.list</field>
+        <field name="model">miqdar.variation</field>
+        <field name="arch" type="xml">
+            <list string="Variations"><field name="contract_id"/><field name="name"/><field name="reason"/><field name="amount"/><field name="effective_from"/><field name="state" widget="badge"/><field name="currency_id" column_invisible="1"/></list>
+        </field>
+    </record>
+
+    <record id="action_variation" model="ir.actions.act_window">
+        <field name="name">Variations</field>
+        <field name="res_model">miqdar.variation</field>
+        <field name="view_mode">list,form</field>
+        <field name="help" type="html"><p class="o_view_nocontent_smiling_face">Price a change</p><p>Write down the instruction, the date and the new lines, then ask for approval.</p></field>
+    </record>
+
+    <record id="unit_list" model="ir.ui.view">
+        <field name="name">miqdar.unit.list</field>
+        <field name="model">miqdar.unit</field>
+        <field name="arch" type="xml">
+            <list string="Measured units" editable="bottom"><field name="code"/><field name="uom_id"/><field name="product_id"/><field name="indivisible"/><field name="company_id" groups="base.group_multi_company"/></list>
+        </field>
+    </record>
+
+    <record id="action_unit" model="ir.actions.act_window">
+        <field name="name">Measured units</field>
+        <field name="res_model">miqdar.unit</field>
+        <field name="view_mode">list</field>
+    </record>
+</odoo>

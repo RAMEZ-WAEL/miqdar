@@ -1,0 +1,12 @@
+id,name,model_id,group_id/id,operation,domain
+link_company,Certificate invoice: allowed companies,miqdar.billing.link,,crud,"[('company_id', 'in', company_ids)]"
+link_viewer,Certificate invoice: read,miqdar.billing.link,miqdar_core.group_viewer,r,
+release_company,Retention release: allowed companies,miqdar.retention.release,,crud,"[('company_id', 'in', company_ids)]"
+release_viewer,Retention release: read,miqdar.retention.release,miqdar_core.group_viewer,r,
+opening_company,Opening check: allowed companies,miqdar.opening.check,,crud,"[('company_id', 'in', company_ids)]"
+opening_viewer,Opening check: read,miqdar.opening.check,miqdar_core.group_viewer,r,
+opening_accountant,Opening check: manage,miqdar.opening.check,miqdar_billing.group_accountant,cu,
+opening_row_company,Opening difference: allowed companies,miqdar.opening.check.row,,crud,"[('company_id', 'in', company_ids)]"
+opening_row_viewer,Opening difference: read,miqdar.opening.check.row,miqdar_core.group_viewer,r,
+reissue_accountant,Reissue wizard,miqdar.reissue,miqdar_billing.group_accountant,cru,
+reissue_own,Reissue wizard: own,miqdar.reissue,,crud,"[('create_uid', '=', user.id)]"

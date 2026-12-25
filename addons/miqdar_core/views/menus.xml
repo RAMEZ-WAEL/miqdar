@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_root" name="Miqdar" sequence="45" web_icon="miqdar_core,static/description/icon.png" groups="miqdar_core.group_viewer,miqdar_core.group_engineer"/>
+    <menuitem id="menu_todo" name="My work" parent="menu_root" sequence="1"/>
+    <menuitem id="menu_todo_site" name="Record site work" parent="menu_todo" sequence="1" action="action_measurement" groups="miqdar_core.group_engineer"/>
+    <menuitem id="menu_todo_evidence" name="Evidence to validate" parent="menu_todo" sequence="2" action="action_evidence_todo" groups="miqdar_core.group_surveyor"/>
+    <menuitem id="menu_todo_certify" name="Certificates to certify" parent="menu_todo" sequence="3" action="action_certificate_to_certify" groups="miqdar_core.group_controller"/>
+    <menuitem id="menu_contracts" name="Contracts" parent="menu_root" sequence="10" action="action_contract"/>
+    <menuitem id="menu_certificates" name="Certificates" parent="menu_root" sequence="20" action="action_certificate"/>
+    <menuitem id="menu_measurements" name="Measurements" parent="menu_root" sequence="30" action="action_measurement" groups="miqdar_core.group_viewer"/>
+    <menuitem id="menu_variations" name="Variations" parent="menu_root" sequence="40" action="action_variation" groups="miqdar_core.group_viewer"/>
+    <menuitem id="menu_setup" name="Setup" parent="menu_root" sequence="90" groups="miqdar_core.group_controller"/>
+    <menuitem id="menu_import" name="BOQ imports" parent="menu_setup" sequence="1" action="action_boq_import"/>
+    <menuitem id="menu_units" name="Measured units" parent="menu_setup" sequence="2" action="action_unit"/>
+</odoo>

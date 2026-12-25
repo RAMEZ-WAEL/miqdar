@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="contract_form" model="ir.ui.view">
+        <field name="name">miqdar.contract.form</field>
+        <field name="model">miqdar.contract</field>
+        <field name="arch" type="xml">
+            <form string="Measured contract">
+                <header>
+                    <button name="action_activate" type="object" string="Freeze and activate" class="btn-primary"
+                            invisible="state != 'draft'" groups="miqdar_core.group_controller"
+                            confirm="The price list and the terms cannot change afterwards. Continue?"/>
+                    <button name="%(miqdar_core.action_prepare)d" type="action" string="Prepare certificate" class="btn-primary"
+                            invisible="state != 'active'" groups="miqdar_core.group_surveyor"
+                            context="{'default_contract_id': id}"/>
+                    <button name="action_open_trace" type="object" string="Trace the figures" invisible="state == 'draft'"/>
+                    <button name="action_open_order" type="object" string="Sales order"/>
+                    <field name="state" widget="statusbar"/>
+                </header>
+                <sheet>
+                    <div class="oe_title"><label for="name"/><h1><field name="name" placeholder="Creek House fit-out"/></h1></div>
+                    <group>
+                        <group string="Agreement">
+                            <field name="sale_order_id" readonly="state != 'draft'"/>
+                            <field name="project_id" readonly="state != 'draft'"/>
+                            <field name="partner_id"/>
+                            <field name="company_id" groups="base.group_multi_company"/>
+                            <field name="currency_id"/>
+                        </group>
+                        <group string="Position">
+                            <field name="approved_scope"/>
+                            <field name="certified_amount"/>
+                            <field name="remaining_scope"/>
+                            <field name="boq_version"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Scope" name="scope">
+                            <field name="scope_line_ids" readonly="1">
+                                <list decoration-muted="status == 'pending'" decoration-danger="status == 'rejected'">
+                                    <field name="key"/><field name="name"/><field name="unit_id"/>
+                                    <field name="quantity"/><field name="price_unit"/><field name="amount" sum="Total" width="150px"/>
+                                    <field name="certified_qty" string="Certified"/><field name="remaining_qty" string="Remaining"/>
+                                    <field name="status" widget="badge"/><field name="effective_from" string="From"/>
+                                    <field name="currency_id" column_invisible="1"/>
+                                </list>
+                            </field>
+                        </page>
+                        <page string="Terms" name="terms">
+                            <group>
+                                <group string="Deductions">
+                                    <field name="advance_amount" readonly="state != 'draft'"/>
+                                    <field name="recovery_bp" readonly="state != 'draft'"/>
+                                    <field name="retention_bp" readonly="state != 'draft'"/>
+                                    <field name="retention_cap" readonly="state != 'draft'"/>
+                                </group>
+                                <group string="Dates and evidence">
+                                    <field name="payment_days" readonly="state != 'draft'"/>
+                                    <field name="retention_days" readonly="state != 'draft'"/>
+                                    <field name="timezone" readonly="state != 'draft'"/>
+                                    <field name="demo_date"/>
+                                    <field name="require_evidence" readonly="state != 'draft'"/>
+                                </group>
+                            </group>
+                        </page>
+                        <page string="People" name="people">
+                            <group>
+                                <field name="engineer_ids" widget="many2many_tags"/>
+                                <field name="surveyor_id"/>
+                                <field name="controller_id"/>
+                            </group>
+                            <field name="assignment_ids">
+                                <list editable="bottom"><field name="user_id" readonly="id"/><field name="active" widget="boolean_toggle"/></list>
+                            </field>
+                        </page>
+                        <page string="Certificates" name="certificates">
+                            <field name="certificate_ids" readonly="1">
+                                <list>
+                                    <field name="name"/><field name="period_end"/><field name="amount_requested"/>
+                                    <field name="amount_certified"/><field name="amount_invoice"/><field name="amount_current"/>
+                                    <field name="state" widget="badge"/><field name="currency_id" column_invisible="1"/>
+                                </list>
+                            </field>
+                        </page>
+                        <page string="History" name="history">
+                            <field name="event_ids" readonly="1">
+                                <list><field name="create_date"/><field name="actor_id"/><field name="action"/><field name="version"/><field name="justification"/></list>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="contract_list" model="ir.ui.view">
+        <field name="name">miqdar.contract.list</field>
+        <field name="model">miqdar.contract</field>
+        <field name="arch" type="xml">
+            <list string="Measured contracts">
+                <field name="name"/><field name="partner_id"/><field name="project_id"/>
+                <field name="approved_scope"/><field name="certified_amount"/><field name="state" widget="badge"/>
+                <field name="currency_id" column_invisible="1"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="action_contract" model="ir.actions.act_window">
+        <field name="name">Contracts</field>
+        <field name="res_model">miqdar.contract</field>
+        <field name="view_mode">list,form</field>
+        <field name="help" type="html"><p class="o_view_nocontent_smiling_face">Create a measured contract</p><p>Start from a quotation and its project, then import the bill of quantities.</p></field>
+    </record>
+</odoo>

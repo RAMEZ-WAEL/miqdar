@@ -1,0 +1,7 @@
+key,description,description_ar,unit,quantity,unit_price,task
+F01,Floor finish,تشطيب الأرضيات,m2,1200,400.00,Level 1
+F01,Floor finish again,تكرار,m2,10,400.00,Level 1
+X09,Unknown unit,وحدة غير معروفة,box,10,5.00,Level 1
+X10,Too precise,دقة زائدة,m2,1.2345,5.00,Level 1
+X11,No such task,مهمة غير موجودة,m2,5,5.00,Roof
+D03,Half a door,نصف باب,each,2.5,2000.00,Level 2

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <record id="portal_entry_review" model="portal.entry">
+        <field name="name">Certificates to review</field>
+        <field name="description">Decide on the quantities of your projects</field>
+        <field name="url">/my/certificates</field>
+        <field name="placeholder_count">miqdar_review_count</field>
+        <field name="category">alert</field>
+    </record>
+
+    <record id="portal_entry_certificates" model="portal.entry">
+        <field name="name">Progress certificates</field>
+        <field name="description">Follow requests, decisions and issued documents</field>
+        <field name="url">/my/certificates</field>
+        <field name="placeholder_count">miqdar_certificate_count</field>
+        <field name="category">client_category</field>
+        <field name="image" type="bytes" file="miqdar_portal/static/src/img/certificates.svg"/>
+        <field name="sequence" eval="45"/>
+    </record>
+</odoo>

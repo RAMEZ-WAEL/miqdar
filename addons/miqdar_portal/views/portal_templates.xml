@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="breadcrumbs" name="Miqdar breadcrumbs" inherit_id="portal.portal_breadcrumbs" priority="60">
+        <xpath expr="//ol[hasclass('o_portal_submenu')]" position="inside">
+            <li t-if="page_name in ('miqdar_certificates', 'miqdar_certificate')" class="breadcrumb-item">
+                <a t-if="page_name == 'miqdar_certificate'" href="/my/certificates">Certificates</a>
+                <t t-else="">Certificates</t>
+            </li>
+            <li t-if="page_name == 'miqdar_certificate'" class="breadcrumb-item active"><bdi dir="ltr" t-out="cert['name']"/></li>
+        </xpath>
+    </template>
+
+    <template id="certificate_list" name="Client certificates">
+        <t t-call="portal.portal_layout">
+            <div class="o_miqdar_portal">
+                <h1>Progress certificates</h1>
+                <p t-if="not items">No certificate is waiting for you. The contractor will send the next one here.</p>
+                <ul class="list-unstyled">
+                    <li t-foreach="items" t-as="item" class="o_miqdar_item">
+                        <a t-attf-href="/my/certificates/#{item['id']}"><strong><bdi dir="ltr" t-out="item['name']"/></strong> <t t-out="item['project']"/></a>
+                        <span class="badge text-bg-secondary" t-out="item['state_label']"/>
+                        <span>Period <bdi dir="ltr"><t t-out="item['period_start']"/> – <t t-out="item['period_end']"/></bdi></span>
+                        <span>Requested <bdi dir="ltr"><t t-out="item['amounts']['requested']"/> <t t-out="item['currency']"/></bdi></span>
+                    </li>
+                </ul>
+            </div>
+        </t>
+    </template>
+
+    <template id="certificate_page" name="Client certificate">
+        <t t-call="portal.portal_layout">
+            <div class="o_miqdar_portal">
+                <h1>Certificate <bdi dir="ltr" t-out="cert['name']"/></h1>
+                <p><t t-out="cert['project']"/> · <t t-out="cert['contractor']"/> · <span class="badge text-bg-secondary" t-out="cert['state_label']"/></p>
+                <p>Period <bdi dir="ltr"><t t-out="cert['period_start']"/> – <t t-out="cert['period_end']"/></bdi>, revision <bdi dir="ltr" t-out="cert['revision']"/>. All amounts in <bdi dir="ltr" t-out="cert['currency']"/>.</p>
+
+                <div t-if="saved" class="alert alert-success" role="status">Your decision was recorded.</div>
+                <div t-if="error" id="miqdar_error" class="alert alert-danger" role="alert" tabindex="-1">
+                    <p class="mb-1" t-out="error"/>
+                    <p t-if="stale" class="mb-0"><a t-attf-href="/my/certificates/#{cert['id']}">Open the current figures</a>. Copy your notes first, they are still in the form.</p>
+                    <p t-else="" class="mb-0">Nothing was recorded. Your entries are still in the form.</p>
+                </div>
+
+                <dl class="o_miqdar_pairs">
+                    <dt>Site request</dt><dd><bdi dir="ltr" t-out="cert['amounts']['requested']"/></dd>
+                    <dt>Pending variation, excluded</dt><dd><bdi dir="ltr" t-out="cert['amounts']['pending']"/></dd>
+                    <dt>Eligible for your review</dt><dd><bdi dir="ltr" t-out="cert['amounts']['eligible']"/></dd>
+                    <t t-if="cert['state'] in ('accepted', 'certified')">
+                        <dt>Deferred</dt><dd><bdi dir="ltr" t-out="cert['amounts']['deferred']"/></dd>
+                        <dt><strong>Certified this period</strong></dt><dd><strong><bdi dir="ltr" t-out="cert['amounts']['certified']"/></strong></dd>
+                        <dt>Advance recovered</dt><dd><bdi dir="ltr" t-out="cert['amounts']['recovery']"/></dd>
+                        <dt>Invoice total</dt><dd><bdi dir="ltr" t-out="cert['amounts']['invoice']"/></dd>
+                        <dt>Retained, due later</dt><dd><bdi dir="ltr" t-out="cert['amounts']['retention']"/></dd>
+                        <dt><strong>Current installment</strong></dt><dd><strong><bdi dir="ltr" t-out="cert['amounts']['current']"/></strong></dd>
+                    </t>
+                </dl>
+
+                <form t-attf-action="/my/certificates/#{cert['id']}/decide" method="post" class="o_miqdar_review">
+                    <input type="hidden" name="csrf_token" t-att-value="request.csrf_token()"/>
+                    <input type="hidden" name="revision" t-att-value="typed.get('revision', cert['revision'])"/>
+                    <input type="hidden" name="digest" t-att-value="typed.get('digest', cert['digest'])"/>
+                    <h2>Quantities</h2>
+                    <p class="o_miqdar_quiet">Only the items requested in this period are listed.</p>
+                    <t t-foreach="cert['lines']" t-as="line">
+                        <fieldset t-if="line['requested_raw'] != '0'" t-att-class="'o_miqdar_line' + (' o_miqdar_pending' if line['status'] == 'pending' else '')">
+                            <legend><bdi dir="ltr" t-out="line['key']"/> <t t-out="line['name']"/></legend>
+                            <p t-if="line['status'] == 'pending'">This variation is not approved. It is shown for information and is excluded from the amount.</p>
+                            <dl class="o_miqdar_facts">
+                                <div><dt>Scope</dt><dd><bdi dir="ltr"><t t-out="line['scope']"/> <t t-out="line['unit']"/></bdi></dd></div>
+                                <div><dt>Certified before</dt><dd><bdi dir="ltr" t-out="line['prior']"/></dd></div>
+                                <div><dt>Requested now</dt><dd><bdi dir="ltr" t-out="line['requested']"/></dd></div>
+                                <div><dt>Covered by inspection</dt><dd><bdi dir="ltr" t-out="line['evidenced']"/></dd></div>
+                                <div><dt>Rate</dt><dd><bdi dir="ltr" t-out="line['rate']"/></dd></div>
+                                <div><dt>Requested amount</dt><dd><bdi dir="ltr" t-out="line['amount_requested']"/></dd></div>
+                                <div t-if="not cert['waiting']"><dt>Accepted</dt><dd><bdi dir="ltr" t-out="line['accepted']"/></dd></div>
+                            </dl>
+                            <p t-if="line['files']">Inspection files:
+                                <a t-foreach="line['files']" t-as="file" class="me-3" t-attf-href="/my/certificates/#{cert['id']}/files/#{file['id']}"><bdi t-out="file['name']"/></a>
+                            </p>
+                            <p t-if="not cert['waiting'] and line['reason']">Reason: <t t-out="line['reason_label']"/>. <bdi t-out="line['reason']"/></p>
+                            <t t-if="cert['waiting'] and line['status'] == 'approved'">
+                                <div class="row g-2">
+                                    <div class="col-12 col-md-3">
+                                        <label t-attf-for="qty_#{line['id']}">Accept (<bdi dir="ltr" t-out="line['unit']"/>)</label>
+                                        <input class="form-control" type="number" inputmode="decimal" min="0" required="required" t-att-max="line['limit']" t-att-step="line['step']"
+                                               t-attf-id="qty_#{line['id']}" t-attf-name="qty_#{line['id']}" t-att-value="typed.get('qty_%s' % line['id'], line['default'])" t-att-data-requested="line['requested_raw']"/>
+                                    </div>
+                                    <div class="col-12 col-md-4">
+                                        <label t-attf-for="code_#{line['id']}">Reason if lower</label>
+                                        <select class="form-select" t-attf-id="code_#{line['id']}" t-attf-name="code_#{line['id']}">
+                                            <option value="">Choose a reason</option>
+                                            <option t-foreach="cert['reasons']" t-as="reason" t-att-value="reason[0]" t-att-selected="'selected' if typed.get('code_%s' % line['id']) == reason[0] else None" t-out="reason[1]"/>
+                                        </select>
+                                    </div>
+                                    <div class="col-12 col-md-5">
+                                        <label t-attf-for="reason_#{line['id']}">Explanation</label>
+                                        <input class="form-control" type="text" maxlength="2000" dir="auto" t-attf-id="reason_#{line['id']}" t-attf-name="reason_#{line['id']}" t-att-value="typed.get('reason_%s' % line['id'], '')"/>
+                                    </div>
+                                </div>
+                            </t>
+                        </fieldset>
+                    </t>
+                    <t t-if="cert['waiting'] or stale">
+                        <label for="miqdar_note">Note to the contractor</label>
+                        <textarea id="miqdar_note" name="note" class="form-control" rows="3" maxlength="2000" dir="auto" t-out="typed.get('note', '')"/>
+                    </t>
+                    <div t-if="cert['waiting']" class="o_miqdar_actions">
+                        <p>Eligible for your review: <strong><bdi dir="ltr"><t t-out="cert['amounts']['eligible']"/> <t t-out="cert['currency']"/></bdi></strong></p>
+                        <button type="submit" name="decision" value="accepted" class="btn btn-primary">Accept these quantities</button>
+                        <button type="submit" name="decision" value="referred" class="btn btn-secondary" formnovalidate="formnovalidate">Ask for changes</button>
+                        <button type="submit" name="decision" value="declined" class="btn btn-outline-danger" formnovalidate="formnovalidate">Decline the certificate</button>
+                        <p class="o_miqdar_quiet">A note is required when you ask for changes or decline.</p>
+                    </div>
+                </form>
+
+                <p t-if="cert['note'] and not cert['waiting']">Your note: <bdi t-out="cert['note']"/></p>
+                <section t-if="cert['documents']">
+                    <h2>Issued document</h2>
+                    <a t-if="'en' in cert['documents']" class="btn btn-secondary me-2" t-attf-href="/my/certificates/#{cert['id']}/document/en" lang="en">English PDF</a>
+                    <a t-if="'ar' in cert['documents']" class="btn btn-secondary" t-attf-href="/my/certificates/#{cert['id']}/document/ar" lang="ar">نسخة عربية PDF</a>
+                </section>
+                <section t-if="cert['invoice']">
+                    <h2>Settlement on <bdi dir="ltr" t-out="cert['invoice']['as_of']"/></h2>
+                    <p t-if="cert['invoice']['reversed']" class="alert alert-info" role="status">This invoice was reversed. The issued certificate is unchanged.</p>
+                    <dl class="o_miqdar_pairs">
+                        <dt>Invoice</dt><dd><bdi dir="ltr" t-out="cert['invoice']['number']"/></dd>
+                        <dt>Current installment, open (due <bdi dir="ltr" t-out="cert['current_due']"/>)</dt><dd><bdi dir="ltr" t-out="cert['invoice']['current_open']"/></dd>
+                        <dt>Retained installment, open (due <bdi dir="ltr" t-out="cert['retention_due']"/>)</dt><dd><bdi dir="ltr" t-out="cert['invoice']['retained_open']"/></dd>
+                        <dt><strong>Open on this invoice</strong></dt><dd><strong><bdi dir="ltr" t-out="cert['invoice']['open']"/></strong></dd>
+                    </dl>
+                </section>
+            </div>
+        </t>
+    </template>
+</odoo>

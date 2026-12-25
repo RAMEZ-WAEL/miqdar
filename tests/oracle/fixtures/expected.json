@@ -1,0 +1,17 @@
+{
+  "currency": "AED",
+  "scale": 2,
+  "amount_unit": "minor",
+  "C-002": {
+    "scope": 105000000, "prior": 30000000, "request": 22000000,
+    "pending": 3000000, "deferred": 2000000, "gross": 17000000,
+    "cumulative": 47000000, "advance": 3000000, "retention": 1000000,
+    "invoice": 14000000, "current": 13000000
+  },
+  "C-003": {
+    "scope": 108000000, "prior": 47000000, "request": 5000000,
+    "pending": 0, "deferred": 0, "gross": 5000000,
+    "cumulative": 52000000, "advance": 0, "retention": 0,
+    "invoice": 5000000, "current": 5000000
+  }
+}

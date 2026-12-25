@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 48" width="180" height="48" role="img" aria-label="Miqdar demo logo">
+  <path fill="#1f6f63" d="M4 36h8v8H4zm10-12h8v20h-8zm10-10h8v30h-8zm10-10h8v40h-8z"/>
+  <text x="52" y="30" font-family="Noto Sans, sans-serif" font-size="22" font-weight="700" fill="#1c2730">Miqdar</text>
+  <text x="53" y="43" font-family="Noto Sans, sans-serif" font-size="10" fill="#4a5560">demo contractor</text>
+</svg>

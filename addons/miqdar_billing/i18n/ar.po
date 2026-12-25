@@ -1,0 +1,811 @@
+# Arabic translation of Odoo module
+# This file contains the translation of the following modules:
+# 	* miqdar_billing
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+
+#. module: miqdar_billing
+#. odoo-python
+#: code:addons/miqdar_billing/models/account_move.py:0
+#, python-format
+msgid "%s bills measured work without a certificate. Invoice it from the certificate instead."
+msgstr "‏%s تفوتر عملًا مقيسًا دون شهادة. أصدر الفاتورة من الشهادة."
+
+#. module: miqdar_billing
+#. odoo-python
+#: code:addons/miqdar_billing/models/certificate.py:0
+#, python-format
+msgid "%s differs from the certified quantity or rate."
+msgstr "‏%s يختلف عن الكمية المعتمدة أو السعر."
+
+#. module: miqdar_billing
+#. odoo-python
+#: code:addons/miqdar_billing/models/account_move.py:0
+#, python-format
+msgid "%s was replaced and cannot be posted."
+msgstr "استُبدلت %s ولا يمكن ترحيلها."
+
+#. module: miqdar_billing
+#: model_terms:ir.actions.act_window,help:miqdar_billing.action_to_invoice
+msgid "A certificate appears here after the controller certifies it."
+msgstr "تظهر الشهادة هنا بعد أن يعتمدها المراقب التجاري."
+
+#. module: miqdar_billing
+#. odoo-python
+#: code:addons/miqdar_billing/models/certificate.py:0
+msgid "A certified line is missing from the invoice."
+msgstr "بند معتمد غير موجود في الفاتورة."
+
+#. module: miqdar_billing
+#. odoo-python
+#: code:addons/miqdar_billing/models/retention_release.py:0
+msgid "A release is final."
+msgstr "قرار الإفراج نهائي."
+
+#. module: miqdar_billing
+#. odoo-python
+#: code:addons/miqdar_billing/models/retention_release.py:0
+msgid "A release stays on record."
+msgstr "قرار الإفراج يبقى في السجل."
+
+#. module: miqdar_billing
+#: model:ir.model.fields,field_description:miqdar_billing.field_miqdar_contract__accountant_id
+msgid "Accountant"
+msgstr "المحاسب"
+
+#. module: miqdar_billing
+#. odoo-python
+#: code:addons/miqdar_billing/models/contract.py:0
+msgid "Activate the measured contract first."
+msgstr "فعّل عقد القياس أولًا."
+
+#. module: miqdar_billing
+#: model:ir.model.fields,field_description:miqdar_billing.field_miqdar_contract__advance_received
+msgid "Advance Received"
+msgstr "المحصّل من الدفعة المقدمة"
+
+#. module: miqdar_billing
+#: model:ir.model.fields,field_description:miqdar_billing.field_miqdar_contract__advance_move_id
+#: model_terms:ir.ui.view,arch_db:miqdar_billing.contract_form_billing
+msgid "Advance invoice"
+msgstr "فاتورة الدفعة المقدمة"
+
+#. module: miqdar_billing
+#. odoo-python
+#: code:addons/miqdar_billing/models/certificate.py:0
+#, python-format
+msgid "Advance recovered, from invoice %s"
+msgstr "استرداد الدفعة المقدمة من الفاتورة %s"
+
+#. module: miqdar_billing
+#: model:ir.model.fields,field_description:miqdar_billing.field_miqdar_retention_release__amount
+msgid "Amount"
+msgstr "المبلغ"
+
+#. module: miqdar_billing
+#: model_terms:ir.ui.view,arch_db:miqdar_billing.certificate_form_billing
+msgid "Billing"
+msgstr "الفوترة"
+
+#. module: miqdar_billing
+#: model:ir.model.fields,field_description:miqdar_billing.field_miqdar_certificate__billing_link_ids
+msgid "Billing Link"
+msgstr "روابط الفوترة"
+
+#. module: miqdar_billing
+#: model:ir.model.fields,field_description:miqdar_billing.field_miqdar_certificate__billing_problem
+msgid "Billing Problem"
+msgstr "مشكلة الفوترة"
+
+#. module: miqdar_billing
+#: model:ir.model.fields,field_description:miqdar_billing.field_miqdar_certificate__billing_state
+msgid "Billing State"
+msgstr "حالة الفوترة"
+
+#. module: miqdar_billing
+#: model:ir.model.fields,field_description:miqdar_billing.field_miqdar_opening_check__content
+msgid "CSV file"
+msgstr "ملف CSV"
+
+#. module: miqdar_billing
+#. odoo-python
+#: code:addons/miqdar_billing/models/certificate.py:0
+msgid "Cancel the draft or reverse the posted invoice first."
+msgstr "ألغِ المسودة أو اعكس الفاتورة المرحّلة أولًا."
+
+#. module: miqdar_billing
+#: model:ir.model.fields,field_description:miqdar_billing.field_miqdar_billing_link__certificate_id
+#: model:ir.model.fields,field_description:miqdar_billing.field_miqdar_reissue__certificate_id
+#: model:ir.model.fields,field_description:miqdar_billing.field_miqdar_retention_release__certificate_id
+msgid "Certificate"
+msgstr "الشهادة"
+
+#. module: miqdar_billing
+#: model:ir.model,name:miqdar_billing.model_miqdar_billing_link
+msgid "Certificate invoice"
+msgstr "فاتورة الشهادة"
+
+#. module: miqdar_billing
+#. odoo-python
+#: code:addons/miqdar_billing/models/contract.py:0
+msgid "Certificates already recovered part of the advance. Review them first."
+msgstr "استردت الشهادات جزءًا من الدفعة المقدمة. راجعها أولًا."
+
+#. module: miqdar_billing
+#: model:ir.actions.act_window,name:miqdar_billing.action_to_invoice
+#: model:ir.ui.menu,name:miqdar_billing.menu_to_invoice
+msgid "Certificates to invoice"
+msgstr "شهادات للفوترة"
+
+#. module: miqdar_billing
+#: model:ir.model.fields,field_description:miqdar_billing.field_miqdar_opening_check_row__check_id
+msgid "Check"
+msgstr "الفحص"
+
+#. module: miqdar_billing
+#: model:ir.model.fields,field_description:miqdar_billing.field_miqdar_billing_link__company_id
+#: model:ir.model.fields,field_description:miqdar_billing.field_miqdar_opening_check__company_id
+#: model:ir.model.fields,field_description:miqdar_billing.field_miqdar_opening_check_row__company_id
+#: model:ir.model.fields,field_description:miqdar_billing.field_miqdar_retention_release__company_id
+msgid "Company"
+msgstr "الشركة"
+
+#. module: miqdar_billing
+#: model_terms:ir.actions.act_window,help:miqdar_billing.action_opening
+msgid "Compare an opening balance"
+msgstr "قارن رصيدًا افتتاحيًا"
+
+#. module: miqdar_billing
+#: model_terms:ir.ui.view,arch_db:miqdar_billing.opening_form
+msgid "Compare with Odoo"
+msgstr "مقارنة مع أودو"
+
+#. module: miqdar_billing
+#: model:ir.model.fields.selection,name:miqdar_billing.selection__miqdar_opening_check__state__previewed
+msgid "Compared"
+msgstr "تمت المقارنة"
+
+#. module: miqdar_billing
+#: model_terms:ir.ui.view,arch_db:miqdar_billing.opening_form
+msgid "Confirm the match"
+msgstr "تأكيد التطابق"
+
+#. module: miqdar_billing
+#: model:ir.model.fields.selection,name:miqdar_billing.selection__miqdar_opening_check__state__confirmed
+msgid "Confirmed"
+msgstr "مؤكد"
+
+#. module: miqdar_billing
+#: model:ir.model.fields,field_description:miqdar_billing.field_miqdar_opening_check__confirmed_at
+msgid "Confirmed At"
+msgstr "وقت التأكيد"
+
+#. module: miqdar_billing
+#: model:ir.model.fields,field_description:miqdar_billing.field_miqdar_opening_check__confirmed_by_id
+msgid "Confirmed By"
+msgstr "أكّده"
+
+#. module: miqdar_billing
+#: model:ir.model.fields,field_description:miqdar_billing.field_miqdar_billing_link__contract_id
+#: model:ir.model.fields,field_description:miqdar_billing.field_miqdar_opening_check__contract_id
+#: model:ir.model.fields,field_description:miqdar_billing.field_miqdar_retention_release__contract_id
+msgid "Contract"
+msgstr "العقد"
+
+#. module: miqdar_billing
+#: model_terms:ir.ui.view,arch_db:miqdar_billing.contract_form_billing
+msgid "Create advance invoice"
+msgstr "إنشاء فاتورة الدفعة المقدمة"
+
+#. module: miqdar_billing
+#: model_terms:ir.ui.view,arch_db:miqdar_billing.certificate_form_billing
+msgid "Create draft invoice"
+msgstr "إنشاء مسودة الفاتورة"
+
+#. module: miqdar_billing
+#: model_terms:ir.ui.view,arch_db:miqdar_billing.reissue_form
+msgid "Create the replacement"
+msgstr "إنشاء البديل"
+
+#. module: miqdar_billing
+#. odoo-python
+#: code:addons/miqdar_billing/models/certificate.py:0
+msgid "Cumulative rounding of measured quantities"
+msgstr "فرق التقريب التراكمي للكميات المقيسة"
+
+#. module: miqdar_billing
+#: model:ir.model.fields,field_description:miqdar_billing.field_miqdar_retention_release__currency_id
+msgid "Currency"
+msgstr "العملة"
+
+#. module: miqdar_billing
+#. odoo-python
+#: code:addons/miqdar_billing/models/certificate.py:0
+msgid "Current installment, open"
+msgstr "القسط الحالي، المفتوح"
+
+#. module: miqdar_billing
+#: model:ir.model.fields,field_description:miqdar_billing.field_miqdar_opening_check__difference_count
+msgid "Difference Count"
+msgstr "عدد الفروق"
+
+#. module: miqdar_billing
+#: model_terms:ir.ui.view,arch_db:miqdar_billing.reissue_form
+msgid "Discard"
+msgstr "تجاهل"
+
+#. module: miqdar_billing
+#: model:ir.model.fields.selection,name:miqdar_billing.selection__miqdar_certificate__billing_state__draft
+msgid "Draft invoice"
+msgstr "فاتورة مسودة"
+
+#. module: miqdar_billing
+#: model:ir.model.fields,field_description:miqdar_billing.field_miqdar_opening_check_row__external_id
+msgid "External ID"
+msgstr "المعرّف الخارجي"
+
+#. module: miqdar_billing
+#: model:ir.model.fields,field_description:miqdar_billing.field_miqdar_opening_check_row__field
+msgid "Figure"
+msgstr "الرقم"
+
+#. module: miqdar_billing
+#: model:ir.model.fields,field_description:miqdar_billing.field_miqdar_opening_check__name
+msgid "File name"
+msgstr "اسم الملف"
+
+#. module: miqdar_billing
+#. odoo-python
+#: code:addons/miqdar_billing/models/certificate.py:0
+msgid "Give a reason for the replacement."
+msgstr "اذكر سبب الاستبدال."
+
+#. module: miqdar_billing
+#. odoo-python
+#: code:addons/miqdar_billing/models/opening_check.py:0
+msgid "Give one row for each document, without repeats."
+msgstr "اكتب صفًا واحدًا لكل مستند دون تكرار."
+
+#. module: miqdar_billing
+#: model:ir.model.fields,field_description:miqdar_billing.field_miqdar_opening_check_row__native_value
+msgid "In Odoo"
+msgstr "في أودو"
+
+#. module: miqdar_billing
+#: model:ir.model.fields,field_description:miqdar_billing.field_miqdar_opening_check_row__legacy_value
+msgid "In the file"
+msgstr "في الملف"
+
+#. module: miqdar_billing
+#: model_terms:ir.ui.view,arch_db:miqdar_billing.contract_form_billing
+msgid "Internal reconciliation"
+msgstr "المطابقة الداخلية"
+
+#. module: miqdar_billing
+#: model:ir.model.fields,field_description:miqdar_billing.field_miqdar_certificate__invoice_id
+msgid "Invoice"
+msgstr "الفاتورة"
+
+#. module: miqdar_billing
+#: model:ir.model.fields,field_description:miqdar_billing.field_miqdar_billing_link__invoice_date
+msgid "Invoice Date"
+msgstr "تاريخ الفاتورة"
+
+#. module: miqdar_billing
+#: model:ir.model.fields.selection,name:miqdar_billing.selection__miqdar_certificate__billing_state__cancelled
+msgid "Invoice cancelled"
+msgstr "الفاتورة ملغاة"
+
+#. module: miqdar_billing
+#: model:ir.model.fields.selection,name:miqdar_billing.selection__miqdar_certificate__billing_state__reversed
+msgid "Invoice reversed"
+msgstr "الفاتورة معكوسة"
+
+#. module: miqdar_billing
+#. odoo-python
+#: code:addons/miqdar_billing/models/sale_order.py:0
+msgid "Invoice the advance of one measured contract at a time."
+msgstr "أصدر فاتورة الدفعة المقدمة لعقد قياس واحد في كل مرة."
+
+#. module: miqdar_billing
+#: model:ir.model.fields,field_description:miqdar_billing.field_miqdar_billing_link__is_current
+msgid "Is Current"
+msgstr "سارٍ"
+
+#. module: miqdar_billing
+#: model:res.groups,name:miqdar_billing.group_accountant
+msgid "Measured contracts accountant"
+msgstr "محاسب عقود القياس"
+
+#. module: miqdar_billing
+#: model:ir.model.fields,field_description:miqdar_billing.field_miqdar_billing_link__move_id
+msgid "Move"
+msgstr "القيد"
+
+#. module: miqdar_billing
+#: model:ir.model.fields.selection,name:miqdar_billing.selection__miqdar_certificate__billing_state__exception
+msgid "Needs review"
+msgstr "يحتاج مراجعة"
+
+#. module: miqdar_billing
+#: model:ir.model.fields.selection,name:miqdar_billing.selection__miqdar_opening_check__state__new
+msgid "New"
+msgstr "جديد"
+
+#. module: miqdar_billing
+#: model:ir.model.fields.selection,name:miqdar_billing.selection__miqdar_certificate__billing_state__none
+msgid "Not invoiced"
+msgstr "لم تُفوتر"
+
+#. module: miqdar_billing
+#: model:ir.model.fields,field_description:miqdar_billing.field_miqdar_retention_release__note
+msgid "Note"
+msgstr "ملاحظة"
+
+#. module: miqdar_billing
+#. odoo-python
+#: code:addons/miqdar_billing/models/certificate.py:0
+msgid "Nothing is payable on this certificate, so no invoice is needed."
+msgstr "لا يوجد مبلغ مستحق في هذه الشهادة، فلا حاجة إلى فاتورة."
+
+#. module: miqdar_billing
+#: model:ir.model.fields.selection,name:miqdar_billing.selection__miqdar_certificate__billing_state__nothing
+#: model_terms:ir.actions.act_window,help:miqdar_billing.action_to_invoice
+msgid "Nothing to invoice"
+msgstr "لا شيء للفوترة"
+
+#. module: miqdar_billing
+#. odoo-python
+#: code:addons/miqdar_billing/models/certificate.py:0
+msgid "Odoo built a different invoice, so nothing was saved:"
+msgstr "أنشأ أودو فاتورة مختلفة، فلم يُحفظ شيء:"
+
+#. module: miqdar_billing
+#. odoo-python
+#: code:addons/miqdar_billing/models/certificate.py:0
+msgid "One invoice line points to several order lines."
+msgstr "أحد بنود الفاتورة مرتبط بأكثر من بند في أمر البيع."
+
+#. module: miqdar_billing
+#. odoo-python
+#: code:addons/miqdar_billing/models/certificate.py:0
+#, python-format
+msgid "Only %s is left to release."
+msgstr "المتبقي للإفراج هو %s فقط."
+
+#. module: miqdar_billing
+#. odoo-python
+#: code:addons/miqdar_billing/models/certificate.py:0
+msgid "Only a certified certificate can be invoiced."
+msgstr "لا تُفوتر إلا شهادة معتمدة."
+
+#. module: miqdar_billing
+#: model:ir.model.fields,help:miqdar_billing.field_miqdar_billing_link__is_current
+msgid "Only one invoice bills a certificate at any time."
+msgstr "فاتورة واحدة فقط لكل شهادة في أي وقت."
+
+#. module: miqdar_billing
+#: model:ir.model.fields,field_description:miqdar_billing.field_miqdar_contract__open_balance
+msgid "Open Balance"
+msgstr "الرصيد المتبقي"
+
+#. module: miqdar_billing
+#: model_terms:ir.ui.view,arch_db:miqdar_billing.certificate_form_billing
+msgid "Open invoice"
+msgstr "فتح الفاتورة"
+
+#. module: miqdar_billing
+#. odoo-python
+#: code:addons/miqdar_billing/models/certificate.py:0
+msgid "Open on another invoice"
+msgstr "المفتوح في فاتورة أخرى"
+
+#. module: miqdar_billing
+#. odoo-python
+#: code:addons/miqdar_billing/models/certificate.py:0
+msgid "Open on the whole contract"
+msgstr "الرصيد المتبقي على العقد كله"
+
+#. module: miqdar_billing
+#. odoo-python
+#: code:addons/miqdar_billing/models/certificate.py:0
+msgid "Open on this invoice"
+msgstr "الرصيد المتبقي من هذه الفاتورة"
+
+#. module: miqdar_billing
+#: model:ir.model,name:miqdar_billing.model_miqdar_opening_check
+#: model_terms:ir.ui.view,arch_db:miqdar_billing.opening_form
+msgid "Opening balance check"
+msgstr "فحص الرصيد الافتتاحي"
+
+#. module: miqdar_billing
+#: model:ir.actions.act_window,name:miqdar_billing.action_opening
+#: model:ir.ui.menu,name:miqdar_billing.menu_opening
+#: model_terms:ir.ui.view,arch_db:miqdar_billing.opening_list
+msgid "Opening balance checks"
+msgstr "فحوص الأرصدة الافتتاحية"
+
+#. module: miqdar_billing
+#: model:ir.model,name:miqdar_billing.model_miqdar_opening_check_row
+msgid "Opening balance difference"
+msgstr "فرق في الرصيد الافتتاحي"
+
+#. module: miqdar_billing
+#: model:ir.model.fields.selection,name:miqdar_billing.selection__miqdar_certificate__billing_state__paid
+msgid "Paid"
+msgstr "مدفوعة"
+
+#. module: miqdar_billing
+#: model:ir.model.fields.selection,name:miqdar_billing.selection__miqdar_certificate__billing_state__partial
+msgid "Partly paid"
+msgstr "مدفوعة جزئيًا"
+
+#. module: miqdar_billing
+#: model:ir.model.fields.selection,name:miqdar_billing.selection__miqdar_certificate__billing_state__open
+msgid "Posted, open"
+msgstr "مرحّلة ومفتوحة"
+
+#. module: miqdar_billing
+#: model:ir.model.fields,field_description:miqdar_billing.field_miqdar_billing_link__reason
+#: model:ir.model.fields,field_description:miqdar_billing.field_miqdar_reissue__reason
+msgid "Reason"
+msgstr "السبب"
+
+#. module: miqdar_billing
+#: model_terms:ir.ui.view,arch_db:miqdar_billing.certificate_form_billing
+msgid "Receive current installment"
+msgstr "تحصيل القسط الحالي"
+
+#. module: miqdar_billing
+#: model_terms:ir.ui.view,arch_db:miqdar_billing.certificate_form_billing
+msgid "Receive retention"
+msgstr "تحصيل المحتجز"
+
+#. module: miqdar_billing
+#. odoo-python
+#: code:addons/miqdar_billing/models/certificate.py:0
+msgid "Received for the current installment"
+msgstr "المقبوض من القسط الحالي"
+
+#. module: miqdar_billing
+#. odoo-python
+#: code:addons/miqdar_billing/models/certificate.py:0
+msgid "Received for the retained installment"
+msgstr "المقبوض من المبلغ المحتجز"
+
+#. module: miqdar_billing
+#. odoo-python
+#: code:addons/miqdar_billing/models/certificate.py:0
+msgid "Register a receipt"
+msgstr "تسجيل مقبوضات"
+
+#. module: miqdar_billing
+#: model:ir.model.fields,field_description:miqdar_billing.field_miqdar_certificate__release_ids
+msgid "Release"
+msgstr "الإفراج"
+
+#. module: miqdar_billing
+#: model:ir.model.constraint,message:miqdar_billing.constraint_miqdar_retention_release_positive
+msgid "Release an amount above zero."
+msgstr "أدخل مبلغ إفراج أكبر من صفر."
+
+#. module: miqdar_billing
+#: model_terms:ir.ui.view,arch_db:miqdar_billing.certificate_form_billing
+msgid "Release retention"
+msgstr "الإفراج عن المحتجز"
+
+#. module: miqdar_billing
+#: model:ir.model.fields,field_description:miqdar_billing.field_miqdar_retention_release__released_by_id
+msgid "Released By"
+msgstr "أفرج عنه"
+
+#. module: miqdar_billing
+#: model:ir.model.fields,field_description:miqdar_billing.field_miqdar_retention_release__released_on
+msgid "Released On"
+msgstr "تاريخ الإفراج"
+
+#. module: miqdar_billing
+#: model:ir.model,name:miqdar_billing.model_miqdar_reissue
+msgid "Replace an invoice"
+msgstr "استبدال فاتورة"
+
+#. module: miqdar_billing
+#: model_terms:ir.ui.view,arch_db:miqdar_billing.certificate_form_billing
+msgid "Replace invoice"
+msgstr "استبدال الفاتورة"
+
+#. module: miqdar_billing
+#: model:ir.actions.act_window,name:miqdar_billing.action_reissue
+#: model_terms:ir.ui.view,arch_db:miqdar_billing.reissue_form
+msgid "Replace the invoice"
+msgstr "استبدال الفاتورة"
+
+#. module: miqdar_billing
+#: model:ir.model.fields,field_description:miqdar_billing.field_miqdar_billing_link__replaces_id
+msgid "Replaces"
+msgstr "يحل محل"
+
+#. module: miqdar_billing
+#. odoo-python
+#: code:addons/miqdar_billing/models/certificate.py:0
+msgid "Retained installment, open"
+msgstr "القسط المحتجز، المفتوح"
+
+#. module: miqdar_billing
+#. odoo-python
+#: code:addons/miqdar_billing/models/contract.py:0
+#, python-format
+msgid "Retention of %s falls due"
+msgstr "يقترب استحقاق المحتجز من %s"
+
+#. module: miqdar_billing
+#: model:ir.model,name:miqdar_billing.model_miqdar_retention_release
+msgid "Retention release"
+msgstr "الإفراج عن المحتجز"
+
+#. module: miqdar_billing
+#: model:ir.model.fields,field_description:miqdar_billing.field_miqdar_opening_check__row_ids
+#: model:ir.model.fields,field_description:miqdar_billing.field_miqdar_opening_check_row__number
+msgid "Row"
+msgstr "الصف"
+
+#. module: miqdar_billing
+#. odoo-python
+#: code:addons/miqdar_billing/models/opening_check.py:0
+msgid "Save the file as UTF-8 CSV."
+msgstr "احفظ الملف بصيغة CSV وترميز UTF-8."
+
+#. module: miqdar_billing
+#: model:ir.model.fields,field_description:miqdar_billing.field_miqdar_opening_check__sha256
+msgid "Sha256"
+msgstr "بصمة SHA-256"
+
+#. module: miqdar_billing
+#: model:ir.model.fields,field_description:miqdar_billing.field_miqdar_opening_check__state
+msgid "State"
+msgstr "الحالة"
+
+#. module: miqdar_billing
+#. odoo-python
+#: code:addons/miqdar_billing/models/contract.py:0
+#, python-format
+msgid "The advance invoice already exists: %s"
+msgstr "فاتورة الدفعة المقدمة موجودة من قبل: %s"
+
+#. module: miqdar_billing
+#. odoo-python
+#: code:addons/miqdar_billing/models/sale_order.py:0
+msgid "The advance invoice differs from the agreed amount, so nothing was saved."
+msgstr "تختلف فاتورة الدفعة المقدمة عن المبلغ المتفق عليه، فلم يُحفظ شيء."
+
+#. module: miqdar_billing
+#. odoo-python
+#: code:addons/miqdar_billing/models/contract.py:0
+msgid "The advance must be one fixed amount, equal to the agreed advance."
+msgstr "يجب أن تكون الدفعة المقدمة مبلغًا ثابتًا واحدًا يساوي المتفق عليه."
+
+#. module: miqdar_billing
+#. odoo-python
+#: code:addons/miqdar_billing/models/certificate.py:0
+msgid "The advance must sit on exactly one down payment line of the order."
+msgstr "يجب أن تكون الدفعة المقدمة في بند دفعة مقدمة واحد فقط في أمر البيع."
+
+#. module: miqdar_billing
+#. odoo-python
+#: code:addons/miqdar_billing/models/certificate.py:0
+msgid "The advance recovery line is missing."
+msgstr "بند استرداد الدفعة المقدمة غير موجود."
+
+#. module: miqdar_billing
+#. odoo-python
+#: code:addons/miqdar_billing/models/certificate.py:0
+msgid "The controller has not released this retention yet."
+msgstr "لم يفرج المراقب التجاري عن هذا المحتجز بعد."
+
+#. module: miqdar_billing
+#. odoo-python
+#: code:addons/miqdar_billing/models/certificate.py:0
+msgid "The document type, customer, company or currency changed."
+msgstr "تغيّر نوع المستند أو العميل أو الشركة أو العملة."
+
+#. module: miqdar_billing
+#. odoo-python
+#: code:addons/miqdar_billing/models/certificate.py:0
+msgid "The due dates or installments differ from the certificate."
+msgstr "تختلف تواريخ الاستحقاق أو الأقساط عن الشهادة."
+
+#. module: miqdar_billing
+#. odoo-python
+#: code:addons/miqdar_billing/models/certificate.py:0
+msgid "The earlier invoice was cancelled or reversed. Reissue it with a reason."
+msgstr "أُلغيت الفاتورة السابقة أو عُكست. أعد إصدارها مع ذكر السبب."
+
+#. module: miqdar_billing
+#. odoo-python
+#: code:addons/miqdar_billing/models/opening_check.py:0
+msgid "The file changed since the comparison. Compare it again."
+msgstr "تغيّر الملف بعد المقارنة. قارنه من جديد."
+
+#. module: miqdar_billing
+#. odoo-python
+#: code:addons/miqdar_billing/models/opening_check.py:0
+#, python-format
+msgid "The file still has %s differences. Nothing was confirmed."
+msgstr "عدد الفروق المتبقية في الملف: %s. لم يُؤكد شيء."
+
+#. module: miqdar_billing
+#. odoo-python
+#: code:addons/miqdar_billing/models/opening_check.py:0
+#, python-format
+msgid "The first row must be exactly: %s"
+msgstr "يجب أن يكون الصف الأول بالضبط: %s"
+
+#. module: miqdar_billing
+#. odoo-python
+#: code:addons/miqdar_billing/models/certificate.py:0
+msgid "The invoice carries a tax, which this product does not support."
+msgstr "في الفاتورة ضريبة، وهذا المنتج لا يدعمها."
+
+#. module: miqdar_billing
+#. odoo-python
+#: code:addons/miqdar_billing/models/certificate.py:0
+msgid "The invoice date changed."
+msgstr "تغيّر تاريخ الفاتورة."
+
+#. module: miqdar_billing
+#. odoo-python
+#: code:addons/miqdar_billing/models/certificate.py:0
+msgid "The invoice has lines that are not part of the certificate."
+msgstr "في الفاتورة بنود ليست من الشهادة."
+
+#. module: miqdar_billing
+#: model_terms:ir.ui.view,arch_db:miqdar_billing.certificate_form_billing
+msgid "The invoice no longer matches this certificate."
+msgstr "لم تعد الفاتورة تطابق هذه الشهادة."
+
+#. module: miqdar_billing
+#. odoo-python
+#: code:addons/miqdar_billing/models/certificate.py:0
+msgid "The invoice total differs from the certificate."
+msgstr "إجمالي الفاتورة يختلف عن الشهادة."
+
+#. module: miqdar_billing
+#: model_terms:ir.ui.view,arch_db:miqdar_billing.certificate_form_billing
+msgid "The invoice was cancelled or reversed. The certificate and its issued document are unchanged."
+msgstr "أُلغيت الفاتورة أو عُكست. الشهادة ومستندها الصادر لم يتغيرا."
+
+#. module: miqdar_billing
+#. odoo-python
+#: code:addons/miqdar_billing/models/billing_link.py:0
+msgid "The link between a certificate and its invoice stays on record."
+msgstr "يبقى الرابط بين الشهادة وفاتورتها في السجل."
+
+#. module: miqdar_billing
+#. odoo-python
+#: code:addons/miqdar_billing/models/certificate.py:0
+msgid "The recovered advance differs from the certificate."
+msgstr "المسترد من الدفعة المقدمة يختلف عن الشهادة."
+
+#. module: miqdar_billing
+#. odoo-python
+#: code:addons/miqdar_billing/models/certificate.py:0
+#, python-format
+msgid "The retention falls due on %s."
+msgstr "يستحق المحتجز في %s."
+
+#. module: miqdar_billing
+#. odoo-python
+#: code:addons/miqdar_billing/models/certificate.py:0
+msgid "There is no posted invoice with a retained installment."
+msgstr "لا توجد فاتورة مرحّلة بها قسط محتجز."
+
+#. module: miqdar_billing
+#. odoo-python
+#: code:addons/miqdar_billing/models/certificate.py:0
+msgid "There is nothing open on this installment."
+msgstr "لا يوجد مبلغ مفتوح في هذا القسط."
+
+#. module: miqdar_billing
+#. odoo-python
+#: code:addons/miqdar_billing/models/sale_order.py:0
+#, python-format
+msgid "These orders are billed from certificates: %s. Remove them from the selection."
+msgstr "هذه الأوامر تُفوتر من الشهادات: %s. أزلها من التحديد."
+
+#. module: miqdar_billing
+#: model:ir.model.constraint,message:miqdar_billing.constraint_miqdar_billing_link_one_current
+msgid "This certificate already has an invoice."
+msgstr "لهذه الشهادة فاتورة بالفعل."
+
+#. module: miqdar_billing
+#: model_terms:ir.ui.view,arch_db:miqdar_billing.opening_form
+msgid "This check never posts an entry. It compares legacy figures with documents that already exist."
+msgstr "هذا الفحص لا ينشئ أي قيد. يقارن الأرقام السابقة بمستندات موجودة بالفعل."
+
+#. module: miqdar_billing
+#. odoo-python
+#: code:addons/miqdar_billing/models/opening_check.py:0
+msgid "This file was already confirmed."
+msgstr "أُكّد هذا الملف من قبل."
+
+#. module: miqdar_billing
+#: model:ir.model.constraint,message:miqdar_billing.constraint_miqdar_billing_link_move_unique
+msgid "This invoice already bills another certificate."
+msgstr "هذه الفاتورة تخص شهادة أخرى."
+
+#. module: miqdar_billing
+#. odoo-python
+#: code:addons/miqdar_billing/models/opening_check.py:0
+#: model:ir.model.constraint,message:miqdar_billing.constraint_miqdar_opening_check_confirmed_once
+msgid "This opening file was already confirmed."
+msgstr "أُكّد هذا الملف الافتتاحي من قبل."
+
+#. module: miqdar_billing
+#: model:res.groups,comment:miqdar_billing.group_accountant
+msgid "Turns certified events into native invoices and registers receipts."
+msgstr "يحوّل الشهادات المعتمدة إلى فواتير أصلية في أودو ويسجل المقبوضات."
+
+#. module: miqdar_billing
+#: model_terms:ir.actions.act_window,help:miqdar_billing.action_opening
+msgid "Upload the legacy figures. The check never posts an entry."
+msgstr "ارفع الأرقام القديمة. هذا الفحص لا يرحّل أي قيد."
+
+#. module: miqdar_billing
+#: model_terms:ir.ui.view,arch_db:miqdar_billing.reissue_form
+msgid "Why the earlier invoice was cancelled or reversed"
+msgstr "لماذا أُلغيت الفاتورة السابقة أو عُكست"
+
+#. module: miqdar_billing
+#. odoo-python
+#: code:addons/miqdar_billing/models/certificate.py:0
+msgid "You certified this work, so another person must invoice it."
+msgstr "أنت من اعتمد هذا العمل، لذلك يجب أن يفوتره شخص آخر."
+
+#. module: miqdar_billing
+#. odoo-python
+#: code:addons/miqdar_billing/models/certificate.py:0
+#, python-format
+msgid "due %(date)s, %(state)s"
+msgstr "يستحق في %(date)s، %(state)s"
+
+#. module: miqdar_billing
+#. odoo-python
+#: code:addons/miqdar_billing/models/certificate.py:0
+msgid "due today"
+msgstr "يستحق اليوم"
+
+#. module: miqdar_billing
+#. odoo-python
+#: code:addons/miqdar_billing/models/opening_check.py:0
+msgid "missing"
+msgstr "غير موجود"
+
+#. module: miqdar_billing
+#. odoo-python
+#: code:addons/miqdar_billing/models/opening_check.py:0
+msgid "no such document"
+msgstr "لا يوجد مستند بهذا المعرّف"
+
+#. module: miqdar_billing
+#. odoo-python
+#: code:addons/miqdar_billing/models/certificate.py:0
+msgid "not due yet"
+msgstr "لم يستحق بعد"
+
+#. module: miqdar_billing
+#. odoo-python
+#: code:addons/miqdar_billing/models/certificate.py:0
+msgid "overdue"
+msgstr "متأخر"
+
+#. module: miqdar_billing
+#. odoo-python
+#: code:addons/miqdar_billing/models/certificate.py:0
+msgid "settled"
+msgstr "مسدد"

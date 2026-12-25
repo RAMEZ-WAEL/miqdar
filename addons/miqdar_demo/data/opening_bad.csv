@@ -1,0 +1,2 @@
+external_id,certificate,certified,recovered,invoice_total,current,retained,current_open,retained_open
+__import__.miqdar_review_c001_invoice,C-001,300000.00,50000.00,250000.00,220000.00,30000.00,0.00,30000.00

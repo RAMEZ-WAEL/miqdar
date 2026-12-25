@@ -1,0 +1,299 @@
+# Arabic translation of Odoo module
+# This file contains the translation of the following modules:
+# 	* miqdar_portal
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+
+#. module: miqdar_portal
+#: model_terms:ir.ui.view,arch_db:miqdar_portal.certificate_page
+msgid ", revision"
+msgstr "، المراجعة"
+
+#. module: miqdar_portal
+#: model_terms:ir.ui.view,arch_db:miqdar_portal.certificate_page
+msgid ". All amounts in"
+msgstr ". جميع المبالغ بعملة"
+
+#. module: miqdar_portal
+#: model_terms:ir.ui.view,arch_db:miqdar_portal.certificate_page
+msgid ". Copy your notes first, they are still in the form."
+msgstr ". انسخ ملاحظاتك أولًا، ما زالت في النموذج."
+
+#. module: miqdar_portal
+#: model_terms:ir.ui.view,arch_db:miqdar_portal.certificate_page
+msgid "<strong>Certified this period</strong>"
+msgstr "<strong>المعتمد هذه الفترة</strong>"
+
+#. module: miqdar_portal
+#: model_terms:ir.ui.view,arch_db:miqdar_portal.certificate_page
+msgid "<strong>Current installment</strong>"
+msgstr "<strong>القسط المستحق حاليًا</strong>"
+
+#. module: miqdar_portal
+#: model_terms:ir.ui.view,arch_db:miqdar_portal.certificate_page
+msgid "<strong>Open on this invoice</strong>"
+msgstr "<strong>الرصيد المتبقي من هذه الفاتورة</strong>"
+
+#. module: miqdar_portal
+#: model_terms:ir.ui.view,arch_db:miqdar_portal.certificate_page
+msgid "A note is required when you ask for changes or decline."
+msgstr "الملاحظة مطلوبة عند طلب تعديل أو عند الرفض."
+
+#. module: miqdar_portal
+#: model_terms:ir.ui.view,arch_db:miqdar_portal.certificate_page
+msgid "Accept ("
+msgstr "الكمية المقبولة ("
+
+#. module: miqdar_portal
+#: model_terms:ir.ui.view,arch_db:miqdar_portal.certificate_page
+msgid "Accept these quantities"
+msgstr "قبول هذه الكميات"
+
+#. module: miqdar_portal
+#: model_terms:ir.ui.view,arch_db:miqdar_portal.certificate_page
+msgid "Accepted"
+msgstr "المقبول"
+
+#. module: miqdar_portal
+#: model_terms:ir.ui.view,arch_db:miqdar_portal.certificate_page
+msgid "Advance recovered"
+msgstr "المسترد من الدفعة المقدمة"
+
+#. module: miqdar_portal
+#: model_terms:ir.ui.view,arch_db:miqdar_portal.certificate_page
+msgid "Ask for changes"
+msgstr "طلب تعديل"
+
+#. module: miqdar_portal
+#: model_terms:ir.ui.view,arch_db:miqdar_portal.certificate_page
+msgid "Certificate"
+msgstr "الشهادة"
+
+#. module: miqdar_portal
+#: model_terms:ir.ui.view,arch_db:miqdar_portal.breadcrumbs
+msgid "Certificates"
+msgstr "الشهادات"
+
+#. module: miqdar_portal
+#: model:portal.entry,name:miqdar_portal.portal_entry_review
+msgid "Certificates to review"
+msgstr "شهادات للمراجعة"
+
+#. module: miqdar_portal
+#: model_terms:ir.ui.view,arch_db:miqdar_portal.certificate_page
+msgid "Certified before"
+msgstr "المعتمد سابقًا"
+
+#. module: miqdar_portal
+#: model_terms:ir.ui.view,arch_db:miqdar_portal.certificate_page
+msgid "Choose a reason"
+msgstr "اختر سببًا"
+
+#. module: miqdar_portal
+#: model_terms:ir.ui.view,arch_db:miqdar_portal.certificate_page
+msgid "Covered by inspection"
+msgstr "ما يغطيه الفحص"
+
+#. module: miqdar_portal
+#: model_terms:ir.ui.view,arch_db:miqdar_portal.certificate_page
+msgid "Current installment, open (due"
+msgstr "القسط الحالي، المفتوح (يستحق"
+
+#. module: miqdar_portal
+#: model:portal.entry,description:miqdar_portal.portal_entry_review
+msgid "Decide on the quantities of your projects"
+msgstr "راجع كميات مشاريعك"
+
+#. module: miqdar_portal
+#: model_terms:ir.ui.view,arch_db:miqdar_portal.certificate_page
+msgid "Decline the certificate"
+msgstr "رفض الشهادة"
+
+#. module: miqdar_portal
+#: model_terms:ir.ui.view,arch_db:miqdar_portal.certificate_page
+msgid "Deferred"
+msgstr "المؤجل"
+
+#. module: miqdar_portal
+#: model_terms:ir.ui.view,arch_db:miqdar_portal.certificate_page
+msgid "Eligible for your review"
+msgstr "القابل لمراجعتك"
+
+#. module: miqdar_portal
+#: model_terms:ir.ui.view,arch_db:miqdar_portal.certificate_page
+msgid "Eligible for your review:"
+msgstr "القابل لمراجعتك:"
+
+#. module: miqdar_portal
+#: model_terms:ir.ui.view,arch_db:miqdar_portal.certificate_page
+msgid "English PDF"
+msgstr "نسخة PDF إنجليزية"
+
+#. module: miqdar_portal
+#: model_terms:ir.ui.view,arch_db:miqdar_portal.certificate_page
+msgid "Explanation"
+msgstr "الشرح"
+
+#. module: miqdar_portal
+#: model:portal.entry,description:miqdar_portal.portal_entry_certificates
+msgid "Follow requests, decisions and issued documents"
+msgstr "تابع الطلبات والقرارات والمستندات الصادرة"
+
+#. module: miqdar_portal
+#: model_terms:ir.ui.view,arch_db:miqdar_portal.certificate_page
+msgid "Inspection files:"
+msgstr "ملفات الفحص:"
+
+#. module: miqdar_portal
+#: model_terms:ir.ui.view,arch_db:miqdar_portal.certificate_page
+msgid "Invoice"
+msgstr "الفاتورة"
+
+#. module: miqdar_portal
+#: model_terms:ir.ui.view,arch_db:miqdar_portal.certificate_page
+msgid "Invoice total"
+msgstr "إجمالي الفاتورة"
+
+#. module: miqdar_portal
+#: model_terms:ir.ui.view,arch_db:miqdar_portal.certificate_page
+msgid "Issued document"
+msgstr "المستند الصادر"
+
+#. module: miqdar_portal
+#: model_terms:ir.ui.view,arch_db:miqdar_portal.certificate_list
+msgid "No certificate is waiting for you. The contractor will send the next one here."
+msgstr "لا توجد شهادة بانتظارك. سيرسل المقاول الشهادة التالية هنا."
+
+#. module: miqdar_portal
+#: model_terms:ir.ui.view,arch_db:miqdar_portal.certificate_page
+msgid "Note to the contractor"
+msgstr "ملاحظة إلى المقاول"
+
+#. module: miqdar_portal
+#: model_terms:ir.ui.view,arch_db:miqdar_portal.certificate_page
+msgid "Nothing was recorded. Your entries are still in the form."
+msgstr "لم يُسجّل شيء. ما أدخلته ما زال في النموذج."
+
+#. module: miqdar_portal
+#: model_terms:ir.ui.view,arch_db:miqdar_portal.certificate_page
+msgid "Only the items requested in this period are listed."
+msgstr "تظهر هنا البنود المطلوبة في هذه الفترة فقط."
+
+#. module: miqdar_portal
+#. odoo-python
+#: code:addons/miqdar_portal/controllers/portal.py:0
+msgid "Open the certificate again, the form is incomplete."
+msgstr "افتح الشهادة من جديد، النموذج غير مكتمل."
+
+#. module: miqdar_portal
+#: model_terms:ir.ui.view,arch_db:miqdar_portal.certificate_page
+msgid "Open the current figures"
+msgstr "افتح الأرقام الحالية"
+
+#. module: miqdar_portal
+#: model_terms:ir.ui.view,arch_db:miqdar_portal.certificate_page
+msgid "Pending variation, excluded"
+msgstr "أمر تغيير معلّق، مستبعد"
+
+#. module: miqdar_portal
+#: model_terms:ir.ui.view,arch_db:miqdar_portal.certificate_list
+#: model_terms:ir.ui.view,arch_db:miqdar_portal.certificate_page
+msgid "Period"
+msgstr "الفترة"
+
+#. module: miqdar_portal
+#: model:portal.entry,name:miqdar_portal.portal_entry_certificates
+#: model_terms:ir.ui.view,arch_db:miqdar_portal.certificate_list
+msgid "Progress certificates"
+msgstr "شهادات الإنجاز"
+
+#. module: miqdar_portal
+#: model_terms:ir.ui.view,arch_db:miqdar_portal.certificate_page
+msgid "Quantities"
+msgstr "الكميات"
+
+#. module: miqdar_portal
+#: model_terms:ir.ui.view,arch_db:miqdar_portal.certificate_page
+msgid "Rate"
+msgstr "السعر"
+
+#. module: miqdar_portal
+#: model_terms:ir.ui.view,arch_db:miqdar_portal.certificate_page
+msgid "Reason if lower"
+msgstr "السبب إذا كانت أقل"
+
+#. module: miqdar_portal
+#: model_terms:ir.ui.view,arch_db:miqdar_portal.certificate_page
+msgid "Reason:"
+msgstr "السبب:"
+
+#. module: miqdar_portal
+#: model_terms:ir.ui.view,arch_db:miqdar_portal.certificate_list
+msgid "Requested"
+msgstr "المطلوب"
+
+#. module: miqdar_portal
+#: model_terms:ir.ui.view,arch_db:miqdar_portal.certificate_page
+msgid "Requested amount"
+msgstr "المبلغ المطلوب"
+
+#. module: miqdar_portal
+#: model_terms:ir.ui.view,arch_db:miqdar_portal.certificate_page
+msgid "Requested now"
+msgstr "المطلوب الآن"
+
+#. module: miqdar_portal
+#: model_terms:ir.ui.view,arch_db:miqdar_portal.certificate_page
+msgid "Retained installment, open (due"
+msgstr "القسط المحتجز، المفتوح (يستحق"
+
+#. module: miqdar_portal
+#: model_terms:ir.ui.view,arch_db:miqdar_portal.certificate_page
+msgid "Retained, due later"
+msgstr "المحتجز، يستحق لاحقًا"
+
+#. module: miqdar_portal
+#: model_terms:ir.ui.view,arch_db:miqdar_portal.certificate_page
+msgid "Scope"
+msgstr "نطاق العمل"
+
+#. module: miqdar_portal
+#: model_terms:ir.ui.view,arch_db:miqdar_portal.certificate_page
+msgid "Settlement on"
+msgstr "التسوية بتاريخ"
+
+#. module: miqdar_portal
+#: model_terms:ir.ui.view,arch_db:miqdar_portal.certificate_page
+msgid "Site request"
+msgstr "طلب الموقع"
+
+#. module: miqdar_portal
+#: model_terms:ir.ui.view,arch_db:miqdar_portal.certificate_page
+msgid "This invoice was reversed. The issued certificate is unchanged."
+msgstr "عُكست هذه الفاتورة. الشهادة الصادرة لم تتغير."
+
+#. module: miqdar_portal
+#: model_terms:ir.ui.view,arch_db:miqdar_portal.certificate_page
+msgid "This variation is not approved. It is shown for information and is excluded from the amount."
+msgstr "أمر التغيير هذا غير معتمد. يظهر للعلم فقط وهو مستبعد من المبلغ."
+
+#. module: miqdar_portal
+#: model_terms:ir.ui.view,arch_db:miqdar_portal.certificate_page
+msgid "Your decision was recorded."
+msgstr "سُجّل قرارك."
+
+#. module: miqdar_portal
+#: model_terms:ir.ui.view,arch_db:miqdar_portal.certificate_page
+msgid "Your note:"
+msgstr "ملاحظتك:"
+
+#. module: miqdar_portal
+#: model_terms:ir.ui.view,arch_db:miqdar_portal.certificate_page
+msgid "نسخة عربية PDF"
+msgstr "نسخة عربية PDF"

@@ -1,0 +1,49 @@
+.o_miqdar_portal {
+    max-width: 60rem;
+    margin-inline: auto;
+
+    h1 { font-size: 1.6rem; }
+    h2 { font-size: 1.2rem; margin-block-start: 1.5rem; }
+}
+
+.o_miqdar_item {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .25rem 1rem;
+    padding-block: .75rem;
+    border-block-end: 1px solid $border-color;
+}
+
+.o_miqdar_portal .o_miqdar_pairs {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: .35rem 1rem;
+    max-width: 32rem;
+
+    dt { font-weight: 400; }
+    dd { margin: 0; text-align: end; font-variant-numeric: tabular-nums; }
+}
+
+.o_miqdar_review .o_miqdar_line {
+    padding-block: .75rem;
+    border-block-start: 1px solid $border-color;
+
+    legend { font-size: 1rem; font-weight: 600; }
+}
+
+.o_miqdar_facts {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr));
+    gap: .5rem 1rem;
+
+    dt { font-weight: 400; font-size: .85rem; }
+    dd { margin: 0; font-variant-numeric: tabular-nums; }
+}
+
+.o_miqdar_actions {
+    margin-block: 1rem;
+
+    .btn { min-height: 2.75rem; margin-block-end: .5rem; margin-inline-end: .5rem; }
+}
+
+.o_miqdar_quiet { color: $gray-700; }
