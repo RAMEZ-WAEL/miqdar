@@ -3,22 +3,21 @@
 [![checks](https://github.com/RAMEZ-WAEL/miqdar/actions/workflows/ci.yml/badge.svg)](https://github.com/RAMEZ-WAEL/miqdar/actions/workflows/ci.yml)
 
 Miqdar is an Odoo 20 Community add-on suite for contractors who bill measured work.
-It answers one question: the site asked for AED 220,000 this month, so why is the current
-installment 130,000?
+If the site asks for AED 220,000 this month and only 130,000 is due, it shows where the rest went.
 
-Every difference opens the record that caused it: the pending variation, the area without an
-inspection, the recovered advance, the retained sum. The invoice, its two due dates and the
+You can open each deduction and see the record behind it, for example a variation that is still
+pending or an area nobody has inspected yet. The invoice, its two due dates and the
 receipts are ordinary Odoo documents.
 
 ![A certificate is opened, and each step from 220,000 requested to 130,000 due now is explained and opened down to the native invoice](docs/images/walkthrough.gif)
 
-> **Status of this version.** A portfolio project. It is installed and tested on the official Odoo 20 image, on every push.
+> **Status.** This is a portfolio project. It is installed and tested on the official Odoo 20 image, on every push.
 > [docs/verification.md](docs/verification.md) lists each check, its result and what is still open. No
 > contractor uses it, and it was never tested in production.
 
 All companies, people, projects and amounts are invented. The story excludes tax on purpose.
 
-## The story in numbers
+## Example
 
 | Certificate C-002, AED | |
 |---|---:|
@@ -95,10 +94,6 @@ Read more: [architecture](docs/architecture.md), [fit with standard Odoo](docs/o
   e-invoicing.
 - The site client queues measurements in a file. The browser interface does not work offline.
 - The Arabic text has had no review by a second native speaker.
-
-## How this was built
-
-decisions, the measurements and the checks are written down in [docs](docs/), so you can judge the result yourself.
 
 ## Copyright
 
