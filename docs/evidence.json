@@ -1,5 +1,5 @@
 {
- "summary": "State on 2026-12-25, version 0.1.1. The figures below come from [this run](https://github.com/RAMEZ-WAEL/miqdar/actions/runs/51791760329) on GitHub's hosted machines, on the pinned official image Odoo Server 20.0-20261215 with PostgreSQL 17, in disposable containers on two CPUs. The same checks run on every push. The data is invented. A pass here is not a production validation, and no accountant or contractor reviewed the result.",
+ "summary": "State on 2026-12-26, version 0.1.1. The figures below come from [this run](https://github.com/RAMEZ-WAEL/miqdar/actions/runs/51923437472) on GitHub's hosted machines, on the pinned official image Odoo Server 20.0-20261215 with PostgreSQL 17, in disposable containers on two CPUs. The same checks run on every push. The data is invented. A pass here is not a production validation, and no accountant or contractor reviewed the result.",
  "source_sha256": "dccb8f7a98139d23ffc325ed0f8a1f642397c111e88bbbc88ea834f5801a12fd",
  "build": {
   "odoo_target": "20.0",
@@ -123,7 +123,7 @@
   {
    "command": "make verify: install, seed, upgrade",
    "status": "PASS",
-   "result": "Figures equal before and after, 117 s",
+   "result": "Figures equal before and after, 135 s",
    "gates": [
     "M01"
    ]
@@ -172,7 +172,7 @@
   {
    "command": "make verify: browser",
    "status": "PASS",
-   "result": "12 screens, slowest opening of the trace 12 s",
+   "result": "12 screens, slowest opening of the trace 13 s",
    "gates": [
     "M04",
     "M11"
