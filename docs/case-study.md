@@ -41,7 +41,7 @@ targets avoids it, and the C-002 test catches it.
 
 Each one has a test or a browser check now.
 
-**Two bugs I found before publishing.** All tests passed, so I went through what happens on an ordinary day when something is
+**Two bugs found before publishing.** All tests passed, so the next check was what happens on an ordinary day when something is
 late or has the wrong date. In two cases the contract got stuck.
 
 | A normal day | What happened | Change |
